@@ -1,0 +1,528 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>AfrikaBurn 2027 cost calculator</title>
+<meta name="description" content="Free AfrikaBurn 2027 group trip cost calculator in ZAR. Split shared return transport, camp gear and groceries, compare adding one more person, and keep personal spending private." />
+<meta name="keywords" content="AfrikaBurn 2027 cost calculator, AfrikaBurn budget, AfrikaBurn group trip split, Tankwa Karoo cost estimator, AfrikaBurn 2027 planning" />
+<link rel="canonical" href="https://asterixorobelix.github.io/afrikaburn/budget/" />
+
+<meta property="og:title" content="AfrikaBurn 2027 cost calculator" />
+<meta property="og:description" content="Estimate shared transport, camp gear and groceries in ZAR and share a group split snapshot with campmates. Personal spending stays private." />
+<meta property="og:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-budget.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="AfrikaBurn 2027 cost calculator — split shared transport, camp gear and groceries in ZAR." />
+<meta property="og:locale" content="en_ZA" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://asterixorobelix.github.io/afrikaburn/budget/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AfrikaBurn 2027 cost calculator" />
+<meta name="twitter:description" content="Estimate shared transport, camp gear and groceries in ZAR and share a group split snapshot with campmates." />
+<meta name="twitter:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-budget.png" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "AfrikaBurn 2027 cost calculator",
+  "url": "https://asterixorobelix.github.io/afrikaburn/budget/",
+  "applicationCategory": "TravelApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "ZAR"
+  },
+  "description": "Free, independent group trip cost estimator for AfrikaBurn 2027 (26 April – 2 May 2027) in South African rand (ZAR). Splits shared group costs while keeping personal expenses private."
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=Inter+Tight:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="budget.css" />
+<link rel="icon" type="image/png" href="../assets/app-icon.png" />
+<link rel="apple-touch-icon" href="../assets/app-icon.png" />
+</head>
+<body>
+<a class="skip-link" href="#main-calculator">Skip to cost calculator</a>
+
+<!-- ============== TOP NAV ============== -->
+<header class="bnav">
+  <div class="shell bnav-inner">
+    <a href="../" class="brand">
+      <img class="brand-mark" src="../assets/app-icon.png" alt="AfrikaBurn Companion icon" width="30" height="30" />
+      <span>AfrikaBurn <em class="brand-sub">Companion</em></span>
+    </a>
+    <nav class="bnav-links" aria-label="Calculator navigation">
+      <a href="../" class="bnav-link bnav-link--hide-xs">Companion app</a>
+      <a href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer" class="bnav-link bnav-link--accent">Official tickets ↗</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============== INTRO ============== -->
+<section class="bhero">
+  <div class="shell">
+    <div class="mono bhero-eyebrow">AfrikaBurn 2027 · 26 April – 2 May (SAST)</div>
+    <h1 class="bhero-title">AfrikaBurn 2027 cost calculator</h1>
+    <p class="bhero-lede">
+      Split shared return transport, camp gear and group groceries in South African rand (ZAR), and see what happens when one more campmate joins. Your personal spending stays private on your device.
+    </p>
+    <div class="bhero-facts">
+      <span class="bhero-chip">All amounts are editable ZAR estimates</span>
+      <span class="bhero-chip">No account · No backend · Independent tool</span>
+      <span>Check <a class="inline-link" href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer">official ticket information</a> for current prices.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== MAIN WORKSPACE ============== -->
+<main id="main-calculator" class="workspace">
+  <div class="shell">
+
+    <noscript>
+      <div class="noscript-banner" role="status">
+        <p>
+          <strong>JavaScript is off.</strong> Turn on JavaScript to calculate live ZAR splits, preview shared WhatsApp messages, and load prefilled group snapshots.
+          You can still check <a class="inline-link" href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer">official ticket information</a>, install the free offline packing list app below, or scan the QR code to open this page on another device.
+        </p>
+      </div>
+    </noscript>
+
+    <div id="snapshot-banner" class="snapshot-banner" role="status" aria-live="polite" hidden>
+      <p id="snapshot-banner-text"></p>
+      <button type="button" id="btn-snapshot-reset" class="btn btn-secondary">Start clean</button>
+    </div>
+
+    <div class="calc-layout">
+
+      <!-- LEFT COLUMN: INPUTS -->
+      <form id="budget-form" class="calc-inputs-col" novalidate onsubmit="return false;">
+
+        <!-- 1. SHARED GROUP COSTS -->
+        <section class="card" aria-labelledby="heading-shared">
+          <div class="card-head">
+            <div>
+              <div class="mono card-step">Step 01 · Split equally</div>
+              <h2 id="heading-shared" class="card-title">Shared group costs</h2>
+            </div>
+            <span class="pill-badge pill-badge--shared">Included when sharing</span>
+          </div>
+
+          <div class="field-stack">
+            <!-- Headcount -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-people">People in your group</label>
+                <span id="state-people" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="stepper">
+                <button type="button" id="btn-people-dec" class="stepper-btn" aria-label="Decrease group size" disabled>−</button>
+                <input
+                  id="input-people"
+                  name="people"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="off"
+                  placeholder="e.g. 4"
+                  aria-describedby="help-people error-people"
+                  aria-invalid="false"
+                />
+                <button type="button" id="btn-people-inc" class="stepper-btn" aria-label="Increase group size">+</button>
+              </div>
+              <p id="help-people" class="field-help">Whole number, 1 or more. Changing the count keeps all your amounts intact.</p>
+              <p id="error-people" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Shared return transport -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-transport">Shared return transport</label>
+                <span id="state-transport" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-transport"
+                  name="transport"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-transport error-transport"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-transport" class="field-help">Return fuel, tolls, bakkie/van or trailer rental split across the car or camp. Enter 0 if none.</p>
+              <p id="error-transport" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Shared camp gear -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-campGear">Shared camp gear</label>
+                <span id="state-campGear" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-campGear"
+                  name="campGear"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-campGear error-campGear"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-campGear" class="field-help">Shade structure, water drums, solar/power, tables or communal hardware. Enter 0 if already covered.</p>
+              <p id="error-campGear" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Group groceries -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-groceries">Group groceries</label>
+                <span id="state-groceries" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-groceries"
+                  name="groceries"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-groceries error-groceries"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-groceries" class="field-help">Shared meals, communal drinking water, ice and kitchen staples. Enter 0 if everyone buys separately.</p>
+              <p id="error-groceries" class="field-error" role="alert" hidden></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. PERSONAL COSTS -->
+        <section class="card" aria-labelledby="heading-personal">
+          <div class="card-head">
+            <div>
+              <div class="mono card-step">Step 02 · Just for you</div>
+              <h2 id="heading-personal" class="card-title">Your personal costs</h2>
+            </div>
+            <span class="pill-badge pill-badge--private">Private · never shared</span>
+          </div>
+
+          <div class="callout" role="note">
+            <strong>Avoid double-counting:</strong> If your camp contribution already pays for shared shade, camp gear, water or group meals, enter <strong>0</strong> for those items in the shared section above — or only include extra items your smaller crew is splitting outside camp dues.
+          </div>
+
+          <div class="field-stack">
+            <!-- Personal ticket -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-ticket">Personal ticket</label>
+                <span id="state-ticket" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-ticket"
+                  name="ticket"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-ticket error-ticket"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-ticket" class="field-help">
+                Your event ticket and any vehicle pass — see <a class="inline-link" href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer">official ticket information</a> for current prices.
+              </p>
+              <p id="error-ticket" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Individual gear -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-personalGear">Individual gear</label>
+                <span id="state-personalGear" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-personalGear"
+                  name="personalGear"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-personalGear error-personalGear"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-personalGear" class="field-help">Tent, sleeping bag, warm desert layers, dust goggles, headlamp or bike maintenance.</p>
+              <p id="error-personalGear" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Camp contribution -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-campContribution">Camp contribution</label>
+                <span id="state-campContribution" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-campContribution"
+                  name="campContribution"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-campContribution error-campContribution"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-campContribution" class="field-help">Theme camp dues or shared camp kitty. Enter 0 if camping independently; don’t count items already covered by these dues in Step 01.</p>
+              <p id="error-campContribution" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <!-- Other personal costs -->
+            <div class="field">
+              <div class="field-top">
+                <label for="input-otherPersonal">Other personal costs</label>
+                <span id="state-otherPersonal" class="field-state" data-state="empty">Omitted</span>
+              </div>
+              <div class="input-wrap">
+                <span class="currency-prefix" aria-hidden="true">R</span>
+                <input
+                  id="input-otherPersonal"
+                  name="otherPersonal"
+                  type="text"
+                  inputmode="decimal"
+                  autocomplete="off"
+                  placeholder="0.00"
+                  aria-describedby="help-otherPersonal error-otherPersonal"
+                  aria-invalid="false"
+                />
+              </div>
+              <p id="help-otherPersonal" class="field-help">Personal snacks, drinks, gifting supplies or personal travel extras.</p>
+              <p id="error-otherPersonal" class="field-error" role="alert" hidden></p>
+            </div>
+          </div>
+        </section>
+
+        <div class="form-actions-row no-print">
+          <button type="button" id="btn-clear-all" class="btn btn-ghost">Clear all inputs</button>
+          <span class="mono" style="color: var(--ink-mute);">All calculations stay in your browser</span>
+        </div>
+      </form>
+
+      <!-- RIGHT COLUMN: RESULTS, SHARE, PACKING LIST CTA, QR/PRINT -->
+      <div class="calc-results-col">
+
+        <!-- 3. ESTIMATE SUMMARY & SHARE -->
+        <section id="results" class="card" aria-labelledby="heading-results">
+          <div class="card-head">
+            <div>
+              <div class="mono card-step">Live ZAR estimate</div>
+              <h2 id="heading-results" class="card-title">Cost breakdown</h2>
+            </div>
+            <button type="button" id="btn-print" class="btn btn-ghost no-print" aria-label="Print this estimate">Print</button>
+          </div>
+
+          <div id="estimate-status" class="status-box" data-state="incomplete" role="status" aria-live="polite">
+            <div id="estimate-status-title" class="status-title">Incomplete estimate</div>
+            <p id="estimate-status-detail" class="status-detail">
+              Enter your group size and editable ZAR estimates. Blank fields are excluded — enter 0 where a cost does not apply.
+            </p>
+          </div>
+
+          <div class="metric-grid">
+            <div class="metric-tile">
+              <div class="metric-label">Group shared costs</div>
+              <div id="out-shared-total" class="metric-value tnum">R0</div>
+              <div class="metric-sub">Transport + camp gear + groceries</div>
+            </div>
+            <div class="metric-tile metric-tile--highlight">
+              <div class="metric-label">Equal share</div>
+              <div id="out-equal-share" class="metric-value tnum">—</div>
+              <div id="out-equal-meta" class="metric-sub">Enter group size to split</div>
+            </div>
+          </div>
+
+          <p id="out-uneven-note" class="uneven-note" hidden></p>
+
+          <div id="out-plus-one-card" class="plus-one-box">
+            <div class="mono plus-one-eyebrow">What if one more person joins?</div>
+            <p id="out-plus-one-headline" class="plus-one-headline tnum">Add one more person comparison</p>
+            <p id="out-plus-one-detail" class="plus-one-detail">
+              Enter your group size and shared costs to see how much each person saves at the same shared total.
+            </p>
+          </div>
+
+          <div class="user-total-box">
+            <div class="user-total-row">
+              <span class="metric-label" style="margin: 0;">Your estimated total</span>
+              <span id="out-user-total" class="user-total-num tnum">—</span>
+            </div>
+            <p id="out-user-formula" class="user-total-formula tnum">Enter group size to combine your equal share with personal costs</p>
+            <p class="user-total-privacy">Personal subtotal (<span id="out-personal-subtotal" class="tnum">R0</span>) stays on your device</p>
+          </div>
+
+          <div class="breakdown-cols">
+            <div class="breakdown-group">
+              <h3>Shared breakdown</h3>
+              <ul id="out-shared-breakdown" class="breakdown-list">
+                <li><span class="bd-label">Shared return transport</span><span class="bd-val is-muted">Not entered</span></li>
+                <li><span class="bd-label">Shared camp gear</span><span class="bd-val is-muted">Not entered</span></li>
+                <li><span class="bd-label">Group groceries</span><span class="bd-val is-muted">Not entered</span></li>
+              </ul>
+            </div>
+            <div class="breakdown-group">
+              <h3>Your personal costs</h3>
+              <ul id="out-personal-breakdown" class="breakdown-list">
+                <li><span class="bd-label">Personal ticket</span><span class="bd-val is-muted">Not entered</span></li>
+                <li><span class="bd-label">Individual gear</span><span class="bd-val is-muted">Not entered</span></li>
+                <li><span class="bd-label">Camp contribution</span><span class="bd-val is-muted">Not entered</span></li>
+                <li><span class="bd-label">Other personal costs</span><span class="bd-val is-muted">Not entered</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- SHARE GROUP ESTIMATE -->
+          <div class="share-card-cta no-print">
+            <button
+              type="button"
+              id="btn-open-share"
+              class="btn btn-primary btn-full"
+              aria-expanded="false"
+              aria-controls="share-preview-panel"
+              disabled
+            >
+              Share group estimate
+            </button>
+            <p id="share-hint" class="share-hint">
+              Enter a group size (1 or more) and at least one shared cost (or R0) to preview and share.
+            </p>
+
+            <div id="share-preview-panel" class="share-preview-panel" hidden>
+              <h3>Preview shared group message</h3>
+              <p class="share-preview-note">
+                Only your group count and shared costs are included below — personal spending is omitted. The link is a snapshot so campmates can tweak their own copy without changing yours.
+              </p>
+              <pre id="share-preview-text" class="share-preview-box" aria-label="Shared group message preview"></pre>
+
+              <div class="share-actions">
+                <a
+                  id="btn-share-whatsapp"
+                  href="https://wa.me/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp"
+                >
+                  WhatsApp
+                </a>
+                <button type="button" id="btn-share-native" class="btn btn-secondary" hidden>
+                  Native share…
+                </button>
+                <button type="button" id="btn-copy-message" class="btn btn-secondary">
+                  Copy message
+                </button>
+                <button type="button" id="btn-copy-link" class="btn btn-ghost">
+                  Copy link only
+                </button>
+              </div>
+
+              <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+              <div id="manual-copy-wrap" class="manual-copy-wrap" hidden>
+                <label for="manual-copy-area" class="sr-only">Copy this text manually</label>
+                <textarea id="manual-copy-area" readonly></textarea>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. BUILD YOUR OFFLINE PACKING LIST (BESIDE THE RESULT) -->
+        <section id="packing" class="packing-card" aria-labelledby="heading-packing">
+          <div class="mono packing-eyebrow">AfrikaBurn Companion · Free iOS &amp; Android app</div>
+          <h2 id="heading-packing" class="packing-title">Build your offline packing list</h2>
+          <p class="packing-copy">
+            Once your group decides to go, build your Survival Kit checklist, share what is left to pack with campmates, and carry offline driving directions plus the 2026 map archive before you lose signal on the R355.
+          </p>
+          <div class="store-row">
+            <a
+              class="store-btn"
+              data-store="ios"
+              href="https://apps.apple.com/app/apple-store/id6744274489?pt=119029210&amp;ct=ab27_budget&amp;mt=8"
+              aria-label="Download AfrikaBurn Companion on the App Store"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.8-3.1-.8-1.6 0-3 .9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.8 2.4 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.1.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.7-3.9zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.9-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+              <span class="sb-label"><span class="sb-small">Download on the</span><span class="sb-big">App Store</span></span>
+            </a>
+            <a
+              class="store-btn ghost"
+              data-store="android"
+              href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn&amp;utm_source=afrikaburn_web&amp;utm_campaign=ab27_budget&amp;referrer=utm_source%3Dafrikaburn_web%26utm_medium%3Dbudget%26utm_campaign%3Dab27_budget"
+              aria-label="Get AfrikaBurn Companion on Google Play"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.3-9.3v-.8L3.6 2.3zm10.4 10.4l2.5 2.5 3.7-2.1c1-.6 1-1.6 0-2.2l-3.7-2.1-2.5 2.5v1.4zM4.7 2l10.1 5.7-2.5 2.5L4.7 2zm0 20l7.6-8.2 2.5 2.5L4.7 22z"/></svg>
+              <span class="sb-label"><span class="sb-small">Get it on</span><span class="sb-big">Google Play</span></span>
+            </a>
+          </div>
+          <p class="packing-note">
+            <strong>Starts fresh in the app:</strong> No budget numbers or estimates are transferred, imported or synced into the app. Free, independent, no ads, no accounts.
+          </p>
+        </section>
+
+        <!-- 5. RESOURCE URL & QR (SCREEN + PRINT) -->
+        <section class="card qr-card" aria-labelledby="qr-heading">
+          <div id="qr-box" class="qr-frame">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" role="img" aria-label="QR code for AfrikaBurn 2027 cost calculator" shape-rendering="crispEdges"><rect width="41" height="41" fill="#ffffff"/><path d="M4,4h7v1h-7zM15,4h1v1h-1zM17,4h3v1h-3zM21,4h3v1h-3zM25,4h3v1h-3zM30,4h7v1h-7zM4,5h1v1h-1zM10,5h1v1h-1zM13,5h1v1h-1zM15,5h5v1h-5zM22,5h1v1h-1zM27,5h1v1h-1zM30,5h1v1h-1zM36,5h1v1h-1zM4,6h1v1h-1zM6,6h3v1h-3zM10,6h1v1h-1zM13,6h2v1h-2zM16,6h2v1h-2zM22,6h1v1h-1zM24,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM32,6h3v1h-3zM36,6h1v1h-1zM4,7h1v1h-1zM6,7h3v1h-3zM10,7h1v1h-1zM13,7h2v1h-2zM16,7h7v1h-7zM26,7h2v1h-2zM30,7h1v1h-1zM32,7h3v1h-3zM36,7h1v1h-1zM4,8h1v1h-1zM6,8h3v1h-3zM10,8h1v1h-1zM13,8h2v1h-2zM16,8h3v1h-3zM21,8h5v1h-5zM27,8h2v1h-2zM30,8h1v1h-1zM32,8h3v1h-3zM36,8h1v1h-1zM4,9h1v1h-1zM10,9h1v1h-1zM12,9h1v1h-1zM18,9h3v1h-3zM23,9h1v1h-1zM25,9h1v1h-1zM30,9h1v1h-1zM36,9h1v1h-1zM4,10h7v1h-7zM12,10h1v1h-1zM14,10h1v1h-1zM16,10h1v1h-1zM18,10h1v1h-1zM20,10h1v1h-1zM22,10h1v1h-1zM24,10h1v1h-1zM26,10h1v1h-1zM28,10h1v1h-1zM30,10h7v1h-7zM13,11h1v1h-1zM16,11h1v1h-1zM19,11h7v1h-7zM28,11h1v1h-1zM4,12h1v1h-1zM7,12h1v1h-1zM9,12h2v1h-2zM12,12h4v1h-4zM17,12h1v1h-1zM23,12h1v1h-1zM25,12h1v1h-1zM29,12h1v1h-1zM31,12h1v1h-1zM5,13h2v1h-2zM8,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM15,13h1v1h-1zM17,13h1v1h-1zM20,13h3v1h-3zM24,13h3v1h-3zM28,13h4v1h-4zM35,13h2v1h-2zM5,14h1v1h-1zM10,14h3v1h-3zM14,14h5v1h-5zM22,14h2v1h-2zM25,14h1v1h-1zM29,14h1v1h-1zM31,14h2v1h-2zM34,14h3v1h-3zM6,15h2v1h-2zM12,15h2v1h-2zM16,15h2v1h-2zM19,15h1v1h-1zM22,15h2v1h-2zM25,15h1v1h-1zM28,15h1v1h-1zM32,15h2v1h-2zM4,16h3v1h-3zM8,16h1v1h-1zM10,16h2v1h-2zM13,16h1v1h-1zM15,16h1v1h-1zM18,16h3v1h-3zM22,16h1v1h-1zM24,16h2v1h-2zM28,16h3v1h-3zM33,16h1v1h-1zM35,16h1v1h-1zM4,17h2v1h-2zM7,17h2v1h-2zM11,17h2v1h-2zM14,17h3v1h-3zM18,17h2v1h-2zM22,17h2v1h-2zM28,17h1v1h-1zM30,17h1v1h-1zM32,17h1v1h-1zM34,17h3v1h-3zM4,18h1v1h-1zM7,18h2v1h-2zM10,18h2v1h-2zM13,18h1v1h-1zM15,18h1v1h-1zM17,18h6v1h-6zM26,18h7v1h-7zM35,18h1v1h-1zM5,19h4v1h-4zM11,19h2v1h-2zM14,19h2v1h-2zM20,19h2v1h-2zM23,19h3v1h-3zM30,19h3v1h-3zM35,19h1v1h-1zM5,20h1v1h-1zM8,20h8v1h-8zM17,20h3v1h-3zM21,20h6v1h-6zM28,20h1v1h-1zM30,20h1v1h-1zM32,20h1v1h-1zM35,20h1v1h-1zM7,21h2v1h-2zM11,21h3v1h-3zM15,21h1v1h-1zM18,21h1v1h-1zM20,21h2v1h-2zM25,21h1v1h-1zM27,21h3v1h-3zM31,21h1v1h-1zM33,21h1v1h-1zM35,21h1v1h-1zM4,22h1v1h-1zM6,22h8v1h-8zM15,22h1v1h-1zM17,22h1v1h-1zM20,22h2v1h-2zM24,22h1v1h-1zM28,22h1v1h-1zM30,22h1v1h-1zM34,22h3v1h-3zM4,23h1v1h-1zM6,23h2v1h-2zM12,23h2v1h-2zM15,23h2v1h-2zM19,23h1v1h-1zM23,23h1v1h-1zM25,23h1v1h-1zM27,23h3v1h-3zM31,23h1v1h-1zM35,23h1v1h-1zM4,24h1v1h-1zM6,24h3v1h-3zM10,24h2v1h-2zM13,24h2v1h-2zM16,24h1v1h-1zM18,24h1v1h-1zM21,24h1v1h-1zM24,24h2v1h-2zM27,24h1v1h-1zM29,24h1v1h-1zM36,24h1v1h-1zM5,25h1v1h-1zM7,25h3v1h-3zM12,25h1v1h-1zM16,25h1v1h-1zM18,25h2v1h-2zM24,25h1v1h-1zM28,25h3v1h-3zM33,25h1v1h-1zM35,25h2v1h-2zM4,26h4v1h-4zM9,26h2v1h-2zM13,26h1v1h-1zM16,26h1v1h-1zM18,26h1v1h-1zM20,26h2v1h-2zM23,26h1v1h-1zM25,26h2v1h-2zM29,26h2v1h-2zM32,26h3v1h-3zM36,26h1v1h-1zM5,27h1v1h-1zM8,27h2v1h-2zM13,27h1v1h-1zM15,27h1v1h-1zM19,27h1v1h-1zM23,27h1v1h-1zM25,27h2v1h-2zM28,27h1v1h-1zM30,27h2v1h-2zM33,27h1v1h-1zM35,27h2v1h-2zM4,28h1v1h-1zM7,28h5v1h-5zM13,28h3v1h-3zM17,28h1v1h-1zM21,28h1v1h-1zM24,28h2v1h-2zM28,28h5v1h-5zM35,28h2v1h-2zM12,29h1v1h-1zM15,29h1v1h-1zM17,29h1v1h-1zM21,29h1v1h-1zM23,29h3v1h-3zM28,29h1v1h-1zM32,29h2v1h-2zM36,29h1v1h-1zM4,30h7v1h-7zM13,30h1v1h-1zM16,30h1v1h-1zM21,30h2v1h-2zM24,30h1v1h-1zM28,30h1v1h-1zM30,30h1v1h-1zM32,30h4v1h-4zM4,31h1v1h-1zM10,31h1v1h-1zM12,31h1v1h-1zM14,31h1v1h-1zM18,31h2v1h-2zM21,31h2v1h-2zM24,31h2v1h-2zM28,31h1v1h-1zM32,31h1v1h-1zM35,31h2v1h-2zM4,32h1v1h-1zM6,32h3v1h-3zM10,32h1v1h-1zM13,32h5v1h-5zM19,32h1v1h-1zM22,32h1v1h-1zM24,32h3v1h-3zM28,32h6v1h-6zM4,33h1v1h-1zM6,33h3v1h-3zM10,33h1v1h-1zM12,33h2v1h-2zM15,33h1v1h-1zM18,33h3v1h-3zM22,33h1v1h-1zM25,33h1v1h-1zM27,33h2v1h-2zM30,33h1v1h-1zM32,33h2v1h-2zM4,34h1v1h-1zM6,34h3v1h-3zM10,34h1v1h-1zM18,34h4v1h-4zM25,34h2v1h-2zM28,34h2v1h-2zM32,34h1v1h-1zM36,34h1v1h-1zM4,35h1v1h-1zM10,35h1v1h-1zM14,35h1v1h-1zM17,35h1v1h-1zM21,35h6v1h-6zM28,35h1v1h-1zM4,36h7v1h-7zM12,36h2v1h-2zM15,36h1v1h-1zM17,36h4v1h-4zM25,36h1v1h-1zM28,36h1v1h-1zM30,36h1v1h-1zM32,36h1v1h-1zM35,36h1v1h-1z" fill="#000000"/></svg>
+          </div>
+          <div class="qr-meta">
+            <h3 id="qr-heading">Scan to open this calculator</h3>
+            <p id="qr-subcopy">Share on a screen or printout so campmates can test their own numbers.</p>
+            <code class="resource-url">https://asterixorobelix.github.io/afrikaburn/budget/</code>
+            <p style="margin-bottom: 0;">Official ticket details: <a class="inline-link" href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer">https://tickets.afrikaburn.org/</a></p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ============== FOOTER ============== -->
+<footer class="bfoot">
+  <div class="shell">
+    <ul class="bfoot-links">
+      <li><a href="../">AfrikaBurn Companion overview</a></li>
+      <li><a href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer">Official ticket information</a></li>
+      <li><a href="https://www.afrikaburn.org/" target="_blank" rel="noopener noreferrer">AfrikaBurn.org</a></li>
+      <li><a href="../privacy.html">Privacy policy</a></li>
+      <li><a href="../support.html">Support</a></li>
+      <li><a href="https://www.asterixorobelix.site/?utm_source=afrikaburn_site&amp;utm_medium=referral&amp;utm_campaign=maker_credit">Built by asterixorobelix: websites and apps</a></li>
+    </ul>
+    <div class="bfoot-fine">
+      <span>© 2026–2027 Nathan Stasin · Independent community tool. Not affiliated with or endorsed by AfrikaBurn.</span>
+      <span>AfrikaBurn 2027 · 26 April – 2 May (SAST)</span>
+    </div>
+  </div>
+</footer>
+
+<script src="budget.js"></script>
+</body>
+</html>

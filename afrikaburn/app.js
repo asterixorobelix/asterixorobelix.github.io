@@ -120,13 +120,30 @@
       medium: 'referral',
       variant: 'default',
     }),
+    ab27_budget: Object.freeze({
+      campaign: 'ab27_budget',
+      source: 'afrikaburn_web',
+      medium: 'budget',
+      variant: 'default',
+    }),
     ab27_web: DEFAULT_ATTRIBUTION,
+  });
+
+  const BUDGET_SHARE_ATTRIBUTION = Object.freeze({
+    campaign: 'ab27_budget',
+    source: 'budget_share',
+    medium: 'share',
+    variant: 'default',
   });
 
   function resolveAttribution(search) {
     try {
       const params = new URLSearchParams(search || '');
       const rawCampaign = (params.get('utm_campaign') || '').trim().toLowerCase();
+      const rawMedium = (params.get('utm_medium') || '').trim().toLowerCase();
+      if (rawCampaign === 'ab27_budget' && rawMedium === 'share') {
+        return BUDGET_SHARE_ATTRIBUTION;
+      }
       if (Object.prototype.hasOwnProperty.call(CAMPAIGN_ALLOWLIST, rawCampaign)) {
         return CAMPAIGN_ALLOWLIST[rawCampaign];
       }
