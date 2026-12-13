@@ -9,13 +9,23 @@
   // Separate upcoming event dates from bundled guide archive year so old data
   // is never relabelled automatically. Dates are evaluated in South African
   // Standard Time (SAST, UTC+2) without inventing a gate opening hour.
+  const MS_PER_DAY = 86400000;
+  const SAST_OFFSET_MS = 2 * 3600 * 1000;
+
   const EVENT_CONFIG = Object.freeze({
     eventYear: 2027,
     guideYear: 2026,
     dateRangeLabel: '26 April – 2 May 2027',
-    startMs: Date.parse('2027-04-26T00:00:00+02:00'),
-    endExclusiveMs: Date.parse('2027-05-03T00:00:00+02:00'), // inclusive through 2 May 2027 SAST
+    startDay: Math.floor(Date.UTC(2027, 3, 26) / MS_PER_DAY),
+    endDay: Math.floor(Date.UTC(2027, 4, 2) / MS_PER_DAY), // inclusive (7 days)
   });
+
+  function getSastDayNumber(nowMs) {
+    const sast = new Date(nowMs + SAST_OFFSET_MS);
+    return Math.floor(
+      Date.UTC(sast.getUTCFullYear(), sast.getUTCMonth(), sast.getUTCDate()) / MS_PER_DAY
+    );
+  }
 
   /* ---------- Store Attribution & Contextual Copy ---------- */
   const IOS_APP_ID = '6744274489';
@@ -186,13 +196,13 @@
 
     if (variant === 'kit') {
       if (contextEl) {
-        contextEl.textContent = 'Shared packing checklist · Offline Survival Kit';
+        contextEl.textContent = 'A campmate shared their packing list · Make your own';
         contextEl.hidden = false;
       }
       setHeroTitleLines('Pack for', 'AfrikaBurn', '2027');
       if (ledeEl) {
         ledeEl.textContent =
-          'Build your own packing checklist, track what is left to pack, and share updates with campmates offline. Explore the 2026 map and guide anytime.';
+          'Build your own packing checklist, track what is left to pack, and share it with campmates before you lose signal. Explore the 2026 map and guide anytime.';
       }
       if (noteEl) {
         noteEl.textContent =
@@ -209,7 +219,7 @@
       setHeroTitleLines('Get to Tankwa', 'Town', 'offline');
       if (ledeEl) {
         ledeEl.textContent =
-          'Save driving directions from Cape Town, Ceres and Calvinia, fuel-stop notes and coordinates before you leave signal. Explore the 2026 map and guide anytime.';
+          'Driving directions from Cape Town, Ceres and Calvinia, fuel-stop notes and coordinates are built in and work without signal. Explore the 2026 map and guide anytime.';
       }
       if (noteEl) {
         noteEl.textContent =
@@ -257,18 +267,15 @@
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('in'));
   }
 
-  /* ---------- Event Date State & SAST Countdown ---------- */
+  /* ---------- Event Date State & SAST Calendar Countdown ---------- */
   const eyebrowEl = document.getElementById('cd-eyebrow');
   const titleEl = document.getElementById('cd-title');
   const statusWrapEl = document.getElementById('cd-status');
   const statusTextEl = document.getElementById('cd-status-text');
-  const gridEl = document.getElementById('cd');
+  const daysWrapEl = document.getElementById('cd');
   const dEl = document.getElementById('cd-d');
-  const hEl = document.getElementById('cd-h');
-  const mEl = document.getElementById('cd-m');
-  const sEl = document.getElementById('cd-s');
+  const dLabelEl = document.getElementById('cd-d-label');
 
-  const pad = (n) => String(Math.max(0, Math.floor(n))).padStart(2, '0');
   let countdownTimer = null;
 
   function setCountdownHeading(prefix, italicText, suffix) {
@@ -282,24 +289,30 @@
     if (suffix) titleEl.appendChild(document.createTextNode(suffix));
   }
 
-  function renderEventState(nowMs) {
-    if (nowMs < EVENT_CONFIG.startMs) {
-      const diff = EVENT_CONFIG.startMs - nowMs;
-      const d = Math.floor(diff / 86400000);
-      const h = Math.floor((diff % 86400000) / 3600000);
-      const m = Math.floor((diff % 3600000) / 60000);
-      const s = Math.floor((diff % 60000) / 1000);
+  function applyAfterEventHero() {
+    if (activeAttribution.variant !== 'default') return;
+    setHeroTitleLines('Explore the', `${EVENT_CONFIG.guideYear}`, 'archive');
+    const ledeEl = document.getElementById('hero-lede');
+    if (ledeEl) {
+      ledeEl.textContent =
+        `AfrikaBurn ${EVENT_CONFIG.eventYear} has wrapped. Browse the bundled ${EVENT_CONFIG.guideYear} map and guide offline or keep your packing list ready for next time.`;
+    }
+    document.title = `Explore the ${EVENT_CONFIG.guideYear} archive — AfrikaBurn Companion`;
+  }
 
+  function renderEventState(nowMs) {
+    const todaySast = getSastDayNumber(nowMs);
+
+    if (todaySast < EVENT_CONFIG.startDay) {
+      const daysLeft = EVENT_CONFIG.startDay - todaySast;
       if (eyebrowEl) {
         eyebrowEl.textContent = `Countdown · AfrikaBurn ${EVENT_CONFIG.eventYear} (SAST)`;
       }
       setCountdownHeading('Tankwa Town gathers ', EVENT_CONFIG.dateRangeLabel, '.');
-      if (gridEl) gridEl.hidden = false;
+      if (daysWrapEl) daysWrapEl.hidden = false;
       if (statusWrapEl) statusWrapEl.hidden = true;
-      if (dEl) dEl.textContent = pad(d);
-      if (hEl) hEl.textContent = pad(h);
-      if (mEl) mEl.textContent = pad(m);
-      if (sEl) sEl.textContent = pad(s);
+      if (dEl) dEl.textContent = String(daysLeft);
+      if (dLabelEl) dLabelEl.textContent = daysLeft === 1 ? 'Day to go' : 'Days to go';
       return 'before';
     }
 
@@ -308,17 +321,19 @@
       countdownTimer = null;
     }
 
-    if (gridEl) gridEl.hidden = true;
+    if (daysWrapEl) daysWrapEl.hidden = true;
     if (statusWrapEl) statusWrapEl.hidden = false;
 
-    if (nowMs < EVENT_CONFIG.endExclusiveMs) {
+    if (todaySast <= EVENT_CONFIG.endDay) {
+      const eventDay = todaySast - EVENT_CONFIG.startDay + 1;
+      const totalDays = EVENT_CONFIG.endDay - EVENT_CONFIG.startDay + 1;
       if (eyebrowEl) {
-        eyebrowEl.textContent = `Live · AfrikaBurn ${EVENT_CONFIG.eventYear} (SAST)`;
+        eyebrowEl.textContent = `Day ${eventDay} of ${totalDays} · AfrikaBurn ${EVENT_CONFIG.eventYear} (SAST)`;
       }
       setCountdownHeading(`AfrikaBurn ${EVENT_CONFIG.eventYear} is `, 'underway', '.');
       if (statusTextEl) {
         statusTextEl.textContent =
-          `${EVENT_CONFIG.dateRangeLabel} (South African time). Download before losing signal on the R355 — your packing checklist, driving notes and the bundled ${EVENT_CONFIG.guideYear} guide archive work completely offline.`;
+          `${EVENT_CONFIG.dateRangeLabel} (South African time). Download before losing signal on the R355 — your packing checklist, driving directions and the bundled ${EVENT_CONFIG.guideYear} guide archive work completely offline.`;
       }
       return 'during';
     }
@@ -331,13 +346,14 @@
       statusTextEl.textContent =
         `${EVENT_CONFIG.dateRangeLabel} (South African time). Browse the bundled ${EVENT_CONFIG.guideYear} map and guide archive offline or keep your Survival Kit ready for the next burn.`;
     }
+    applyAfterEventHero();
     return 'after';
   }
 
   if (renderEventState(Date.now()) === 'before') {
     countdownTimer = setInterval(() => {
       renderEventState(Date.now());
-    }, 1000);
+    }, 60000);
   }
 
   /* ---------- Hero dust particles ---------- */
@@ -573,6 +589,31 @@
     mapwrap.addEventListener('dblclick', (e) => {
       if (e.target.closest('.map-zoom')) return;
       zoomAt(scale < 2.5 ? 1.8 : 1 / 1.8, e.clientX, e.clientY);
+    });
+
+    mapwrap.addEventListener('keydown', (e) => {
+      const step = 48;
+      if (e.key === '+' || e.key === '=') {
+        e.preventDefault();
+        centerZoom(1.3);
+      } else if (e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        centerZoom(1 / 1.3);
+      } else if (e.key === '0') {
+        e.preventDefault();
+        scale = 1;
+        tx = 0;
+        ty = 0;
+        apply();
+      } else if (scale > 1 && ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(e.key)) {
+        e.preventDefault();
+        if (e.key === 'ArrowLeft') tx += step;
+        if (e.key === 'ArrowRight') tx -= step;
+        if (e.key === 'ArrowUp') ty += step;
+        if (e.key === 'ArrowDown') ty -= step;
+        clampPan();
+        apply();
+      }
     });
   }
 

@@ -417,24 +417,24 @@ a { color: inherit; }
   .store-btn {
     min-width: 0;
     width: 100%;
-    padding: 11px 11px;
-    gap: 8px;
+    padding: 12px 9px;
+    gap: 6px;
     justify-content: center;
   }
   .store-btn svg {
-    width: 20px;
-    height: 20px;
+    width: 19px;
+    height: 19px;
   }
   .store-btn .sb-small {
-    font-size: 0.54rem;
-    letter-spacing: 0.04em;
+    font-size: 0.62rem;
+    letter-spacing: 0.02em;
   }
   .store-btn .sb-big {
     font-size: 0.92rem;
   }
   .hero-coords {
     margin-top: 12px;
-    font-size: 0.66rem;
+    font-size: 0.75rem;
   }
 }
 
@@ -483,52 +483,44 @@ a { color: inherit; }
   max-width: 68ch;
   line-height: 1.48;
 }
-.cd-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(10px, 2vw, 28px);
-}
-.cd-grid[hidden] { display: none; }
-@media (max-width: 640px) {
-  .cd-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-}
-.cd-unit {
-  padding: clamp(16px, 3vw, 28px) clamp(14px, 2vw, 22px);
+.cd-days[hidden] { display: none; }
+.cd-days-card {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 32px);
+  flex-wrap: wrap;
+  padding: clamp(20px, 3vw, 32px) clamp(20px, 3vw, 36px);
   background: var(--paper);
   border: 1px solid var(--rule);
   border-radius: 14px;
-  position: relative;
-  overflow: hidden;
+}
+.cd-days-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   min-width: 0;
+}
+.cd-days-label {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sunburn);
+}
+.cd-days-dates {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  color: var(--ink-soft);
 }
 .cd-num {
   font-family: var(--font-display);
-  font-size: clamp(2.6rem, 7.5vw, 5.2rem);
-  line-height: 1;
+  font-size: clamp(3rem, 7.5vw, 5.2rem);
+  line-height: 0.95;
   letter-spacing: -0.04em;
   color: var(--ink);
   font-feature-settings: "tnum";
   display: block;
 }
-.cd-label {
-  margin-top: 8px;
-  color: var(--ink-mute);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-.cd-tick {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--sunburn);
-  animation: tick 1s steps(2) infinite;
-}
-@keyframes tick { 0%{opacity:1} 50%{opacity:0.2} 100%{opacity:1} }
 
 /* ---------- Features ---------- */
 
