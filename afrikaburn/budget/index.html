@@ -14,7 +14,8 @@ layout: null
 
 <meta property="og:title" content="AfrikaBurn 2027 cost calculator" />
 <meta property="og:description" content="Estimate shared transport, camp gear and groceries in ZAR and share a group split snapshot with campmates. Personal spending stays private." />
-<meta property="og:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-budget.png" />
+<meta property="og:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-budget.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="AfrikaBurn 2027 cost calculator — split shared transport, camp gear and groceries in ZAR." />
@@ -24,7 +25,7 @@ layout: null
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AfrikaBurn 2027 cost calculator" />
 <meta name="twitter:description" content="Estimate shared transport, camp gear and groceries in ZAR and share a group split snapshot with campmates." />
-<meta name="twitter:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-budget.png" />
+<meta name="twitter:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-budget.jpg" />
 
 <script type="application/ld+json">
 {
@@ -139,7 +140,7 @@ layout: null
                 <button type="button" id="btn-people-inc" class="stepper-btn" aria-label="Increase group size">+</button>
               </div>
               <p id="help-people" class="field-help">Whole number, 1 or more. Changing the count keeps all your amounts intact.</p>
-              <p id="error-people" class="field-error" role="alert" hidden></p>
+              <p id="error-people" class="field-error" aria-live="polite" hidden></p>
             </div>
 
             <!-- Shared return transport -->
@@ -162,7 +163,7 @@ layout: null
                 />
               </div>
               <p id="help-transport" class="field-help">Return fuel, tolls, bakkie/van or trailer rental split across the car or camp. Enter 0 if none.</p>
-              <p id="error-transport" class="field-error" role="alert" hidden></p>
+              <p id="error-transport" class="field-error" aria-live="polite" hidden></p>
             </div>
 
             <!-- Shared camp gear -->
@@ -185,7 +186,7 @@ layout: null
                 />
               </div>
               <p id="help-campGear" class="field-help">Shade structure, water drums, solar/power, tables or communal hardware. Enter 0 if already covered.</p>
-              <p id="error-campGear" class="field-error" role="alert" hidden></p>
+              <p id="error-campGear" class="field-error" aria-live="polite" hidden></p>
             </div>
 
             <!-- Group groceries -->
@@ -208,7 +209,7 @@ layout: null
                 />
               </div>
               <p id="help-groceries" class="field-help">Shared meals, communal drinking water, ice and kitchen staples. Enter 0 if everyone buys separately.</p>
-              <p id="error-groceries" class="field-error" role="alert" hidden></p>
+              <p id="error-groceries" class="field-error" aria-live="polite" hidden></p>
             </div>
           </div>
         </section>
@@ -250,7 +251,7 @@ layout: null
               <p id="help-ticket" class="field-help">
                 Your event ticket and any vehicle pass — see <a class="inline-link" href="https://tickets.afrikaburn.org/" target="_blank" rel="noopener noreferrer">official ticket information</a> for current prices.
               </p>
-              <p id="error-ticket" class="field-error" role="alert" hidden></p>
+              <p id="error-ticket" class="field-error" aria-live="polite" hidden></p>
             </div>
 
             <!-- Individual gear -->
@@ -273,7 +274,7 @@ layout: null
                 />
               </div>
               <p id="help-personalGear" class="field-help">Tent, sleeping bag, warm desert layers, dust goggles, headlamp or bike maintenance.</p>
-              <p id="error-personalGear" class="field-error" role="alert" hidden></p>
+              <p id="error-personalGear" class="field-error" aria-live="polite" hidden></p>
             </div>
 
             <!-- Camp contribution -->
@@ -296,7 +297,7 @@ layout: null
                 />
               </div>
               <p id="help-campContribution" class="field-help">Theme camp dues or shared camp kitty. Enter 0 if camping independently; don’t count items already covered by these dues in Step 01.</p>
-              <p id="error-campContribution" class="field-error" role="alert" hidden></p>
+              <p id="error-campContribution" class="field-error" aria-live="polite" hidden></p>
             </div>
 
             <!-- Other personal costs -->
@@ -319,7 +320,7 @@ layout: null
                 />
               </div>
               <p id="help-otherPersonal" class="field-help">Personal snacks, drinks, gifting supplies or personal travel extras.</p>
-              <p id="error-otherPersonal" class="field-error" role="alert" hidden></p>
+              <p id="error-otherPersonal" class="field-error" aria-live="polite" hidden></p>
             </div>
           </div>
         </section>
@@ -343,12 +344,15 @@ layout: null
             <button type="button" id="btn-print" class="btn btn-ghost no-print" aria-label="Print this estimate">Print</button>
           </div>
 
-          <div id="estimate-status" class="status-box" data-state="incomplete" role="status" aria-live="polite">
-            <div id="estimate-status-title" class="status-title">Incomplete estimate</div>
+          <div id="estimate-status" class="status-box" data-state="incomplete">
+            <div id="estimate-status-title" class="status-title" role="status" aria-live="polite">Incomplete estimate</div>
             <p id="estimate-status-detail" class="status-detail">
               Enter your group size and editable ZAR estimates. Blank fields are excluded — enter 0 where a cost does not apply.
             </p>
           </div>
+          <p class="print-only print-privacy-note">
+            Shared group printout — personal spending is omitted from this sheet and QR code.
+          </p>
 
           <div class="metric-grid">
             <div class="metric-tile">
@@ -391,7 +395,7 @@ layout: null
                 <li><span class="bd-label">Group groceries</span><span class="bd-val is-muted">Not entered</span></li>
               </ul>
             </div>
-            <div class="breakdown-group">
+            <div id="personal-breakdown-group" class="breakdown-group">
               <h3>Your personal costs</h3>
               <ul id="out-personal-breakdown" class="breakdown-list">
                 <li><span class="bd-label">Personal ticket</span><span class="bd-val is-muted">Not entered</span></li>
@@ -423,7 +427,7 @@ layout: null
               <p class="share-preview-note">
                 Only your group count and shared costs are included below — personal spending is omitted. The link is a snapshot so campmates can tweak their own copy without changing yours.
               </p>
-              <pre id="share-preview-text" class="share-preview-box" aria-label="Shared group message preview"></pre>
+              <pre id="share-preview-text" class="share-preview-box" tabindex="0" aria-label="Shared group message preview"></pre>
 
               <div class="share-actions">
                 <a

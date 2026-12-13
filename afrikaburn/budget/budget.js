@@ -49,9 +49,9 @@
   function resolveBudgetAttribution(search) {
     try {
       const params = new URLSearchParams(search || '');
+      const rawCampaign = (params.get('utm_campaign') || '').trim().toLowerCase();
       const rawMedium = (params.get('utm_medium') || '').trim().toLowerCase();
-      const rawSource = (params.get('utm_source') || '').trim().toLowerCase();
-      if (rawMedium === 'share' || rawSource === 'budget_share') {
+      if (rawCampaign === 'ab27_budget' && rawMedium === 'share') {
         return SHARED_BUDGET_ATTRIBUTION;
       }
     } catch (_) {
@@ -81,8 +81,12 @@
   }
 
   /* ---------- Parsing & Validation (Integer Cents Only) ---------- */
+  function normalizeSpaces(raw) {
+    return String(raw == null ? '' : raw).replace(/[\u00A0\u202F\u2009]/g, ' ').trim();
+  }
+
   function parseHeadcount(raw) {
-    const trimmed = String(raw == null ? '' : raw).trim();
+    const trimmed = normalizeSpaces(raw);
     if (trimmed === '') {
       return { status: 'empty', count: null, error: '' };
     }
@@ -103,7 +107,7 @@
   }
 
   function parseZarToCents(raw) {
-    let trimmed = String(raw == null ? '' : raw).trim();
+    let trimmed = normalizeSpaces(raw);
     if (trimmed === '') {
       return { status: 'empty', cents: 0, error: '' };
     }
@@ -475,11 +479,18 @@
     }
 
     if (estimate.plusOneSplit) {
+      const savingPhrase =
+        estimate.sharedTotalCents > 0 && estimate.plusOneSavingsCents === 0
+          ? 'saves less than R0.01 each'
+          : `saves ${formatZar(estimate.plusOneSavingsCents)} each`;
       lines.push(
         `With ${pluralPeople(people + 1)} (+1 at same total): ` +
         `${formatZar(estimate.plusOneSplit.roundedCents)} each ` +
-        `(saves ${formatZar(estimate.plusOneSavingsCents)} each)`
+        `(${savingPhrase})`
       );
+      if (!estimate.plusOneSplit.isExact) {
+        lines.push(`  ${describeUnevenSplit(estimate.plusOneSplit)}`);
+      }
     }
 
     if (estimate.omittedShared.length > 0) {
@@ -1107,6 +1118,12 @@
       return raw;
     }
 
+    function setTextIfChanged(el, nextText) {
+      if (el && el.textContent !== nextText) {
+        el.textContent = nextText;
+      }
+    }
+
     function setFieldValidation(inputEl, errorElId, status, errorMsg) {
       if (!inputEl) return;
       const errEl = document.getElementById(errorElId);
@@ -1114,7 +1131,8 @@
       inputEl.setAttribute('aria-invalid', isInvalid ? 'true' : 'false');
       inputEl.classList.toggle('is-invalid', isInvalid);
       if (errEl) {
-        errEl.textContent = isInvalid ? errorMsg : '';
+        const nextMsg = isInvalid ? errorMsg : '';
+        setTextIfChanged(errEl, nextMsg);
         errEl.hidden = !isInvalid;
       }
     }
@@ -1168,7 +1186,8 @@
       update();
     }
 
-    function applyFragmentFromLocation() {
+    function applyFragmentFromLocation(options) {
+      const isHashChange = Boolean(options && options.isHashChange);
       const parsed = parseShareFragment(window.location.hash);
       if (parsed.status === 'valid') {
         if (peopleInput) peopleInput.value = String(parsed.data.people);
@@ -1181,17 +1200,21 @@
             el.value = '';
           }
         }
-        // Personal fields ALWAYS start clean on a shared link
-        for (const field of PERSONAL_FIELDS) {
-          if (fieldInputs[field.key]) fieldInputs[field.key].value = '';
+        // Personal fields start clean on initial shared-link load; preserve if already typing
+        if (!isHashChange) {
+          for (const field of PERSONAL_FIELDS) {
+            if (fieldInputs[field.key]) fieldInputs[field.key].value = '';
+          }
         }
+        // Drop fragment after reading so Back/skip-link/reload cannot overwrite user edits
+        clearHashQuietly();
         showSnapshotBanner(
           'loaded',
           `Loaded a shared group snapshot (${pluralPeople(parsed.data.people)}). ` +
           'Editing numbers changes your copy only — this link is a snapshot, never a live budget. ' +
           'Personal costs stay blank and private on your device.'
         );
-      } else if (parsed.status === 'malformed') {
+      } else if (parsed.status === 'malformed' && !isHashChange) {
         if (peopleInput) peopleInput.value = '';
         for (const field of ALL_MONEY_FIELDS) {
           if (fieldInputs[field.key]) fieldInputs[field.key].value = '';
@@ -1242,9 +1265,12 @@
           : 'Scan to open this calculator';
       }
       if (qrSubcopy) {
-        qrSubcopy.textContent = isSnapshot
-          ? 'Encodes shared group inputs and count only (personal spending is never included).'
-          : 'Share on a screen or printout so campmates can test their own numbers.';
+        setTextIfChanged(
+          qrSubcopy,
+          isSnapshot
+            ? 'QR includes these shared group numbers (personal spending is never encoded). Calculator resource URL:'
+            : 'Share on a screen or printout so campmates can test their own numbers. Resource URL:'
+        );
       }
 
       if (targetUrl !== lastQrTarget) {
@@ -1316,26 +1342,31 @@
         peopleIncBtn.disabled = cur >= MAX_PEOPLE;
       }
 
-      // Status banner
+      // Status banner (only rewrite text when it actually changes to avoid screen-reader noise)
       if (statusBanner && statusTitle && statusDetail) {
         if (estimate.hasAnyErrors) {
           statusBanner.dataset.state = 'error';
-          statusTitle.textContent = 'Check invalid inputs';
+          setTextIfChanged(statusTitle, 'Check invalid inputs');
           const invalidNames = [];
           if (estimate.people.status === 'invalid') invalidNames.push('People in group');
           estimate.invalidShared.forEach((f) => invalidNames.push(f.label));
           estimate.invalidPersonal.forEach((f) => invalidNames.push(f.label));
-          statusDetail.textContent = `Fix: ${invalidNames.join(', ')}.`;
+          setTextIfChanged(statusDetail, `Fix: ${invalidNames.join(', ')}.`);
         } else if (estimate.isComplete) {
           statusBanner.dataset.state = 'complete';
-          statusTitle.textContent = 'Complete estimate';
-          statusDetail.textContent = 'All shared and personal fields entered (including any explicit R0 amounts).';
+          setTextIfChanged(statusTitle, 'Complete estimate');
+          setTextIfChanged(
+            statusDetail,
+            'All shared and personal fields entered (including any explicit R0 amounts).'
+          );
         } else {
           statusBanner.dataset.state = 'incomplete';
-          statusTitle.textContent = 'Incomplete estimate';
-          statusDetail.textContent =
+          setTextIfChanged(statusTitle, 'Incomplete estimate');
+          setTextIfChanged(
+            statusDetail,
             `Omitted (${estimate.omittedAll.length}): ${estimate.omittedAll.join(', ')}. ` +
-            'Blank fields are excluded from totals — enter 0 where a cost does not apply.';
+            'Blank fields are excluded from totals — enter 0 where a cost does not apply.'
+          );
         }
       }
 
@@ -1376,13 +1407,19 @@
           outPlusOneCard.hidden = false;
           outPlusOneHeadline.textContent =
             `With ${pluralPeople(nextCount)}: ${formatZar(estimate.plusOneSplit.roundedCents)} each`;
-          const savingStr = formatZar(estimate.plusOneSavingsCents);
           const extraUneven = describeUnevenSplit(estimate.plusOneSplit);
-          outPlusOneDetail.textContent =
-            estimate.sharedTotalCents === 0
-              ? `At the same R0 shared cost, adding one more person keeps each share at R0.`
-              : `Saves ${savingStr} per person at the same ${formatZar(estimate.sharedTotalCents)} shared total.` +
-                (extraUneven ? ` ${extraUneven}` : '');
+          if (estimate.sharedTotalCents === 0) {
+            outPlusOneDetail.textContent =
+              'At the same R0 shared cost, adding one more person keeps each share at R0.';
+          } else if (estimate.plusOneSavingsCents === 0) {
+            outPlusOneDetail.textContent =
+              `Saves less than R0.01 per person at the same ${formatZar(estimate.sharedTotalCents)} shared total.` +
+              (extraUneven ? ` ${extraUneven}` : '');
+          } else {
+            outPlusOneDetail.textContent =
+              `Saves ${formatZar(estimate.plusOneSavingsCents)} per person at the same ${formatZar(estimate.sharedTotalCents)} shared total.` +
+              (extraUneven ? ` ${extraUneven}` : '');
+          }
         } else if (estimate.currentSplit && estimate.people.count >= MAX_PEOPLE) {
           outPlusOneCard.hidden = false;
           outPlusOneHeadline.textContent = `Maximum ${MAX_PEOPLE} people reached`;
@@ -1537,12 +1574,12 @@
     }
 
     window.addEventListener('hashchange', () => {
-      applyFragmentFromLocation();
+      applyFragmentFromLocation({ isHashChange: true });
       update();
     });
 
     // Initial load
-    applyFragmentFromLocation();
+    applyFragmentFromLocation({ isHashChange: false });
     update();
   }
 

@@ -110,6 +110,10 @@ a { color: inherit; }
   border: 0;
 }
 
+.print-only {
+  display: none;
+}
+
 .skip-link {
   position: absolute;
   left: 16px;
@@ -1127,9 +1131,25 @@ a { color: inherit; }
   .calc-inputs-col,
   .share-card-cta,
   .packing-card .store-row,
-  .snapshot-banner button,
+  .snapshot-banner,
+  .user-total-box,
+  #personal-breakdown-group,
+  #estimate-status,
   .skip-link {
     display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+  .print-privacy-note {
+    margin: 0 0 10pt;
+    padding: 6pt 9pt;
+    border: 0.75pt solid #999999;
+    border-radius: 6pt;
+    background: #f6f4f1 !important;
+    font-size: 9pt;
+    color: #333333 !important;
   }
 
   .bhero {
