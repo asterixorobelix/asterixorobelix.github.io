@@ -6,15 +6,24 @@ layout: null
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>AfrikaBurn Companion — Your Guide to the Tankwa Karoo</title>
-<meta name="description" content="The unofficial companion app for AfrikaBurn 2026. Offline maps, art installations, theme camps, events, and survival guide. Works without signal." />
-<meta name="keywords" content="AfrikaBurn, Tankwa Karoo, burning man, South Africa, companion app, offline maps, theme camps, art installations" />
+<meta name="color-scheme" content="light dark" />
+<title>Pack for AfrikaBurn 2027 — AfrikaBurn Companion</title>
+<meta name="description" content="Build your packing list and share it with campmates before you leave. Explore the 2026 AfrikaBurn map and guide offline. Independent companion app for iOS and Android." />
+<meta name="keywords" content="AfrikaBurn 2027, Tankwa Karoo, AfrikaBurn packing list, companion app, offline maps, theme camps, art installations, survival kit" />
 <link rel="canonical" href="https://asterixorobelix.github.io/afrikaburn/" />
-<meta property="og:title" content="AfrikaBurn Companion" />
-<meta property="og:description" content="Offline maps, art, camps, and survival guide for AfrikaBurn 2026 in the Tankwa Karoo." />
+<meta property="og:title" content="Pack for AfrikaBurn 2027 — AfrikaBurn Companion" />
+<meta property="og:description" content="Build your packing list and share it with campmates before you leave. Explore the 2026 map and guide offline." />
+<meta property="og:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="AfrikaBurn Companion — Tankwa Town, offline. Map, art, camps and schedule, no signal needed." />
 <meta property="og:locale" content="en_ZA" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://asterixorobelix.github.io/afrikaburn/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Pack for AfrikaBurn 2027 — AfrikaBurn Companion" />
+<meta name="twitter:description" content="Build your packing list and share it with campmates before you leave. Explore the 2026 map and guide offline." />
+<meta name="twitter:image" content="https://asterixorobelix.github.io/afrikaburn/assets/og-image.png" />
 
 <script type="application/ld+json">
 {
@@ -28,7 +37,7 @@ layout: null
     "price": "0",
     "priceCurrency": "ZAR"
   },
-  "description": "Companion app for AfrikaBurn in the Tankwa Karoo, South Africa"
+  "description": "Independent offline companion app for AfrikaBurn 2027 with a customisable packing list, driving directions, and the 2026 Tankwa Town map and guide archive."
 }
 </script>
 
@@ -37,6 +46,13 @@ layout: null
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter+Tight:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="styles.css" />
+<noscript>
+<style>
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .faq-a { max-height: none !important; padding: 0 0 24px 80px !important; }
+  @media (max-width: 640px) { .faq-a { padding: 0 0 18px 46px !important; } }
+</style>
+</noscript>
 <link rel="icon" type="image/png" href="assets/app-icon.png" />
 <link rel="apple-touch-icon" href="assets/app-icon.png" />
 </head>
@@ -47,12 +63,12 @@ layout: null
   <div class="shell nav-inner">
     <a href="#top" class="brand">
       <img class="brand-mark" src="assets/app-icon.png" alt="AfrikaBurn Companion icon">
-      <span>AfrikaBurn <em style="font-style: italic; color: var(--ink-mute);">Companion</em></span>
+      <span>AfrikaBurn <em class="brand-sub">Companion</em></span>
     </a>
-    <nav class="nav-links">
+    <nav class="nav-links" aria-label="Page sections">
       <a href="#features">Features</a>
       <a href="#experience">Inside the app</a>
-      <a href="#map">Map</a>
+      <a href="#map">2026 Map</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a href="#download" class="nav-cta">Get the app</a>
@@ -67,53 +83,60 @@ layout: null
   <div class="shell">
     <div class="hero-meta">
       <span class="mono">S 32° 19' 36" / E 19° 44' 37"</span>
-      <span class="mono">Tankwa Karoo · 2026</span>
+      <span class="mono" id="hero-event-meta">AfrikaBurn 2027 · 26 April – 2 May (SAST)</span>
     </div>
 
-    <h1 class="display hero-title">
-      <span class="line">Welcome</span>
-      <span class="line">home,</span>
-      <span class="line"><em>burner.</em></span>
+    <div class="hero-context mono" id="hero-context" hidden></div>
+
+    <h1 class="display hero-title" id="hero-title">
+      <span class="line">Pack for</span>
+      <span class="line">AfrikaBurn <em>2027</em></span>
     </h1>
 
     <div class="hero-bottom">
-      <p class="hero-lede">
-        Dust, dreams, and radical self-reliance. The companion app for AfrikaBurn in the Tankwa Karoo —
-        <em>offline maps, art, camps, events,</em> and everything you need when there is no signal.
+      <p class="hero-lede" id="hero-lede">
+        Build your packing list and share it with campmates before you leave.
+        <em>Explore the 2026 map and guide offline.</em>
       </p>
 
       <div class="hero-cta-col" id="download">
         <div class="store-row">
-          <a class="store-btn" href="https://apps.apple.com/us/app/afrikaburn-companion-app/id6744274489" aria-label="Download on the App Store">
+          <a class="store-btn" data-store="ios" href="https://apps.apple.com/app/apple-store/id6744274489?pt=119029210&amp;ct=ab27_web&amp;mt=8" aria-label="Download AfrikaBurn Companion on the App Store">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.8-3.1-.8-1.6 0-3 .9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.8 2.4 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.1.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.7-3.9zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.9-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
             <span class="sb-label"><span class="sb-small">Download on the</span><span class="sb-big">App Store</span></span>
           </a>
-          <a class="store-btn ghost" href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn" aria-label="Get it on Google Play">
+          <a class="store-btn ghost" data-store="android" href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn&amp;utm_source=afrikaburn_web&amp;utm_campaign=ab27_web&amp;referrer=utm_source%3Dafrikaburn_web%26utm_medium%3Dlanding%26utm_campaign%3Dab27_web" aria-label="Get AfrikaBurn Companion on Google Play">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.3-9.3v-.8L3.6 2.3zm10.4 10.4l2.5 2.5 3.7-2.1c1-.6 1-1.6 0-2.2l-3.7-2.1-2.5 2.5v1.4zM4.7 2l10.1 5.7-2.5 2.5L4.7 2zm0 20l7.6-8.2 2.5 2.5L4.7 22z"/></svg>
             <span class="sb-label"><span class="sb-small">Get it on</span><span class="sb-big">Google Play</span></span>
           </a>
         </div>
-        <div class="hero-coords">v 2026.1 · iOS 15+ · Android 8+ · 42 MB</div>
+        <div class="hero-coords" id="hero-note">Free · No ads · No accounts · Works offline · 2026 guide archive open now</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ============== COUNTDOWN ============== -->
-<section class="countdown" aria-label="Countdown to AfrikaBurn 2026">
+<section class="countdown" aria-label="AfrikaBurn 2027 dates and countdown">
   <div class="shell">
     <div class="cd-head">
       <div>
-        <div class="mono" style="color: var(--ink-mute); margin-bottom: 8px;">Countdown · AfrikaBurn 2026</div>
-        <h2 class="cd-title">The playa wakes on <em style="font-style: italic; color: var(--sunburn);">27 April 2026</em>.</h2>
+        <div class="mono cd-eyebrow" id="cd-eyebrow">AfrikaBurn 2027 · South African time (SAST)</div>
+        <h2 class="cd-title" id="cd-title">Tankwa Town gathers <em class="accent-em">26 April – 2 May 2027</em>.</h2>
       </div>
-      <div class="mono" style="color: var(--ink-mute);">Tankwa Karoo · Northern Cape · South Africa</div>
+      <div class="mono cd-submeta">Tankwa Karoo · Northern Cape · Bundled guide: 2026 archive</div>
     </div>
-    <div class="cd-grid" id="cd">
-      <div class="cd-unit"><span class="cd-tick" aria-hidden="true"></span><span class="cd-num" id="cd-d">—</span><span class="cd-label">Days</span></div>
-      <div class="cd-unit"><span class="cd-num" id="cd-h">—</span><span class="cd-label">Hours</span></div>
-      <div class="cd-unit"><span class="cd-num" id="cd-m">—</span><span class="cd-label">Minutes</span></div>
-      <div class="cd-unit"><span class="cd-num" id="cd-s">—</span><span class="cd-label">Seconds</span></div>
+    <div class="cd-status" id="cd-status">
+      <p id="cd-status-text">
+        AfrikaBurn 2027 runs 26 April – 2 May 2027 (South African Standard Time, SAST).
+        Build your packing list now and explore the bundled 2026 map and guide archive offline.
+      </p>
+    </div>
+    <div class="cd-grid" id="cd" hidden>
+      <div class="cd-unit"><span class="cd-tick" aria-hidden="true"></span><span class="cd-num" id="cd-d">00</span><span class="cd-label">Days</span></div>
+      <div class="cd-unit"><span class="cd-num" id="cd-h">00</span><span class="cd-label">Hours</span></div>
+      <div class="cd-unit"><span class="cd-num" id="cd-m">00</span><span class="cd-label">Minutes</span></div>
+      <div class="cd-unit"><span class="cd-num" id="cd-s">00</span><span class="cd-label">Seconds</span></div>
     </div>
   </div>
 </section>
@@ -123,88 +146,88 @@ layout: null
   <div class="shell">
     <div class="sec-head reveal">
       <div>
-        <div class="mono" style="color: var(--ink-mute);">§ 01 — Features</div>
+        <div class="mono sec-eyebrow">§ 01 — Features</div>
         <h2>Built for the dust.</h2>
       </div>
       <p>
-        Download it with signal, trust it without. Every feature is engineered for a week
-        in the desert — where the phone towers end and the art begins.
+        Download it with signal, rely on it without. Pack for 2027 with your campmates and browse
+        the 2026 Tankwa Town archive offline — no accounts, no tracking, no reception needed.
       </p>
     </div>
 
     <div class="feat-grid">
       <div class="feat wide reveal">
         <div class="feat-glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6z"/><path d="M9 3v15M15 6v15"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
         </div>
         <div>
           <div class="feat-num">01</div>
-          <h3>Offline maps of the whole Binnekring.</h3>
-          <p>Camps, artworks, toilets, ice, medics — all bundled. Works with no signal, no data, no drama.</p>
+          <h3>Survival Kit packing checklist.</h3>
+          <p>Track water, dust gear and custom camp items before you leave. Share your list or what is still left to pack with campmates over WhatsApp or any messaging app.</p>
         </div>
       </div>
 
       <div class="feat wide reveal">
         <div class="feat-glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6z"/><path d="M9 3v15M15 6v15"/></svg>
         </div>
         <div>
           <div class="feat-num">02</div>
-          <h3>Every registered project in your pocket.</h3>
-          <p>Art, performances, theme camps, mutant vehicles — searchable, filterable, browsable on the couch or in the dust.</p>
+          <h3>Offline 2026 Binnekring map.</h3>
+          <p>Camps, artworks, toilets, ice and medics from the 2026 guide — bundled on-device so you can explore the layout offline and drop custom pins for your camp.</p>
         </div>
       </div>
 
       <div class="feat reveal">
         <div class="feat-glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.5-7-11a7 7 0 0114 0c0 6.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
         </div>
         <div>
           <div class="feat-num">03</div>
-          <h3>Mark your camp.</h3>
-          <p>Long-press anywhere to drop a pin. Find your way home through the dust.</p>
+          <h3>2026 guide archive.</h3>
+          <p>Search art, performances, theme camps, events and mutant vehicles from the 2026 WTF Guide anywhere, anytime.</p>
         </div>
       </div>
 
       <div class="feat reveal">
         <div class="feat-glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M14 20c0-2 2-3.5 4-3.5s3 1 3 3.5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M14 20c0-2 2-3.5 4-3.5s3 1 3 3.5"/></svg>
         </div>
         <div>
           <div class="feat-num">04</div>
           <h3>Family-friendly filter.</h3>
-          <p>Toggle on to only show child-safe camps and events. Plan adventures for the whole crew.</p>
+          <p>Toggle on to focus on child-safe camps and events while browsing the archive or planning with family.</p>
         </div>
       </div>
 
       <div class="feat reveal">
         <div class="feat-glyph">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h13l-4-4M3 12l4 4M21 5v14"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12h13l-4-4M3 12l4 4M21 5v14"/></svg>
         </div>
         <div>
           <div class="feat-num">05</div>
-          <h3>GPS + travel times.</h3>
-          <p>Directions from Cape Town, Ceres and Calvinia, with fuel-stop intel and offline route guidance.</p>
+          <h3>Offline driving directions.</h3>
+          <p>Route notes from Cape Town, Ceres and Calvinia, fuel-stop intel, travel times and GPS coordinates saved offline.</p>
         </div>
       </div>
 
-      <div class="feat full reveal" style="background: var(--ink); color: var(--paper); border-radius: 0;">
-        <div class="feat-glyph" style="border-color: oklch(0.4 0.02 60); color: var(--ochre);">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+      <div class="feat full feat-archive reveal">
+        <div class="feat-glyph feat-archive-glyph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
         </div>
-        <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: end;">
+        <div class="feat-full-grid">
           <div>
-            <div class="feat-num" style="color: var(--ochre);">06</div>
-            <h3 style="color: var(--paper); font-size: clamp(1.8rem, 3.5vw, 2.8rem);">Unlocks when you arrive.</h3>
-            <p style="color: oklch(0.78 0.02 60); font-size: 1rem; max-width: 60ch;">
-              Map and project info stay hidden until the app detects the Tankwa — then everything opens,
-              automatically. No action needed. It's a small ritual: sign into the desert, and the guide appears.
+            <div class="feat-num feat-archive-num">06</div>
+            <h3 class="feat-archive-title">2026 archive open anywhere. 2027 guide when published.</h3>
+            <p class="feat-archive-copy">
+              You can browse the full 2026 map, camps, art and schedule archive right now from anywhere — no arrival required.
+              Once the organisers publish the 2027 WTF Guide and it is bundled into an update ahead of the burn, the new 2027 guide becomes available at event start or on arrival in Tankwa Town.
             </p>
           </div>
-          <div class="mono" style="color: oklch(0.65 0.08 55); font-size: 0.68rem; text-align: right;">
-            S 32° 19' 36"<br/>
-            E 19° 44' 37"<br/>
-            <span style="color: var(--ochre);">● UNLOCK RADIUS 20KM</span>
+          <div class="mono feat-archive-meta">
+            2026 GUIDE ARCHIVE · OPEN NOW<br/>
+            2027 EVENT · 26 APR – 2 MAY (SAST)<br/>
+            <span class="feat-archive-accent">● 100% OFFLINE ONCE INSTALLED</span>
           </div>
         </div>
       </div>
@@ -218,9 +241,9 @@ layout: null
     <div class="sec-head reveal">
       <div>
         <div class="mono">§ 02 — Inside the app</div>
-        <h2>Find your people. <em>Find your way.</em></h2>
+        <h2>Pack ahead. <em>Navigate offline.</em></h2>
       </div>
-      <p>Swipe through the core flows — discover projects, follow the map, and dive into a full write-up for anything that catches your eye.</p>
+      <p>Preview the core flows — prepare your packing list for 2027, inspect the 2026 Binnekring map archive, and explore example 2026 programme listings.</p>
     </div>
 
     <div class="exp-grid">
@@ -230,10 +253,10 @@ layout: null
           <div class="phone-screen">
             <div class="phone-slider" id="phone-slider">
 
-              <!-- Slide 1: home -->
+              <!-- Slide 1: 2026 archive & example schedule -->
               <div class="phone-slide">
-                <div class="ps-top"><span>9:41</span><span>TANKWA · OFFLINE</span></div>
-                <div class="ps-title">Welcome home, <em>burner.</em></div>
+                <div class="ps-top"><span>9:41</span><span>2026 ARCHIVE · OFFLINE</span></div>
+                <div class="ps-title">2026 guide <em>archive.</em></div>
                 <div class="ps-body">
                   <div class="ps-chips">
                     <span class="ps-chip on">All</span>
@@ -244,26 +267,26 @@ layout: null
                   </div>
                   <div class="ps-card">
                     <div class="thumb"></div>
-                    <div class="meta"><div class="t">Through The Prism</div><div class="s">Art · Centre Camp</div></div>
+                    <div class="meta"><div class="t">Through The Prism</div><div class="s">2026 Example · Art · Centre Camp</div></div>
                   </div>
                   <div class="ps-card">
                     <div class="thumb b"></div>
-                    <div class="meta"><div class="t">Dust Palace Saloon</div><div class="s">Theme Camp · K8</div></div>
+                    <div class="meta"><div class="t">Dust Palace Saloon</div><div class="s">2026 Example · Theme Camp</div></div>
                   </div>
                   <div class="ps-card">
                     <div class="thumb c"></div>
-                    <div class="meta"><div class="t">Sunrise Sound Bath</div><div class="s">Event · Thu 05:40</div></div>
+                    <div class="meta"><div class="t">Sunrise Sound Bath</div><div class="s">2026 Schedule Example · Thu 05:40</div></div>
                   </div>
                   <div class="ps-card">
                     <div class="thumb"></div>
-                    <div class="meta"><div class="t">The Clan of Light</div><div class="s">Mutant Vehicle · Roaming</div></div>
+                    <div class="meta"><div class="t">The Clan of Light</div><div class="s">2026 Example · Mutant Vehicle</div></div>
                   </div>
                 </div>
               </div>
 
-              <!-- Slide 2: map -->
+              <!-- Slide 2: 2026 archive map -->
               <div class="phone-slide">
-                <div class="ps-top"><span>MAP</span><span>BINNEKRING</span></div>
+                <div class="ps-top"><span>2026 MAP</span><span>BINNEKRING ARCHIVE</span></div>
                 <div class="ps-title">Offline <em>map.</em></div>
                 <div class="ps-body">
                   <div class="ps-map">
@@ -273,24 +296,24 @@ layout: null
                     <span class="pin" style="left: 78%; top: 68%;"></span>
                     <span class="pin me" style="left: 50%; top: 50%;"></span>
                   </div>
-                  <div style="display: flex; justify-content: space-between; padding: 10px 8px 0; font-family: var(--font-mono); font-size: 0.58rem; color: var(--ink-mute); letter-spacing: 0.08em;">
-                    <span>● ART · ● CAMPS</span>
+                  <div class="ps-map-meta">
+                    <span>● 2026 ART · ● CAMPS</span>
                     <span>0.8 KM · NE</span>
                   </div>
                 </div>
               </div>
 
-              <!-- Slide 3: detail -->
+              <!-- Slide 3: survival kit -->
               <div class="phone-slide">
-                <div class="ps-top"><span>PROJECT</span><span>ART</span></div>
-                <div class="ps-title">Through The <em>Prism.</em></div>
+                <div class="ps-top"><span>SURVIVAL KIT</span><span>2027 PREP</span></div>
+                <div class="ps-title">Packing <em>checklist.</em></div>
                 <div class="ps-body">
-                  <div class="ps-hero"><span class="tag">Centre Camp · Art installation</span></div>
-                  <div class="ps-row"><span class="k">Artist</span><span class="v">Bhungane Collective</span></div>
-                  <div class="ps-row"><span class="k">Bearing</span><span class="v">6 o'clock · 120m</span></div>
-                  <div class="ps-row"><span class="k">Burn time</span><span class="v">Sat 22:00</span></div>
-                  <div class="ps-row"><span class="k">Child safe</span><span class="v">Yes</span></div>
-                  <div class="ps-btn">Show on map</div>
+                  <div class="ps-hero"><span class="tag">Offline checklist · Shareable</span></div>
+                  <div class="ps-row"><span class="k">Water &amp; Food</span><span class="v">3 / 3 packed</span></div>
+                  <div class="ps-row"><span class="k">Dust Shield</span><span class="v">1 / 5 left</span></div>
+                  <div class="ps-row"><span class="k">Camp Gear</span><span class="v">Custom items</span></div>
+                  <div class="ps-row"><span class="k">Campmates</span><span class="v">Share plain text</span></div>
+                  <div class="ps-btn">Share checklist</div>
                 </div>
               </div>
 
@@ -300,32 +323,32 @@ layout: null
       </div>
 
       <div class="exp-content reveal">
-        <div class="label">Three taps deep</div>
-        <h2>Browse. Locate. <em>Arrive.</em></h2>
-        <p>The whole app is tuned for gloved hands, dusty screens and dying batteries. Big targets, fast loads, zero chatter.</p>
+        <div class="label">Offline-first design</div>
+        <h2>Pack. Explore. <em>Arrive ready.</em></h2>
+        <p>Built for pre-burn packing at home and dusty screens in the Tankwa. Everything is bundled on-device with no sign-up and no cell reception required.</p>
 
         <ul class="exp-list" id="exp-list">
-          <li data-idx="0" class="on">
+          <li data-idx="0" class="on" role="button" tabindex="0">
             <span class="exp-list-n">01</span>
-            <span class="exp-list-t">Discover what's out there</span>
+            <span class="exp-list-t">Browse the 2026 guide &amp; example schedule</span>
             <span class="exp-list-arrow">→</span>
           </li>
-          <li data-idx="1">
+          <li data-idx="1" role="button" tabindex="0">
             <span class="exp-list-n">02</span>
-            <span class="exp-list-t">Navigate the Binnekring</span>
+            <span class="exp-list-t">Explore the 2026 Binnekring map offline</span>
             <span class="exp-list-arrow">→</span>
           </li>
-          <li data-idx="2">
+          <li data-idx="2" role="button" tabindex="0">
             <span class="exp-list-n">03</span>
-            <span class="exp-list-t">Drop in for the full story</span>
+            <span class="exp-list-t">Track and share your 2027 packing list</span>
             <span class="exp-list-arrow">→</span>
           </li>
         </ul>
 
         <div class="phone-dots" id="phone-dots">
-          <button class="phone-dot on" data-idx="0" aria-label="Home screen"></button>
-          <button class="phone-dot" data-idx="1" aria-label="Map screen"></button>
-          <button class="phone-dot" data-idx="2" aria-label="Detail screen"></button>
+          <button type="button" class="phone-dot on" data-idx="0" aria-label="2026 guide archive screen"></button>
+          <button type="button" class="phone-dot" data-idx="1" aria-label="2026 offline map screen"></button>
+          <button type="button" class="phone-dot" data-idx="2" aria-label="2027 packing checklist screen"></button>
         </div>
       </div>
     </div>
@@ -337,32 +360,32 @@ layout: null
   <div class="shell">
     <div class="sec-head reveal">
       <div>
-        <div class="mono" style="color: var(--ink-mute);">§ 02.5 — Real screens</div>
+        <div class="mono sec-eyebrow">§ 02.5 — Real screens</div>
         <h2>See it in action.</h2>
       </div>
-      <p>Actual screenshots from the app — what you'll have in your pocket when the dust rolls in.</p>
+      <p>Actual dark-mode screens from the app — your 2027 Survival Kit and driving countdown alongside the bundled 2026 guide and map archive.</p>
     </div>
 
     <div class="ss-scroll reveal">
       <div class="ss-item">
-        <img src="assets/screenshot-home.png" alt="Home screen with event categories" loading="lazy">
-        <p class="ss-caption">Welcome home — discover art, camps, and events</p>
+        <img src="assets/screenshot-kit.png" alt="Survival Kit packing checklist and readiness progress" loading="lazy" width="600" height="1304">
+        <p class="ss-caption">Survival Kit — build &amp; share your 2027 packing list</p>
       </div>
       <div class="ss-item">
-        <img src="assets/screenshot-map.png" alt="Offline map of the event area" loading="lazy">
-        <p class="ss-caption">Offline map with camps, art, and services</p>
+        <img src="assets/screenshot-map.png" alt="Offline 2026 archive map of Tankwa Town" loading="lazy" width="600" height="1304">
+        <p class="ss-caption">2026 archive map — offline camps, art &amp; services</p>
       </div>
       <div class="ss-item">
-        <img src="assets/screenshot-projects.png" alt="Browsable list of theme camps and art projects" loading="lazy">
-        <p class="ss-caption">Browse all registered projects</p>
+        <img src="assets/screenshot-projects.png" alt="2026 archive gallery of registered art and theme camps" loading="lazy" width="600" height="1304">
+        <p class="ss-caption">2026 guide archive — searchable art, camps &amp; vehicles</p>
       </div>
       <div class="ss-item">
-        <img src="assets/screenshot-detail.png" alt="Project detail view with description and location" loading="lazy">
-        <p class="ss-caption">Full details with Show on Map</p>
+        <img src="assets/screenshot-schedule.png" alt="2026 archive daily schedule timeline" loading="lazy" width="600" height="1304">
+        <p class="ss-caption">2026 archive schedule — example daily programme</p>
       </div>
       <div class="ss-item">
-        <img src="assets/screenshot-directions.png" alt="Directions screen with GPS coordinates and travel times" loading="lazy">
-        <p class="ss-caption">Getting there — travel times and GPS</p>
+        <img src="assets/screenshot-directions.png" alt="Directions screen with 2027 countdown and Tankwa Karoo location" loading="lazy" width="600" height="1304">
+        <p class="ss-caption">Getting there — 2027 countdown, GPS &amp; travel times</p>
       </div>
     </div>
   </div>
@@ -373,21 +396,21 @@ layout: null
   <div class="shell">
     <div class="sec-head reveal">
       <div>
-        <div class="mono" style="color: var(--ink-mute);">§ 03 — Binnekring, interactive</div>
-        <h2>Try the map.</h2>
+        <div class="mono sec-eyebrow">§ 03 — 2026 archive map</div>
+        <h2>Explore the 2026 Binnekring.</h2>
       </div>
-      <p>A taste of what you'll have in the dust. Click anywhere to drop your camp pin — long-press in the real app does the same thing.</p>
+      <p>Pan and zoom the 2026 archive layout below for reference. The 2027 layout is added only once published ahead of the burn. Map pin positions are © OpenStreetMap contributors (ODbL).</p>
     </div>
 
-    <div class="map-wrap reveal" id="mapwrap" tabindex="0" role="application" aria-label="2026 event map">
-      <img class="map-img" src="map.jpg" alt="AfrikaBurn 2026 map — Binnekring, theme camps, art and services" draggable="false"/>
+    <div class="map-wrap reveal" id="mapwrap" tabindex="0" role="application" aria-label="AfrikaBurn 2026 archive map">
+      <img class="map-img" src="map.jpg" alt="AfrikaBurn 2026 archive map — Binnekring layout, theme camps, art and services" draggable="false"/>
       <div class="map-hint" id="map-hint">Drag to pan · scroll to zoom</div>
       <div class="map-zoom">
         <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
         <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
-        <button type="button" id="zoom-reset" aria-label="Reset">⤾</button>
+        <button type="button" id="zoom-reset" aria-label="Reset map zoom">⤾</button>
       </div>
-      <div class="map-caption mono">AfrikaBurn 2026 · Official event map</div>
+      <div class="map-caption mono">2026 archive map · Reference layout</div>
     </div>
   </div>
 </section>
@@ -397,36 +420,36 @@ layout: null
   <div class="shell">
     <div class="sec-head reveal">
       <div>
-        <div class="mono" style="color: var(--ink-mute);">§ 04 — FAQ</div>
+        <div class="mono sec-eyebrow">§ 04 — FAQ</div>
         <h2>Things you'll want to know.</h2>
       </div>
-      <p>If we missed something, the <a href="support.html" style="color: var(--sunburn);">support page</a> is a quick reach.</p>
+      <p>If we missed something, the <a href="support.html" class="inline-link">support page</a> is a quick reach.</p>
     </div>
 
     <div class="faq-list" id="faq-list">
       <div class="faq-item open">
-        <button class="faq-q"><span class="faq-n">01</span><span>Do I need signal at the burn?</span><span class="faq-plus">+</span></button>
-        <div class="faq-a">No. Everything is bundled — maps, projects, events, directions — before you leave home. At the Tankwa the app runs entirely offline.</div>
+        <button type="button" class="faq-q"><span class="faq-n">01</span><span>Do I need signal at the burn?</span><span class="faq-plus">+</span></button>
+        <div class="faq-a">No. Everything is bundled on-device — packing list, driving directions, map and guide data — before you leave home. In the Tankwa Karoo the app runs completely offline.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q"><span class="faq-n">02</span><span>Why does content unlock only on arrival?</span><span class="faq-plus">+</span></button>
-        <div class="faq-a">We gate the map and project info behind geofencing so it stays a true companion to being there — not a substitute. Arrive within ~20 km of the event and it all opens automatically.</div>
+        <button type="button" class="faq-q"><span class="faq-n">02</span><span>Can I browse the guide before I arrive?</span><span class="faq-plus">+</span></button>
+        <div class="faq-a">Yes. The bundled 2026 map, camps, art and schedule archive is open to browse anywhere right now, alongside your 2027 packing list and offline directions. Once the 2027 WTF Guide is published and bundled into the app, the new guide becomes available at event start or on arrival in Tankwa Town.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q"><span class="faq-n">03</span><span>Is this the official AfrikaBurn app?</span><span class="faq-plus">+</span></button>
-        <div class="faq-a">No. It's an unofficial companion made by a burner who wanted better offline tooling. Not affiliated with, endorsed by, or produced by AfrikaBurn.</div>
+        <button type="button" class="faq-q"><span class="faq-n">03</span><span>Is this the official AfrikaBurn app?</span><span class="faq-plus">+</span></button>
+        <div class="faq-a">No. It is an independent companion app built by a burner for offline preparation and navigation. It is not affiliated with, endorsed by, or produced by AfrikaBurn.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q"><span class="faq-n">04</span><span>Does it drain my battery?</span><span class="faq-plus">+</span></button>
-        <div class="faq-a">No more than any map app. GPS is only active when you're actively using the map; with airplane mode + app open, a single charge lasts most of a day.</div>
+        <button type="button" class="faq-q"><span class="faq-n">04</span><span>Does a shared link import someone's packing list or pin?</span><span class="faq-plus">+</span></button>
+        <div class="faq-a">No. When a campmate shares a packing list, route note or pin from the app, the details are sent as readable plain text in their message, and the link brings you here to install the app and create your own list or pins offline.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q"><span class="faq-n">05</span><span>What about kids?</span><span class="faq-plus">+</span></button>
-        <div class="faq-a">Toggle the family-friendly filter and the listings collapse down to camps and events flagged as child-appropriate by the creators.</div>
+        <button type="button" class="faq-q"><span class="faq-n">05</span><span>Does it drain my battery?</span><span class="faq-plus">+</span></button>
+        <div class="faq-a">No more than any offline map app. GPS is only active while you use the map; with airplane mode enabled, a single charge lasts most of a day.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q"><span class="faq-n">06</span><span>Is it free?</span><span class="faq-plus">+</span></button>
-        <div class="faq-a">Yes. Free on both stores. No ads, no tracking, no accounts. A gift economy runs on gifts.</div>
+        <button type="button" class="faq-q"><span class="faq-n">06</span><span>Is it free?</span><span class="faq-plus">+</span></button>
+        <div class="faq-a">Yes. Free on both the App Store and Google Play. No ads, no tracking SDKs, no paid tiers and no accounts.</div>
       </div>
     </div>
   </div>
@@ -440,11 +463,11 @@ layout: null
         <div class="foot-h">The Companion</div>
         <h3 class="foot-big">Pack water. Pack patience. <em>Pack this.</em></h3>
         <div class="store-row">
-          <a class="store-btn" href="https://apps.apple.com/us/app/afrikaburn-companion-app/id6744274489" aria-label="Download on the App Store" style="background: var(--paper); color: var(--ink); border-color: var(--paper);">
+          <a class="store-btn foot-store-primary" data-store="ios" href="https://apps.apple.com/app/apple-store/id6744274489?pt=119029210&amp;ct=ab27_web&amp;mt=8" aria-label="Download AfrikaBurn Companion on the App Store">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.9-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.8-3.1-.8-1.6 0-3 .9-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.8 2.4 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.1.8 1.3 0 2.1-1.2 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.6-1-2.7-3.9zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.9-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
             <span class="sb-label"><span class="sb-small">Download on the</span><span class="sb-big">App Store</span></span>
           </a>
-          <a class="store-btn" href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn" aria-label="Get it on Google Play" style="background: transparent; color: var(--paper); border-color: var(--paper);">
+          <a class="store-btn foot-store-ghost" data-store="android" href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn&amp;utm_source=afrikaburn_web&amp;utm_campaign=ab27_web&amp;referrer=utm_source%3Dafrikaburn_web%26utm_medium%3Dlanding%26utm_campaign%3Dab27_web" aria-label="Get AfrikaBurn Companion on Google Play">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.3.3-.6.8-.6 1.4v16.6c0 .6.2 1.1.6 1.4l9.3-9.3v-.8L3.6 2.3zm10.4 10.4l2.5 2.5 3.7-2.1c1-.6 1-1.6 0-2.2l-3.7-2.1-2.5 2.5v1.4zM4.7 2l10.1 5.7-2.5 2.5L4.7 2zm0 20l7.6-8.2 2.5 2.5L4.7 22z"/></svg>
             <span class="sb-label"><span class="sb-small">Get it on</span><span class="sb-big">Google Play</span></span>
           </a>
@@ -464,14 +487,14 @@ layout: null
         <ul>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#features">Features</a></li>
-          <li><a href="#map">Map preview</a></li>
+          <li><a href="#map">2026 map preview</a></li>
           <li><a href="data/locations-2026.geojson">2026 camp and artwork positions (GeoJSON)</a>: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL</li>
         </ul>
       </div>
     </div>
 
     <div class="foot-fine">
-      <span>© 2026 Nathan Stasin · Unofficial companion app. Not affiliated with AfrikaBurn.</span>
+      <span>© 2026–2027 Nathan Stasin · Independent companion app. Not affiliated with or endorsed by AfrikaBurn.</span>
       <span>S 32° 19' 36" / E 19° 44' 37"</span>
     </div>
   </div>
