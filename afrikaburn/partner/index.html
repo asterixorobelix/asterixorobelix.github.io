@@ -61,7 +61,7 @@ layout: null
 <body>
 <main>
   <h1>AfrikaBurn Companion &times; Quagga Portal Integration Kit</h1>
-  <p>Zero-coupling, one-way offline handoff between the online <strong>Quagga Portal</strong> (pre-burn camp management) and <strong>AfrikaBurn Companion</strong> (free, independent, fully offline iOS &amp; Android app for Tankwa Town). No shared login, no live API keys, and zero personal data crossing over.</p>
+  <p>Zero-coupling, one-way offline handoff between the online <strong>Quagga Portal</strong> (pre-burn camp management) and <strong>AfrikaBurn Companion</strong> (free, independent, fully offline iOS &amp; Android app for Tankwa Town). No shared accounts, no live API keys, and no camp rosters, contact details, or medical records crossing over.</p>
 
   <h2>1. Dashboard Tile (Ready to Drop In)</h2>
   <div class="card">
@@ -104,10 +104,10 @@ layout: null
 - Include UID (stable per assignment), SUMMARY, DTSTART, DTEND, LOCATION, DESCRIPTION
 - Works immediately with PR #113 meeting .ics downloads too</pre>
 
-  <h2>4. "Open ERF / Wi-Fi Box in Companion" Deep Link</h2>
-  <p>Drop this URL (or encode it in a QR on camp pages, printed container manifests, or gas tags) to open any Tankwa coordinate straight on Companion's offline map:</p>
-  <pre>https://asterixorobelix.github.io/afrikaburn/pin?lat=-32.51459&amp;lon=19.95495&amp;name=Wi-Fi%20Box</pre>
-  <p>Fallback page live at <a href="https://asterixorobelix.github.io/afrikaburn/pin?lat=-32.51459&lon=19.95495&name=Tankwa%20Gate">asterixorobelix.github.io/afrikaburn/pin</a> (offers one-tap <code>afrikaburn://pin</code> launch, Copy GPS, and Store links).</p>
+  <h2>4. "Open ERF / Site Point in Companion" Deep Link</h2>
+  <p>Drop this URL format (or encode it in a QR on camp pages, printed container manifests, or gas tags) with verified coordinates to open any Tankwa spot straight on Companion's offline map:</p>
+  <pre>https://asterixorobelix.github.io/afrikaburn/pin?lat=-32.51459&amp;lon=19.95495&amp;name=Example%20Camp</pre>
+  <p>Live fallback page (example coordinates): <a href="https://asterixorobelix.github.io/afrikaburn/pin?lat=-32.51459&lon=19.95495&name=Example%20Camp">asterixorobelix.github.io/afrikaburn/pin</a> (offers one-tap <code>afrikaburn://pin</code> launch, Copy GPS, and Store links).</p>
 
   <h2>5. Tankwa Offline Field Notes (Container App Q4, Q12, Q13)</h2>
   <div class="card">
