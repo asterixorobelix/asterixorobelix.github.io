@@ -1,0 +1,682 @@
+[
+    {
+        "Name": "2DaMax",
+        "Description": "The apocalyptical era may be upon us, and we see 2DaMax come Through The Prism as a reflection of our quest to overcome challenges, embrace new horizons, and ultimately survive in a crazy world.",
+        "code": "mv-2damax"
+    },
+    {
+        "Name": "Aaadoons",
+        "Description": "With steel, blood and guts, it once appeared in an episode of 7de Laan.",
+        "code": "mv-aaadoons"
+    },
+    {
+        "Name": "Add to Cart",
+        "Description": "",
+        "code": "mv-add-to-cart"
+    },
+    {
+        "Name": "Alien Abduction",
+        "Description": "This Mutant Vehicle is based on how aliens would mutate a kombi if they were going to AfrikaBurn.",
+        "code": "mv-alien-abduction"
+    },
+    {
+        "Name": "Allure",
+        "Description": "Lo and behold, a mobile party with a lure to entice lost stragglers out of the desert.",
+        "code": "mv-allure"
+    },
+    {
+        "Name": "Appa",
+        "Description": "In the heart of the desert, where fire meets dust and stars whisper secrets, our fluffy six-legged bison, Appa, awakens again. As a guardian of dreams, he glides through the universe, carrying your spirits on a journey beyond time. Nestle into his soft embrace, dance upon his enchanted decks, and lose yourself watching the magic of the flames.",
+        "code": "mv-appa"
+    },
+    {
+        "Name": "ArtVark!",
+        "Description": "A mean-looking beach chair bike with large tyres, made out of rusted mild steel and stainless steel.",
+        "code": "mv-artvark"
+    },
+    {
+        "Name": "B.U.G.",
+        "Description": "",
+        "code": "mv-b-u-g"
+    },
+    {
+        "Name": "Ba-Nana Express",
+        "Description": "A roaming giant banana vehicle transporting the legendary Minions and the legendary burners. Between 2 pm and 4 pm, we will quench your thirst with some craft beer and the coldest fruit juice. Bright by day and shiny at night, we will rock you over the Tankwa roads.",
+        "code": "mv-ba-nana-express"
+    },
+    {
+        "Name": "Bahari – The Woven Wave",
+        "Description": "From the dust rises a living wave of light, sound, and movement. Bahari carries its crew across the Binnekring, turning strangers into shipmates and the desert into an ocean. Find the wave, climb aboard, and dance with us as the desert starts to move.",
+        "code": "mv-bahari-the-woven-wav"
+    },
+    {
+        "Name": "Bahari Ride – The Desert Boat",
+        "Description": "A roaming vessel sailing the sands. Climb aboard, share the journey, and drift through the night with the Bahari crew.",
+        "code": "mv-bahari-ride-the-dese"
+    },
+    {
+        "Name": "Bahari Ski – The Desert Jet Ski",
+        "Description": "When the sea of dust calls, the Bahari Ski answers. The grove cruise – playful and impossible to miss, it’s the spark that keeps the wave moving.",
+        "code": "mv-bahari-ski-the-deser"
+    },
+    {
+        "Name": "Bass On",
+        "Description": "A large pyramid prism.",
+        "code": "mv-bass-on"
+    },
+    {
+        "Name": "Be",
+        "Description": "We want to raise awareness of the Cape honey bee and the important role it plays in the Western Cape’s ecosystem. And everybody just to Be Lekker.",
+        "code": "mv-be"
+    },
+    {
+        "Name": "Bedrock",
+        "Description": "Get ready to rock, burners! Bedrock, the ultimate Flintstones-inspired mutant vehicle, is hitting the Binnekring! This one-of-a-kind, three-seater motorcycle-turned-tuk-tuk is a prehistoric party on wheels. Bedrock will transport you through the dusty streets of Tankwa Town in style with funky tunes and a dash of Yabba-Dabba-Doo charm.",
+        "code": "mv-bedrock"
+    },
+    {
+        "Name": "Betty",
+        "Description": "",
+        "code": "mv-betty"
+    },
+    {
+        "Name": "Big Gina",
+        "Description": "",
+        "code": "mv-big-gina"
+    },
+    {
+        "Name": "Bomberos de la Playa",
+        "Description": "Construido en madera y acero pintado en colores de fuego de la época de 1920. El vehículo parecerá un vehículo de extinción de incendios. Habrá escaleras al lado para la apariencia.",
+        "code": "mv-bomberos-de-la-playa"
+    },
+    {
+        "Name": "Bombocart",
+        "Description": "",
+        "code": "mv-bombocart"
+    },
+    {
+        "Name": "BoogyCorn",
+        "Description": "",
+        "code": "mv-boogycorn"
+    },
+    {
+        "Name": "Boomicorn",
+        "Description": "Boomicorn has a kickass laser shining out of its horn, a fantastic LED-lit fibre mane and a tail that invites burners to get in and cuddle.",
+        "code": "mv-boomicorn"
+    },
+    {
+        "Name": "Cereal Killer’s Munchie Mobile",
+        "Description": "Ever found yourself absolutely Frit!’d on the Binnekring at 3 am with nothing but dust in your stomach? Yeah, us too. We’re here to murder your munchies, one bowl at a time.",
+        "code": "mv-cereal-killer-s-munc"
+    },
+    {
+        "Name": "Chérie Galore",
+        "Description": "",
+        "code": "mv-ch-rie-galore"
+    },
+    {
+        "Name": "Chromatic Cruiser",
+        "Description": "Our Mutant Vehicle is being created as a playful offering to the AfrikaBurn community – a moving moment of connection, laughter, and shared celebration within the Binnekring. Inspired by the spontaneous joy that emerges when strangers become temporary family.",
+        "code": "mv-chromatic-cruiser"
+    },
+    {
+        "Name": "Cloud Cart",
+        "Description": "",
+        "code": "mv-cloud-cart"
+    },
+    {
+        "Name": "Cookie Monster",
+        "Description": "",
+        "code": "mv-cookie-monster"
+    },
+    {
+        "Name": "Crawler",
+        "Description": "The Desert Crawler waits where the highway dissolves into dust. Its ribs of rust and bone grin at the sun, a single headlight staring like an unblinking eye. Wind whistles through its hollow grill, telling stories of long-lost travellers. Some say it moves at night, coughing to life, searching for fuel, for souls, for one last endless ride.",
+        "code": "mv-crawler"
+    },
+    {
+        "Name": "Crazy Bee’s",
+        "Description": "",
+        "code": "mv-crazy-bee-s"
+    },
+    {
+        "Name": "Dark Side of the Lander",
+        "Description": "",
+        "code": "mv-dark-side-of-the-lan"
+    },
+    {
+        "Name": "Dave",
+        "Description": "",
+        "code": "mv-dave"
+    },
+    {
+        "Name": "Debra the Dusty Piesang",
+        "Description": "Quad and scooter cross bike.",
+        "code": "mv-debra-the-dusty-pies"
+    },
+    {
+        "Name": "Delirian Mach 1",
+        "Description": "",
+        "code": "mv-delirian-mach-1"
+    },
+    {
+        "Name": "Die Meerkatjie",
+        "Description": "From beige to psychedelic, from timid to fully expressed, Die Meerkatjie transforms with Tankwa Town, finding his true psychedelic self as he draws his clan together, uniting, expressing, and transforming with the spirit of AfrikaBurn.",
+        "code": "mv-die-meerkatjie"
+    },
+    {
+        "Name": "Die Stof Tafel",
+        "Description": "Our Mutant Vehicle is being created as a playful offering to the AfrikaBurn community – a moving moment of connection, laughter, and shared celebration within the Binnekring. Inspired by the spontaneous joy that emerges when strangers become temporary family.",
+        "code": "mv-die-stof-tafel"
+    },
+    {
+        "Name": "Die Wildebeest",
+        "Description": "Coming in hot and confused! Built for endurance, not elegance, we move as a Confusion – stubborn, glowing, and surprisingly powerful. With a luminous skull leading the charge, we bring lights, lekka beats, humour, and wholehearted connection to the dust.",
+        "code": "mv-die-wildebeest"
+    },
+    {
+        "Name": "Dinky",
+        "Description": "Dinky is a small Mutant Plane. Dinky can also be seen from miles away.",
+        "code": "mv-dinky"
+    },
+    {
+        "Name": "Disco Bean",
+        "Description": "Disco Bean drove Through the Prism and emerged on the other side as a funky rainbow of chaos and fun. The perfect chariot for the crew of Funky Fiasco.",
+        "code": "mv-disco-bean"
+    },
+    {
+        "Name": "The Disco Slug",
+        "Description": "The Disco Slug is a friendly, rainbow-bright, luminous nudibranch lost in the desert, small enough to tread lightly yet still keen to offer a lift to two or three rainbow riders.",
+        "code": "mv-the-disco-slug"
+    },
+    {
+        "Name": "Dragon Bar",
+        "Description": "",
+        "code": "mv-dragon-bar"
+    },
+    {
+        "Name": "DragonWagon",
+        "Description": "",
+        "code": "mv-dragonwagon"
+    },
+    {
+        "Name": "Drome2",
+        "Description": "",
+        "code": "mv-drome2"
+    },
+    {
+        "Name": "Ducktagnion",
+        "Description": "",
+        "code": "mv-ducktagnion"
+    },
+    {
+        "Name": "Dudley",
+        "Description": "",
+        "code": "mv-dudley"
+    },
+    {
+        "Name": "The Dung Beetle",
+        "Description": "More plastic, more fuel, more flame, and a bigger fire.",
+        "code": "mv-the-dung-beetle"
+    },
+    {
+        "Name": "The Dusk Scout",
+        "Description": "Dust Scout is a baby rhino designed to serve as Loki’s support vehicle this year. The shell of this mutant vehicle was used for a major cycling charity event a few years ago to raise awareness and funds for rhino conservation in South Africa. We are recycling the shell and powering it with a 21-year-old Vespa. We are giving it new life as Dust Scout. Loki’s baby.",
+        "code": "mv-the-dusk-scout"
+    },
+    {
+        "Name": "The Dust Piranha",
+        "Description": "A mysterious fish-like creature that we caught, tamed, and now ride over the Binnekring. It feeds on Burn travellers while swimming over the Binnekring.",
+        "code": "mv-the-dust-piranha"
+    },
+    {
+        "Name": "Elephant Herd",
+        "Description": "The original Phantom (fire-breathing matriarch), Snort (rebellious fire-belching teen), and Slurpee (unruly calf). Climb aboard, raise your arm like a trunk, and dance wildly.",
+        "code": "mv-elephant-herd"
+    },
+    {
+        "Name": "Enos Nookie",
+        "Description": "We want to bring more people to the far side of the desert. Bring them to Enos Nookie and also provide a super-serious service to help people get home safely. We want to share the ability to come to our camp, have a great time, and get home.",
+        "code": "mv-enos-nookie"
+    },
+    {
+        "Name": "Eragon",
+        "Description": "",
+        "code": "mv-eragon"
+    },
+    {
+        "Name": "Ezgo Fire Truck",
+        "Description": "",
+        "code": "mv-ezgo-fire-truck"
+    },
+    {
+        "Name": "Fata Morgana Monstrum Deserti",
+        "Description": "Is it real? Is it a mirage? The desert monster was born and found a home in Tankwa. It will amaze you, scare you, and make you wonder how on Earth such a fugly thing can be so cute.",
+        "code": "mv-fata-morgana-monstru"
+    },
+    {
+        "Name": "The Flaming Flamingo",
+        "Description": "",
+        "code": "mv-the-flaming-flamingo"
+    },
+    {
+        "Name": "The Flying Dutchman",
+        "Description": "A pirate ship with DJ decks over the driver’s seat, a dance floor on the front and back of the ship, and music all night, every night on the Binnekring.",
+        "code": "mv-the-flying-dutchman"
+    },
+    {
+        "Name": "Fortunate Son",
+        "Description": "",
+        "code": "mv-fortunate-son"
+    },
+    {
+        "Name": "Foxy Loxy",
+        "Description": "",
+        "code": "mv-foxy-loxy"
+    },
+    {
+        "Name": "Gold Finger",
+        "Description": "A golden finger with a huge prism.",
+        "code": "mv-gold-finger"
+    },
+    {
+        "Name": "Gooi Mielies",
+        "Description": "",
+        "code": "mv-gooi-mielies"
+    },
+    {
+        "Name": "The Great Gappie",
+        "Description": "Found in the deep burbs, just a chill ride that you are welcome to flag down anytime; it carries two passengers in its ‘mini me’.",
+        "code": "mv-the-great-gappie"
+    },
+    {
+        "Name": "Guppy",
+        "Description": "A colourful, small freshwater Mutant known for its ease of care; it is a popular Binnekring pet.",
+        "code": "mv-guppy"
+    },
+    {
+        "Name": "The Habibi Express",
+        "Description": "",
+        "code": "mv-the-habibi-express"
+    },
+    {
+        "Name": "Holy Moly",
+        "Description": "A roly-poly sheep.",
+        "code": "mv-holy-moly"
+    },
+    {
+        "Name": "Howlz’it",
+        "Description": "A wolf-cub sound Mutant delivering deep, primal sounds and pack energy. Offers up a Burn-specific mix of playful and feral.",
+        "code": "mv-howlz-it"
+    },
+    {
+        "Name": "Insight",
+        "Description": "The Insight Art Car explores the mysteries of insight, creating a shared unconscious process. With its dynamic design, lighting effects, and electronic music, it invites participants to explore the interplay of light and shadow.",
+        "code": "mv-insight"
+    },
+    {
+        "Name": "Kelpie",
+        "Description": "Millions of years ago, in the swampy Karoo marshlands, Kelpie, a gentle therapsid, roamed the earth. Fossilised into legend, Kelpie was jolted back to life by the beats of the Binnekring. Journeys across the desert to protect, transport and spread love.",
+        "code": "mv-kelpie"
+    },
+    {
+        "Name": "Kraken",
+        "Description": "",
+        "code": "mv-kraken"
+    },
+    {
+        "Name": "Kuda Kart",
+        "Description": "A cactus. The 35-million-year-old plant.",
+        "code": "mv-kuda-kart"
+    },
+    {
+        "Name": "Kusto the Blue Dream",
+        "Description": "Kusto was created as a futuristic desert exploration vehicle, inspired by retro-futuristic design and post-apocalyptic aesthetics reminiscent of the Mad Max universe.",
+        "code": "mv-kusto-the-blue-dream"
+    },
+    {
+        "Name": "Kwagga Comet",
+        "Description": "",
+        "code": "mv-kwagga-comet"
+    },
+    {
+        "Name": "Lady Bug",
+        "Description": "It’s our Desert Queen BUG. No trailer, No Sound or Fire. Just light-flowing queen vibes, gracefully cruising around doing art appreciation and a bit of dancing at other events.",
+        "code": "mv-lady-bug"
+    },
+    {
+        "Name": "Lamporghini",
+        "Description": "DMT brings you the Lamporghini … a roaming vintage lampshade on wheels, a soft beacon in the dust, a warm glow for wanderers of the desert night.",
+        "code": "mv-lamporghini"
+    },
+    {
+        "Name": "Lekke Rover",
+        "Description": "There goes my love, rocket red. Shoot it up. Shoot it up.",
+        "code": "mv-lekke-rover"
+    },
+    {
+        "Name": "Lemon Ship",
+        "Description": "Is it flying? No! But it’s an aeroplane? Yes, and it’s going to make you fly.",
+        "code": "mv-lemon-ship"
+    },
+    {
+        "Name": "Linda Lovelips 2.0 (Bubblass Edition)",
+        "Description": "A mobile bubble cloud that emerges out of the dust! Her bubble breath spews 8,000 eco-friendly, biodegradable bubbles a minute from her huge red lips.",
+        "code": "mv-linda-lovelips-2-0-b"
+    },
+    {
+        "Name": "Loki",
+        "Description": "Loki the Rhino is the EDM-loving god of mischief. Legend has it that if you tickle his chin just right, you might score yourself a little gift.",
+        "code": "mv-loki"
+    },
+    {
+        "Name": "The Love Box",
+        "Description": "Come in our box. Voluptuous and bright, The Love Box rolls across the dust, gifting Love. The cost to ride – a hug and a vibe. Climb aboard and receive love that should probably require a permit. Side effects may include sweating, weak knees, and falling a little bit in love with absolutely everyone.",
+        "code": "mv-the-love-box"
+    },
+    {
+        "Name": "Luna",
+        "Description": "A roving moon, wandering around the lunar landscape of the Binnekring.",
+        "code": "mv-luna"
+    },
+    {
+        "Name": "Lunatuk",
+        "Description": "",
+        "code": "mv-lunatuk"
+    },
+    {
+        "Name": "MadManKart",
+        "Description": "",
+        "code": "mv-madmankart"
+    },
+    {
+        "Name": "Marc",
+        "Description": "Marc is the Monarch Radiant Chariot. A scarab-inspired chariot, butterfly-powered chariot with the luxury of inviting two royal guests to be escorted on a daily art tour.",
+        "code": "mv-marc"
+    },
+    {
+        "Name": "Marsupial",
+        "Description": "",
+        "code": "mv-marsupial"
+    },
+    {
+        "Name": "Marsupilami",
+        "Description": "Marsupilami Barmy Army roams the dust in a giant red wagon towed by Marsupilami himself. We cruise the Binnekring spreading mischief, magic and connection … gifting crocheted treasures, useful surprises, and ice-cold tequila to willing burners. If you see spots and fur rolling towards you … embrace the nonsense and join the shenanigans!",
+        "code": "mv-marsupilami"
+    },
+    {
+        "Name": "Max",
+        "Description": "",
+        "code": "mv-max"
+    },
+    {
+        "Name": "Miami Vibes",
+        "Description": "",
+        "code": "mv-miami-vibes"
+    },
+    {
+        "Name": "MS Mayday",
+        "Description": "As the Tankwa seas dried and became desert sand, strange, amphibious mutations crawled out onto her shores. Adapted for land, by necessity, but still enjoys a good splash when she can. After a couple of years in dry dock, the MS Mayday is back. Still rescuing lost souls from long walks in the wilderness.",
+        "code": "mv-ms-mayday"
+    },
+    {
+        "Name": "Munchie Mobile",
+        "Description": "",
+        "code": "mv-munchie-mobile"
+    },
+    {
+        "Name": "Mushy",
+        "Description": "",
+        "code": "mv-mushy"
+    },
+    {
+        "Name": "The Naughtylust Family of the Disco Slug",
+        "Description": "A small, crazy, colourful bug-eyed creature with a Naughtylust shell in tow for VIBs.",
+        "code": "mv-the-naughtylust-fami"
+    },
+    {
+        "Name": "No Drama Lama",
+        "Description": "The No-Drama Llamas are being created as roaming sparks of joy – playful companions designed to bring lightness, laughter, and a touch of the surreal to Tankwa Town.",
+        "code": "mv-no-drama-lama"
+    },
+    {
+        "Name": "Odie",
+        "Description": "",
+        "code": "mv-odie"
+    },
+    {
+        "Name": "Oe-aa-sie-sa-wA",
+        "Description": "",
+        "code": "mv-oe-aa-sie-sa-wa"
+    },
+    {
+        "Name": "Old Four Legs",
+        "Description": "A coelacanth from the deep. The sculpted wire frame – with an iridescent, backlit body, limbs, head, and tail – moves, walks, and swims through the gloom.",
+        "code": "mv-old-four-legs"
+    },
+    {
+        "Name": "Ossewa Nova",
+        "Description": "Rising from the dust, a handcrafted gypsy wagon drawn by a buggy, a moving sanctuary of Delightenment. We gather jugglers, musicians, and fellow gypsies into a participatory caravan across the Binnekring.",
+        "code": "mv-ossewa-nova"
+    },
+    {
+        "Name": "Oupa and the Jellyfish",
+        "Description": "Float through Oupa’s mind where Jellyfish glow, wandering memories drift through dust, and hypnotic desert tunes pulse from Ancestral Bloom.",
+        "code": "mv-oupa-and-the-jellyfi"
+    },
+    {
+        "Name": "OwLion",
+        "Description": "The OwLion is a creature of Magic. Owl head full of wisdom, with the strength of the Lion’s body, gliding softly through the desert.",
+        "code": "mv-owlion"
+    },
+    {
+        "Name": "Parallax",
+        "Description": "",
+        "code": "mv-parallax"
+    },
+    {
+        "Name": "Perdus Maximus",
+        "Description": "An ode to ancient Roman transportation. Perdus Maximus is based on the ‘biga’, the two-horse Roman chariot used mainly for racing, transportation, and ceremonies. We offer you the chance to be the Roman emperor you are destined to be.",
+        "code": "mv-perdus-maximus"
+    },
+    {
+        "Name": "Phantom",
+        "Description": "An elephant with a fiery trunk roams the Binnekring, whisking strangers away on a magical journey to nowhere.",
+        "code": "mv-phantom"
+    },
+    {
+        "Name": "Pharaoh’s Drift",
+        "Description": "",
+        "code": "mv-pharaoh-s-drift"
+    },
+    {
+        "Name": "Picnic on Wheels",
+        "Description": "",
+        "code": "mv-picnic-on-wheels"
+    },
+    {
+        "Name": "The Plane",
+        "Description": "At the event, The Plane becomes part of the desert’s visual environment. Participants can encounter it while exploring the playa, take photos, and experience it as a moving art piece that contributes to the event’s creative atmosphere.",
+        "code": "mv-the-plane"
+    },
+    {
+        "Name": "The Prism Weaver",
+        "Description": "A glowing, gliding spider. By day, she sparkles beneath the African sun; by night, she absorbs and refracts the lights around her, scattering colour into the Binnekring.",
+        "code": "mv-the-prism-weaver"
+    },
+    {
+        "Name": "Punkupine",
+        "Description": "A glowing, spiky troublemaker of the Binnekring. Climb on, grab a drink, and get quilly with it. Good vibes, bad decisions, and quills for thrills. Party hard. Ride sharp.",
+        "code": "mv-punkupine"
+    },
+    {
+        "Name": "Quagga Colours",
+        "Description": "",
+        "code": "mv-quagga-colours"
+    },
+    {
+        "Name": "Quaggasmilk",
+        "Description": "Tankwa’s iconic self-sustained electric truck roams the Binnekring again. Craving a slow, decadent journey? Hitch a ride, join the conversation, and find your frequency Through the Prism.",
+        "code": "mv-quaggasmilk"
+    },
+    {
+        "Name": "Quinta Cyclic Petro Keg",
+        "Description": "The Quinta Keg is a monowheel with a sidecar and front wheel for stability and steering. It’s a two-seater and runs on a 150cc scooter engine.",
+        "code": "mv-quinta-cyclic-petro-"
+    },
+    {
+        "Name": "Raziel",
+        "Description": "Twisted steel and sexy appeal. The Keeper of Secrets.",
+        "code": "mv-raziel"
+    },
+    {
+        "Name": "Reflektar",
+        "Description": "",
+        "code": "mv-reflektar"
+    },
+    {
+        "Name": "Refraction Chopper",
+        "Description": "Adorned with a kaleidoscope of colours, intricate designs, and interactive elements, Refraction Chopper invites participants to engage, explore, and even contribute to the ongoing art piece. Each detail tells a story, encouraging conversations and connections among fellow burners.",
+        "code": "mv-refraction-chopper"
+    },
+    {
+        "Name": "Rolene",
+        "Description": "",
+        "code": "mv-rolene"
+    },
+    {
+        "Name": "Roly Poly",
+        "Description": "The inspiration for Roly came from the roly-poly or pill bug. We wanted something otherworldly and to make it look like we wrangled a giant bug into pulling our cart.",
+        "code": "mv-roly-poly"
+    },
+    {
+        "Name": "Ruby Rubik",
+        "Description": "",
+        "code": "mv-ruby-rubik"
+    },
+    {
+        "Name": "S-QBD 3M DM2",
+        "Description": "",
+        "code": "mv-s-qbd-3m-dm2"
+    },
+    {
+        "Name": "Scorpion",
+        "Description": "",
+        "code": "mv-scorpion"
+    },
+    {
+        "Name": "Shellraiser",
+        "Description": "It emerges slowly from the dust, a mechanical tortoise, its wire-frame shell forming a rolling refuge. By day, it ambles, trailing bubbles. By night, the shell pulses with warm, bioluminescent light.",
+        "code": "mv-shellraiser"
+    },
+    {
+        "Name": "Shift Into 5D",
+        "Description": "We click into gear to raise awareness of gender-based violence in South Africa, inviting you to notice power dynamics, question normalised harm, and explore how everyday actions can help create safer, more respectful communities for all.",
+        "code": "mv-shift-into-5d"
+    },
+    {
+        "Name": "Shimmy Shimmy Steam Steam",
+        "Description": "An extension of the Steampunk Saloon – think ethereal feminine magic intertwined with mutant innovation. She is a safe and versatile space with no fixed seating, but a platform that shape-shifts from a burlesque stage to an art tour odyssey wagon to a dance floor for mobile, spontaneous shimmies (with spankings and whiskey on the side, of course). Catch Shimmy in hot pink at night, but climb aboard any time and be whisked away into a world of untold, sensual magic.",
+        "code": "mv-shimmy-shimmy-steam-"
+    },
+    {
+        "Name": "Sisu the Dragon",
+        "Description": "",
+        "code": "mv-sisu-the-dragon"
+    },
+    {
+        "Name": "Skudu",
+        "Description": "The Skudu traverses the plains of AB with finesse. Touch its horn inappropriately, and it will appreciate.",
+        "code": "mv-skudu"
+    },
+    {
+        "Name": "Slurpie",
+        "Description": "",
+        "code": "mv-slurpie"
+    },
+    {
+        "Name": "The Snooze Cruise",
+        "Description": "From city taxi to desert dream-machine. We’ve replaced all seats with a giant circular mattress. Join our horizontal revolution for a slow-motion, plush journey across the dusty Tankwa plains.",
+        "code": "mv-the-snooze-cruise"
+    },
+    {
+        "Name": "Sofari",
+        "Description": "We’re building Sofari – basically a moving sofa for the desert. The name is a mashup of sofa and safari. It’s a chill spot on wheels – just a proper place to put your feet up, have a chat, or take a break from all the dust and madness.",
+        "code": "mv-sofari"
+    },
+    {
+        "Name": "Sokol 1000",
+        "Description": "Sokol 1000 was created as a mutant vehicle inspired by futuristic exploration machines and post-apocalyptic desert vehicles. The goal was to transform a Toyota FJ Cruiser into a sculptural machine that looks like it belongs to an expedition crossing an unknown landscape.",
+        "code": "mv-sokol-1000"
+    },
+    {
+        "Name": "Sparkle Buggy",
+        "Description": "Sparkle Buggy is a fun sparkly mirror ball. Rides around the Burn offering lifts for weary walkers or anyone needing a ride.",
+        "code": "mv-sparkle-buggy"
+    },
+    {
+        "Name": "Spikey",
+        "Description": "Spikey is an organic creature that cocoons and croons to Non-Conventional Seekers of melodic, funky, uplifting Dance Tunes. Emerges daily at 15:30.",
+        "code": "mv-spikey"
+    },
+    {
+        "Name": "Tankwa Saurus Rex",
+        "Description": "A Land Rover Series II that actually lived its life out as a safari vehicle on the farm neighbouring Quaggafontein. It’s mutated to bring Jurassic Park to life – with members dressing to bring these extinct creatures back to life. Dinosaur roars and safari tours.",
+        "code": "mv-tankwa-saurus-rex"
+    },
+    {
+        "Name": "Tankwa Tidal Wave",
+        "Description": "",
+        "code": "mv-tankwa-tidal-wave"
+    },
+    {
+        "Name": "TBD",
+        "Description": "",
+        "code": "mv-tbd"
+    },
+    {
+        "Name": "Tetanus Rex",
+        "Description": "The vehicle is based on a Toyota Land Cruiser that was redesigned to resemble a rugged desert recovery vehicle. Its appearance is intentionally raw and mechanical, inspired by survival machines and improvised engineering.",
+        "code": "mv-tetanus-rex"
+    },
+    {
+        "Name": "Tony",
+        "Description": "",
+        "code": "mv-tony"
+    },
+    {
+        "Name": "The Tow Truck",
+        "Description": "",
+        "code": "mv-the-tow-truck"
+    },
+    {
+        "Name": "Travelling Hedgehog",
+        "Description": "",
+        "code": "mv-travelling-hedgehog"
+    },
+    {
+        "Name": "The Tripping Taurus",
+        "Description": "From the bovine chrysalis, the celestial bull has emerged. Boasts glowing neon iridescence to dazzle and capture the weary Tankwa traveller’s heart.",
+        "code": "mv-the-tripping-taurus"
+    },
+    {
+        "Name": "Tupla",
+        "Description": "",
+        "code": "mv-tupla"
+    },
+    {
+        "Name": "Your Bar",
+        "Description": "This is not just any bar; this is Your Bar, with the best bartenders in all the land.",
+        "code": "mv-your-bar"
+    },
+    {
+        "Name": "Zeus",
+        "Description": "Mutant 101, Mad Max-style. Roaring at a hum, low and slow with a 65 Chevy V8 madness. The sky and thunder god who rules as king of the gods on the Binnekring.",
+        "code": "mv-zeus"
+    },
+    {
+        "Name": "ZOE-GIZM",
+        "Description": "Deep within the dusty Tankwa Town lies a cocoon on the Binnekring awaiting the pulsating music to awaken the butterfly to spread its wings Through the Prism of happiness.",
+        "code": "mv-zoe-gizm"
+    }
+]

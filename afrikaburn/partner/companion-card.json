@@ -1,0 +1,19 @@
+{
+  "name": "AfrikaBurn Companion",
+  "tagline": "Free, offline Tankwa Town map, guide, camp compass & shift reminders. Works with zero signal.",
+  "independenceNotice": "Independent community app — not affiliated with or run by AfrikaBurn.",
+  "landingUrl": "https://asterixorobelix.github.io/afrikaburn/",
+  "iconUrl": "https://asterixorobelix.github.io/afrikaburn/assets/app-icon.png",
+  "appStoreUrl": "https://apps.apple.com/app/apple-store/id6744274489?pt=119029210&ct=quagga_dashboard&mt=8",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn&utm_source=quagga_portal&utm_medium=dashboard&utm_campaign=ab27_partner",
+  "deepLinkPinTemplate": "https://asterixorobelix.github.io/afrikaburn/pin?lat={lat}&lon={lon}&name={urlEncodedName}",
+  "icsImportSupported": true,
+  "openMapData": {
+    "manifest": "https://asterixorobelix.github.io/afrikaburn/data/manifest.json",
+    "locationsGeoJson": "https://asterixorobelix.github.io/afrikaburn/data/maps/locations.geojson",
+    "roadsGeoJson": "https://asterixorobelix.github.io/afrikaburn/data/maps/afrikaburn-roads.geojson",
+    "amenitiesGeoJson": "https://asterixorobelix.github.io/afrikaburn/data/maps/afrikaburn-amenities.geojson",
+    "vectorTilesPmtiles": "https://asterixorobelix.github.io/afrikaburn/data/maps/tankwa-karoo.pmtiles",
+    "license": "ODbL (OpenStreetMap contributors)"
+  }
+}

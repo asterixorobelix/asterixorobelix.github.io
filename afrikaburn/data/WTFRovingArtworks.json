@@ -1,0 +1,26 @@
+[
+    {
+        "Name": "Tankwa Town Performing Arts Guild – Pop-Up Art Activator",
+        "Description": "A roaming temple of sound, ritual, and play that activates art installations across the Binnekring. Each day features a new co-created ceremony blending live music, poetry, and movement. From sunlit mask-making balls to sunrise piano concertos and AfroFunk drum-infused parades, we invite participants into immersive experiences of connection, reverence, and joyful self-expression through sound and story.",
+        "Artist": {
+            "s": "Mahala Crew"
+        },
+        "code": "ra-tankwa-town-performi"
+    },
+    {
+        "Name": "New Stars",
+        "Description": "Soaring above the dust, ‘New Stars’ brings a piece of Balinese sky ritual to the Karoo. Witness illuminated Bebean fish kites form a new constellation, guided by a majestic Janggan bird with a 100-metre tail flowing in South Africa’s colours. This fusion of ancient form and modern technology is a luminous offering for day and night.",
+        "Artist": {
+            "s": "JD Zacharias"
+        },
+        "code": "ra-new-stars"
+    },
+    {
+        "Name": "The Dung Beetle",
+        "Description": "The Dung Beetle is a moving art stage that fights plastic pollution and is powered by creativity and love. We will be visiting art, happenings, and parties – and you can find us by spotting our towering, flaming Beetle. Designed by the amazing Pops (Pierre) to resemble the endangered Namibian desert dung beetle Pachysoma, it is a symbol of regeneration, rebirth, environmental, and stewardship.",
+        "Artist": {
+            "s": "Jeffry Barbee"
+        },
+        "code": "ra-the-dung-beetle"
+    }
+]

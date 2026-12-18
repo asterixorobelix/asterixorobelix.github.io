@@ -1,0 +1,709 @@
+[
+    {
+        "Name": "Burnt Sugar and Salvation",
+        "Description": "Lay down with kindness to yourself all that no longer serves you. Let what has been carried too long be given to the dust and the dusk, your offering as the sun sets, your confession setting you free. The space is safe; the ritual is guided, renewed, and revered. There is no judgement in the space between your heart and mine.",
+        "Artist": {
+            "s": "Monique Woodborne and Salome Schonken"
+        },
+        "code": "ev-burnt-sugar-and-salv",
+        "status": "Monday Day Time, Friday Evening - near Le Petit Paris",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "",
+                "label": "Monday daytime"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:00",
+                "label": "Fri 1 May, 6 pm"
+            }
+        ],
+        "location": "near Le Petit Paris"
+    },
+    {
+        "Name": "Critical Tits Parade",
+        "Description": "A celebration of body freedom and radical self-expression! Join us at the Steampunk Saloon on Saturday at 2 pm for a pastie-making workshop and some burlesque. Our topless parade kicks off at 4:30 pm, ending with a champagne party. Come sparkle, strut, and celebrate! All femme and nonbinary bodies welcome!",
+        "Artist": {
+            "s": "Steampunk Saloon"
+        },
+        "code": "ev-critical-tits-parade",
+        "status": "Saturday 2 pm - Steampunk Saloon",
+        "schedule": [
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Sat 2 May, 2 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "16:30",
+                "label": "Sat 2 May, 4:30 pm"
+            }
+        ],
+        "location": "Steampunk Saloon"
+    },
+    {
+        "Name": "Naked Spectrum",
+        "Description": "What's that walking kaalgat in the desert wearing nothing but boots and looking as colourful as my auntie's home-sewn quilt? It's the Naked Spectrum parading their hue-manness in celebration of their human form. This is a body-positive art walk: undressing to express radical acceptance of our radical selves radically! Please ask for consent before taking any close photographs. Roving in and around the Binnekring to various art walks. Walking for an hour or two.",
+        "Artist": {
+            "s": "Matt-hue"
+        },
+        "code": "ev-naked-spectrum",
+        "status": "Friday from 1(ish) - leaving from Birthday Suits Theme Camp",
+        "schedule": [
+            {
+                "date": "2026-05-01",
+                "time": "13:00",
+                "label": "Fri 1 May, 1 pm"
+            }
+        ],
+        "location": "Birthday Suits Theme Camp"
+    },
+    {
+        "Name": "Quantum Cords",
+        "Description": "Quantum Cords flows in free spirit mode - a roaming oasis for creating art and shared expression in the dust, expanding consciousness and connection. Esoteric insight may arise where guided, with flow toys offered for creative play. Find Meraki by her utility trolley of art boards, blue desert pop-up shade tents, or drifting silk veils.",
+        "Artist": {
+            "s": "Meraki (Siobhan Yoda Balkwill)"
+        },
+        "code": "ev-quantum-cords",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "The Prism Run",
+        "Description": "Unleash your inner light and scatter into scandalous colour on a 5km or 10km loop through the dusty heart of AfrikaBurn. Bring a curated goodie bag, chase ice-cold bubbly, and sprint for one of our coveted, ever-vanishing upcycled medals. Run. Shine. Transform.",
+        "Artist": {
+            "s": "Anette Myburgh"
+        },
+        "code": "ev-the-prism-run",
+        "status": "Thursday 30 April, 7:30 am - Triple Bypass",
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "07:30",
+                "label": "Thu 30 Apr, 7:30 am"
+            }
+        ],
+        "location": "Triple Bypass"
+    },
+    {
+        "Name": "MOOP March",
+        "Description": "You're invited to gather at the OCC, dressed in your finest regalia, to take part in a massive group MOOP swoop. Oh! The things you'll find on the floor in Tankwa Town. This is not a chore, it's a carnival! If you've got a trombone or tambourine, bring it along and help to create a net-positive cacophony.",
+        "Artist": {
+            "s": "Conductor Coco and the MOOP Majorettes"
+        },
+        "code": "ev-moop-march",
+        "status": "Friday 2 pm(ish) - OCC",
+        "schedule": [
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Fri 1 May, 2 pm"
+            }
+        ],
+        "location": "OCC"
+    },
+    {
+        "Name": "DPW Parade",
+        "Description": "In honour of the incredible, inevitable, inexcusable, and indomitable Lady Davina Brown, the DPW crew remixes their identities and cruises around the Binnekring in their work-vehicle chariots. Cheer them on till they run out of gas and start to prowl the suburbs looking for innocent victims.",
+        "Artist": {
+            "s": "DPW Crew"
+        },
+        "code": "ev-dpw-parade",
+        "status": "3 pm(ish)",
+        "schedule": [
+            {
+                "date": "",
+                "time": "15:00",
+                "label": "3 pm(ish)"
+            }
+        ],
+        "location": ""
+    },
+    {
+        "Name": "The Alex Convention",
+        "Description": "Are you Alex? Find an Alex. Only Alex knows. Join the Great Gathering of Alexes. Roll calls, rituals, ridiculousness. Non-Alexes welcome as observers (bribes = snacks). Last year: 8+. This year: Alexocalypse.",
+        "Artist": {
+            "s": "Alexander Fischer"
+        },
+        "code": "ev-the-alex-convention",
+        "status": "Thursday lunchtime",
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "12:00",
+                "label": "Thu 30 Apr, 12 pm"
+            }
+        ],
+        "location": ""
+    },
+    {
+        "Name": "Conscious Couching – Daily Hour",
+        "Description": "A place to relax in the heart of the desert and tune into consciousness, into awareness. Connect in deeper and more intimate conversation where 'awareness of awareness' is foregrounded.",
+        "Artist": {
+            "s": "J"
+        },
+        "code": "ev-conscious-couching-d",
+        "status": "Daily 3 pm–4 pm",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "15:00",
+                "endTime": "16:00",
+                "label": "Mon 27 Apr, 3 pm – 4 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "15:00",
+                "endTime": "16:00",
+                "label": "Wed 29 Apr, 3 pm – 4 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "15:00",
+                "endTime": "16:00",
+                "label": "Thu 30 Apr, 3 pm – 4 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "15:00",
+                "endTime": "16:00",
+                "label": "Fri 1 May, 3 pm – 4 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "15:00",
+                "endTime": "16:00",
+                "label": "Sat 2 May, 3 pm – 4 pm"
+            }
+        ],
+        "location": "Conscious Couching"
+    },
+    {
+        "Name": "Ego Incineration",
+        "Description": "All unclaimed egos from the Ego Check Booth will be incinerated on Friday evening. Feeling heavy? Slightly self-important? Store your ego at the on-site climate-questionable desert vault. Claim checks are limited.",
+        "Artist": {
+            "s": "Joel Brand"
+        },
+        "code": "ev-ego-incineration",
+        "status": "Friday evening",
+        "schedule": [
+            {
+                "date": "2026-05-01",
+                "time": "19:00",
+                "label": "Fri 1 May, 7 pm"
+            }
+        ],
+        "location": "Ego Check Booth"
+    },
+    {
+        "Name": "Sunrise Meditation at SongCatcher",
+        "Description": "Join sunrise meditations, gentle yoga, or simply sit and listen for the echo within. A quiet dreamcatcher reborn in metal and light. A place for peace, stillness, and renewal.",
+        "Artist": {
+            "s": "Charles Starling"
+        },
+        "code": "ev-sunrise-meditation-a",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "06:30",
+                "label": "Mon 27 Apr, 6:30 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "06:30",
+                "label": "Wed 29 Apr, 6:30 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "06:30",
+                "label": "Thu 30 Apr, 6:30 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "06:30",
+                "label": "Fri 1 May, 6:30 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "06:30",
+                "label": "Sat 2 May, 6:30 am"
+            }
+        ],
+        "location": "SongCatcher: The Continuum"
+    },
+    {
+        "Name": "Cereal & Brunch at BabaDoof",
+        "Description": "Join BabaDoof from 9 am to 11 am for bowls, banter, and crunchy comfort. Tuesday to Saturday.",
+        "Artist": {
+            "s": "BabaDoof"
+        },
+        "code": "ev-cereal-brunch-at-bab",
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Wed 29 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Thu 30 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Fri 1 May, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Sat 2 May, 9 am – 11 am",
+                "endTime": "11:00"
+            }
+        ],
+        "location": "BabaDoof"
+    },
+    {
+        "Name": "Antarean Pyramid Party",
+        "Description": "BabaDoof hosts a sunset party at the Antarean Pyramid on Wednesday.",
+        "Artist": {
+            "s": "BabaDoof"
+        },
+        "code": "ev-antarean-pyramid-par",
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "18:00",
+                "label": "Wed 29 Apr, 6 pm"
+            }
+        ],
+        "location": "Antarean Pyramid"
+    },
+    {
+        "Name": "Vegan Brunch at Camp 404",
+        "Description": "The best vegan brunch in Tankwa Town at 11 am(ish). Check the activity board for daily shenanigans.",
+        "Artist": {
+            "s": "Camp 404"
+        },
+        "code": "ev-vegan-brunch-at-camp",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "Mon 27 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "Wed 29 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "Thu 30 Apr, 11 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "Fri 1 May, 11 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "Sat 2 May, 11 am"
+            }
+        ],
+        "location": "Camp 404"
+    },
+    {
+        "Name": "Pancrêpes at Camp DelicioZA",
+        "Description": "Community of big hearts flipping pancrêpes daily from 9 am to 12-ish, or until the batter runs out.",
+        "Artist": {
+            "s": "Camp DelicioZA"
+        },
+        "code": "ev-pancr-pes-at-camp-de",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:00",
+                "label": "Mon 27 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Wed 29 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Thu 30 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Fri 1 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Sat 2 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "location": "Camp DelicioZA"
+    },
+    {
+        "Name": "Tarot Readings",
+        "Description": "Readings run from Wednesday to Saturday, 2 pm to 4 pm.",
+        "Artist": {
+            "s": "Camp Sand Mandala"
+        },
+        "code": "ev-tarot-readings",
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Wed 29 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Thu 30 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Fri 1 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Sat 2 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "location": "Camp Sand Mandala"
+    },
+    {
+        "Name": "Family Therapy",
+        "Description": "Daily family therapy from 11 am in the lounge.",
+        "Artist": {
+            "s": "Family Business at Mad Hatter's Village"
+        },
+        "code": "ev-family-therapy",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "Mon 27 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "Wed 29 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "Thu 30 Apr, 11 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "Fri 1 May, 11 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "Sat 2 May, 11 am"
+            }
+        ],
+        "location": "Mad Hatter's Village"
+    },
+    {
+        "Name": "Mad Hatter's Tea Party",
+        "Description": "Takeover day at 3:30 pm(ish) at Mad Hatter's Lounge.",
+        "Artist": {
+            "s": "Family Business at Mad Hatter's Village"
+        },
+        "code": "ev-mad-hatter-s-tea-par",
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "15:30",
+                "label": "Thu 30 Apr, 3:30 pm"
+            }
+        ],
+        "location": "Mad Hatter's Lounge"
+    },
+    {
+        "Name": "DisFUNKtion Party",
+        "Description": "Main party on Thursday evening at Mad Hatter's lounge.",
+        "Artist": {
+            "s": "DisFUNKtion at Mad Hatter's Village"
+        },
+        "code": "ev-disfunktion-party",
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "20:00",
+                "label": "Thu 30 Apr, 8 pm"
+            }
+        ],
+        "location": "Mad Hatter's Lounge"
+    },
+    {
+        "Name": "Story Time for Kids",
+        "Description": "Story time for kids at 9:30 am at the Little Bookie Nook.",
+        "Artist": {
+            "s": "Huggas and the Little Bookie Nook"
+        },
+        "code": "ev-story-time-for-kids",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:30",
+                "label": "Mon 27 Apr, 9:30 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:30",
+                "label": "Wed 29 Apr, 9:30 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:30",
+                "label": "Thu 30 Apr, 9:30 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:30",
+                "label": "Fri 1 May, 9:30 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:30",
+                "label": "Sat 2 May, 9:30 am"
+            }
+        ],
+        "location": "Huggas and the Little Bookie Nook"
+    },
+    {
+        "Name": "Crème Brûlée at Kreme",
+        "Description": "Crème brûlée served daily at 9 pm.",
+        "Artist": {
+            "s": "Kreme"
+        },
+        "code": "ev-cr-me-br-l-e-at-krem",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "21:00",
+                "label": "Mon 27 Apr, 9 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "21:00",
+                "label": "Wed 29 Apr, 9 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "21:00",
+                "label": "Thu 30 Apr, 9 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "21:00",
+                "label": "Fri 1 May, 9 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "21:00",
+                "label": "Sat 2 May, 9 pm"
+            }
+        ],
+        "location": "Kreme"
+    },
+    {
+        "Name": "MANTIS Dance Ritual",
+        "Description": "Contemporary dance ritual after sunset at La Casa Timeless. Wednesday, Thursday and Friday.",
+        "Artist": {
+            "s": "La Casa Timeless"
+        },
+        "code": "ev-mantis-dance-ritual",
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "18:30",
+                "label": "Wed 29 Apr, 6:30 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "18:30",
+                "label": "Thu 30 Apr, 6:30 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:30",
+                "label": "Fri 1 May, 6:30 pm"
+            }
+        ],
+        "location": "La Casa Timeless"
+    },
+    {
+        "Name": "Nourishment of the Flame",
+        "Description": "Braai-bread broken in ritual gathering. Monday to Saturday, 2 pm to 3 pm.",
+        "Artist": {
+            "s": "The Keepers"
+        },
+        "code": "ev-nourishment-of-the-f",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "14:00",
+                "label": "Mon 27 Apr, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Wed 29 Apr, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Thu 30 Apr, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Fri 1 May, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Sat 2 May, 2 pm – 3 pm",
+                "endTime": "15:00"
+            }
+        ],
+        "location": "The Keepers"
+    },
+    {
+        "Name": "Ice Cream Gifting",
+        "Description": "Ice-cold ice creams and hot banging beats at 12 pm(ish) daily.",
+        "Artist": {
+            "s": "The inside scoop"
+        },
+        "code": "ev-ice-cream-gifting",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "12:00",
+                "label": "Mon 27 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "12:00",
+                "label": "Wed 29 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "12:00",
+                "label": "Thu 30 Apr, 12 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "12:00",
+                "label": "Fri 1 May, 12 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "12:00",
+                "label": "Sat 2 May, 12 pm"
+            }
+        ],
+        "location": "The inside scoop"
+    },
+    {
+        "Name": "Pancakes with Love",
+        "Description": "Delicious pancakes filled with love, served 9 am to 11 am.",
+        "Artist": {
+            "s": "The Pancake People"
+        },
+        "code": "ev-pancakes-with-love",
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:00",
+                "label": "Mon 27 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Wed 29 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Thu 30 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Fri 1 May, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Sat 2 May, 9 am – 11 am",
+                "endTime": "11:00"
+            }
+        ],
+        "location": "The Pancake People"
+    },
+    {
+        "Name": "Steampunk Burlesque Shows",
+        "Description": "Early-evening burlesque shows, then kick off your boots and boogie. Thursday to Saturday.",
+        "Artist": {
+            "s": "The Steampunk Saloon"
+        },
+        "code": "ev-steampunk-burlesque-",
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "18:00",
+                "label": "Thu 30 Apr, 6 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:00",
+                "label": "Fri 1 May, 6 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "18:00",
+                "label": "Sat 2 May, 6 pm"
+            }
+        ],
+        "location": "The Steampunk Saloon"
+    }
+]

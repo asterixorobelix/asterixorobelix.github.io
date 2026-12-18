@@ -1,0 +1,43 @@
+{
+  "version": "2026.1",
+  "eventYear": 2026,
+  "attribution": "Map coordinates derived from OpenStreetMap contributors (ODbL).",
+  "files": {
+    "files/WTFArtworks.json": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/WTFArtworks.json",
+      "version": "2026-a8704673d083"
+    },
+    "files/WTFEvents.json": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/WTFEvents.json",
+      "version": "2026-ad2c5f9ee234"
+    },
+    "files/WTFMutantVehicles.json": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/WTFMutantVehicles.json",
+      "version": "2026-f432ea0ab84d"
+    },
+    "files/WTFPerformances.json": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/WTFPerformances.json",
+      "version": "2026-c2e1f35b553a"
+    },
+    "files/WTFRovingArtworks.json": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/WTFRovingArtworks.json",
+      "version": "2026-9626ccb09ef0"
+    },
+    "files/WTFThemeCamps.json": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/WTFThemeCamps.json",
+      "version": "2026-9526d51e54f3"
+    },
+    "files/maps/locations.geojson": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/maps/locations.geojson",
+      "version": "2026-727a1ec235d8"
+    },
+    "files/maps/afrikaburn-roads.geojson": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/maps/afrikaburn-roads.geojson",
+      "version": "2026-294c1b620cd8"
+    },
+    "files/maps/afrikaburn-amenities.geojson": {
+      "url": "https://asterixorobelix.github.io/afrikaburn/data/maps/afrikaburn-amenities.geojson",
+      "version": "2026-3da78e2f4284"
+    }
+  }
+}

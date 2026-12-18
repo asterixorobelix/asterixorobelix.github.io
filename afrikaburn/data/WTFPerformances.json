@@ -1,0 +1,222 @@
+[
+    {
+        "Name": "Ababumbi Musical Theatre",
+        "Description": "Let’s go, let’s heal with art, and let fun find you.",
+        "Artist": {
+            "s": "Nosicelo Mbili"
+        },
+        "code": "pf-ababumbi-musical-the",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Anvil Shooting",
+        "Description": "BOOM.",
+        "Artist": {
+            "s": "Charl Bothma"
+        },
+        "code": "pf-anvil-shooting",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Art Control Animas",
+        "Description": "Art Control Animas (ACA) is a mobile, playful art project by Art Foundation Animas. A team of four Art Inspectors moves through Tankwa Town to ‘inspect’ artworks.",
+        "Artist": {
+            "s": "Huibert de Jong"
+        },
+        "code": "pf-art-control-animas",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "August – Magic Happens in the Dust",
+        "Description": "I am a magician and love to entertain you with my magic at AfrikaBurn. I roam the dust with my props, drifting through the camps and open spaces. If you see me, come and say hello; I’ll show you a few magical moments right there in the dust. Or we can set a time, and I’ll bring the magic to your camp … because at AfrikaBurn, magic truly happens in the dust.",
+        "Artist": {
+            "s": ""
+        },
+        "code": "pf-august-magic-happens",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Azania WOZA",
+        "Description": "WOZA! Come as You Are. A roving burst of colour, rhythm, and spirit! Join dancers, drummers, and giant puppets in this living artwork that invites you to play, dance, and add your own touch. Pick, stick, move, and shine. WOZA! is a joyful call to be yourself and celebrate together in full colour.",
+        "Artist": {
+            "s": "Zizipho Gcasamba"
+        },
+        "code": "pf-azania-woza",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Healing Through Storytelling",
+        "Description": "Gather around the fire for a powerful, immersive experience where voices rise in folk tales, spoken word, and rhythmic music. Feel the warmth of community, ignite self-expression, and discover healing through shared stories, indigenous sounds, and movement. An intimate, spontaneous gathering that sparks connection, creativity, and timeless tradition. An unforgettable journey into collective healing.",
+        "Artist": {
+            "s": "Akhona Shinga"
+        },
+        "code": "pf-healing-through-stor",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Hourglass Surprise",
+        "Description": "At what time is it? What is it? Who is it? None of us knows, but the glass-locked dust can tell you it may be soon.",
+        "Artist": {
+            "s": "Antonin Barbet"
+        },
+        "code": "pf-hourglass-surprise",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Illuminaartjie Beyond the Spectrum",
+        "Description": "Come and immerse yourself in a real-time projection mapping. For an unreal experience and visual connection to the artwork, I’m choosing to project on. Beware of a texture overdose!",
+        "Artist": {
+            "s": "Andrew Parker"
+        },
+        "code": "pf-illuminaartjie-beyon",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "MU|NAMAHIHESA",
+        "Description": "A wall of stone, clay, and ochre built by the Khoikhoi First Nation artists. Painted with earth, come and be part of this living rock art. Ancestral stories, music, and fire will bring this wall to life, celebrating the first artists of this land we call Tankwa Karoo.",
+        "Artist": {
+            "s": "Toroga Denver"
+        },
+        "code": "pf-mu-namahihesa",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "|Naeb / Naelstring / Umbilical Cord",
+        "Description": "A powerful site-specific performance by Nama Khoi Productions exploring land, memory, and belonging. When Badas searches for her missing child, her journey reveals a deeper search for stolen history and identity. Guided by the ancient midwife ǂKhammas, the story asks: what happens when the umbilical cord between land and people is cut?",
+        "Artist": {
+            "s": "Geralt Cloete"
+        },
+        "code": "pf-naeb-naelstring-umbi",
+        "status": "29 April at 3 pm and 1 May at 10 am and 3 pm",
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "15:00",
+                "label": "Wednesday 29 April, 3 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Friday 1 May, 10 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "15:00",
+                "label": "Friday 1 May, 3 pm"
+            }
+        ],
+        "location": ""
+    },
+    {
+        "Name": "Tankwa Town Fairies",
+        "Description": "As the desert sky glows gold and violet, Miss Tankwa Karoo 2025, Sonia Mayor, and her troupe of Town Fairies emerge to dance among the people, swirling through the dust in movement and dance. The experience culminates in a knighting ceremony, where participants are gifted their own fairy wings, crowns, or wands. This ceremony invites participants to join the ever-growing order of the Tankwa Karoo Fairies.",
+        "Artist": {
+            "s": "Sonia Mayor"
+        },
+        "code": "pf-tankwa-town-fairies",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "The Abstract Spectrum",
+        "Description": "The Abstract Spectrum is a vibrant fusion of sound, art, and emotion, where DJs engage with the crowd while telling a story through music, creating an immersive experience. Blending rhythm, colour, and connection, we transform spaces into living art, inviting audiences to feel, reflect, dance, and discover new dimensions of creativity.",
+        "Artist": {
+            "s": "Reabetswe Makhambeni"
+        },
+        "code": "pf-the-abstract-spectru",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "The Dance of 1,000 Flames",
+        "Description": "The biggest Fire Dancing Jam in Africa! Gathered around the Clan before it burns on Saturday, all the fire dancers of Burn will share their love of Fire and Flow with you. NB: Fire Dancers must meet at Sunset on Saturday at the Clan to be Safety Briefed before Spinning. Any experienced spinners welcome! More info at Camp 404.",
+        "Artist": {
+            "s": "Caitlin Leigh"
+        },
+        "code": "pf-the-dance-of-1-000-f",
+        "schedule": [
+            {
+                "date": "2026-05-02",
+                "time": "18:00",
+                "label": "Saturday 2 May, sunset"
+            }
+        ],
+        "location": "The Clan"
+    },
+    {
+        "Name": "The Herald",
+        "Description": "A masked chorus of otherworldly outsiders arrives unexpectedly during a tumultuous time. These interplanetary messengers aren’t here to judge, but rather to bear witness to a defining Earthly moment. After all, who could resist the urge to stop and stare for a while, given the circumstances? So be on your best behaviour. Or worst. Whatever you think is most appropriate. Either way, they’ll be watching.",
+        "Artist": {
+            "s": "Kyla Davis"
+        },
+        "code": "pf-the-herald",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "The Last Drop",
+        "Description": "‘The Last Drop’ is a powerful 10-minute physical theatre production portraying the harsh water struggles faced by the citizens of Makhanda. Performed in expressive masks with no dialogue, the play relies on raw body language to tell a deeply human story.",
+        "Artist": {
+            "s": "Ntomboxolo Donyeli"
+        },
+        "code": "pf-the-last-drop",
+        "status": "29 April at 3 pm and 1 May at 10 am and 3 pm",
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "15:00",
+                "label": "Wednesday 29 April, 3 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Friday 1 May, 10 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "15:00",
+                "label": "Friday 1 May, 3 pm"
+            }
+        ],
+        "location": ""
+    },
+    {
+        "Name": "The Unbirthday Party",
+        "Description": "Celebrate your unbirthday every day in the whackiest of ways at the Burn!",
+        "Artist": {
+            "s": "Natalie Stewart"
+        },
+        "code": "pf-the-unbirthday-party",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Whispers of the Earth",
+        "Description": "A quiet installation shaped from stone, rope, glass, and light. A solitary pillar rises from the soil beneath a fragile circular frame, where delicate glass drops hang like suspended breaths. As sun and night light move across them, they scatter reflections of the desert and those who wander through. Seen from afar, the structure becomes a gentle beacon in the AfrikaBurn, drawing travellers inward toward stillness, memory, and the soft voice of the land.",
+        "Artist": {
+            "s": "Mluleki Titi"
+        },
+        "code": "pf-whispers-of-the-eart",
+        "schedule": [],
+        "location": ""
+    },
+    {
+        "Name": "Zazi Fashion Forward",
+        "Description": "A collective of innovators and creative, visionary artists is passionate about providing fashion, art, creativity, and self-expression.",
+        "Artist": {
+            "s": "Andisiwe Meje"
+        },
+        "code": "pf-zazi-fashion-forward",
+        "schedule": [],
+        "location": ""
+    }
+]

@@ -1,0 +1,2988 @@
+[
+    {
+        "Name": "/Kaggen Meets Rainbow Dancers",
+        "Description": "/Kaggen Meets Rainbow Dancers is an indigenous-inspired Theme Camp rooted in storytelling, ceremony, and living heritage. We gather as a village of wisdom keepers, artists, healers, and dancers, weaving water, word, and womb into shared experience. Through ritual, craft, and conversation, we honour ancestral memory while co-creating a vibrant, inclusive space of connection, culture, and conscious celebration.",
+        "code": "kag",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.514461,
+        "longitude": 19.949417
+    },
+    {
+        "Name": "ABnB",
+        "Description": "Nestled in the dust you will find a safe haven for those of you looking to chill and connect. Morning collabs, afternoon loud-ish hydrating shindigs, and evening personalised elixirs. You may want to stay for an hour, a night, or a day; the choice is yours.",
+        "code": "abn",
+        "status": "Fam • 24hours",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "24hours"
+        ],
+        "latitude": -32.512604,
+        "longitude": 19.95635
+    },
+    {
+        "Name": "Alegra Space Station",
+        "Description": "We will find you at the Binnekring (2 pm to 4 pm) to gift you the best craft beer (brewed by our camp members) and the coldest juice. We host adult-SIZED games (get your mind out of the gutter), so if you want to play, find us (and bring the kids, too).",
+        "code": "ass",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "14:00",
+                "label": "Craft Beer & Juice Gifting: Mon 27 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Craft Beer & Juice Gifting: Wed 29 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Craft Beer & Juice Gifting: Thu 30 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Craft Beer & Juice Gifting: Fri 1 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Craft Beer & Juice Gifting: Sat 2 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "latitude": -32.51168,
+        "longitude": 19.958484
+    },
+    {
+        "Name": "BabaDoof",
+        "Description": "BabaDoof: Noun /’b:. bə.du:f/ Etymology: From Baba (‘Guardians Of’) + Doof (‘The Party’) Our legendary Cereal Killers Munchie Mobile serves crunchy comfort to dusty dancers and sunrise survivors. Join us at our camp from 9 am to 11 am (Tuesday–Saturday), on Wednesday at sunset for the Antarean Pyramid Party, or for the nightly BassBanging Bashes for bowls, banter, fire performances and full-blown chaos.",
+        "code": "bad",
+        "status": "Fam • Morning, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "nighttime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Cereal & Brunch at BabaDoof: Wed 29 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Cereal & Brunch at BabaDoof: Thu 30 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Cereal & Brunch at BabaDoof: Fri 1 May, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Cereal & Brunch at BabaDoof: Sat 2 May, 9 am – 11 am",
+                "endTime": "11:00"
+            }
+        ],
+        "latitude": -32.512578,
+        "longitude": 19.954034
+    },
+    {
+        "Name": "Bee-Have",
+        "Description": "Inspired by the unity of a beehive, we believe in working together, supporting one another, and creating an atmosphere of mutual respect and shared effort. Our camp offers a cuddle puddle, the one and only beehive stage, where we’ll host sound, meditation, and yoga journeys (mainly in the mornings), and performances and workshops (in the afternoons).",
+        "code": "bee",
+        "status": "Morning, Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.515393,
+        "longitude": 19.95113
+    },
+    {
+        "Name": "Bioskop & Bangaz",
+        "Description": "Bioskop & Bangaz is a space to share; it’s about learning and teaching through film, music, and art. Or you can pull through to just relax and enjoy the vibes.",
+        "code": "bio",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.511423,
+        "longitude": 19.953315
+    },
+    {
+        "Name": "Birthday Suits",
+        "Description": "Birthday Suits is a naturist camp and The Power Shower is our gift. Participants enjoy a naturist experience by queuing naked for the shower and receiving a warm, soapy wash. Cold orange juice during shower hour, and in the afternoon and evening, our space is open for poetry, storytelling, and art workshops.",
+        "code": "bds",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-05-01",
+                "time": "13:00",
+                "label": "Naked Spectrum: Fri 1 May, 1 pm"
+            }
+        ],
+        "latitude": -32.513648,
+        "longitude": 19.953918
+    },
+    {
+        "Name": "Bloody Mzuris",
+        "Description": "We’ll be producing and distributing Bloody Marys with a little bit of a Kenyan twist. ‘Mzuri’ means ‘good’ in Kiswahili, and we’ll be bringing some Kenyan flair and accent to the camp and the drink. We’ll make our ‘Bloody Mzuris’ with a Kenyan equivalent to vodka, and we’ll bring some Kenya-inspired spices to add to the drinks too.",
+        "code": "blm",
+        "status": "Fam(ish) • Morning",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning"
+        ],
+        "latitude": -32.516673,
+        "longitude": 19.951641
+    },
+    {
+        "Name": "Bull’s Eye",
+        "Description": "Need a break from stomping the dust? Relax and refuel in the afternoon-ish at our Dinner in the Desert. We’re firing up the braai to bring you potjie (veg) with a drink. Bring a bowl/mug/cup, meet people, and refuel before the night ahead.",
+        "code": "bey",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.512584,
+        "longitude": 19.953459
+    },
+    {
+        "Name": "Burning Mail",
+        "Description": "Each year, Tankwa Town’s official post office, Burning Mail, is the place where burners write postcards to anywhere in the world. We offer this service from our post office tent or from our mobile postal van. We also offer an inter-camp postal delivery service and send messages to the Universe.",
+        "code": "bma",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.515993,
+        "longitude": 19.950924
+    },
+    {
+        "Name": "Buttery Beasts",
+        "Description": "Slithering, squawking, hopping, and hissing into Tankwa Town with the most convenient of convenience stores. Greasemonkeys fix what you’ve broken; Beasts help you find what you’ve forgotten! On market days, we have hot food, cold drinks, buttery beats, and reptilian cosmetic enhancements; other times, ring the bell for Beastly assistance.",
+        "code": "but",
+        "status": "Fam(ish) • Morning",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning"
+        ],
+        "latitude": -32.515267,
+        "longitude": 19.950366
+    },
+    {
+        "Name": "Camp 404",
+        "Description": "Feeling lost? We are also not found. 404 is a blanket fort of confused and delicious nonsense. Our 24/7 lounge is a comfy, safe space with snacks, games, downtempo tunes, and lamps to talk to. Join us at 11 am(ish) for the best vegan brunch in Tankwa Town. Check our activity board for daily shenanigans.",
+        "code": "404",
+        "status": "Fam(ish) • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "Vegan Brunch at Camp 404: Mon 27 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "Vegan Brunch at Camp 404: Wed 29 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "Vegan Brunch at Camp 404: Thu 30 Apr, 11 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "Vegan Brunch at Camp 404: Fri 1 May, 11 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "Vegan Brunch at Camp 404: Sat 2 May, 11 am"
+            }
+        ],
+        "latitude": -32.517222,
+        "longitude": 19.951131
+    },
+    {
+        "Name": "Camp Why Not",
+        "Description": "Camp Why Not is a desert playground of music, joy, and delicious surprises. Dance at the Why Not Stage and party through the night until sunrise … sometimes beyond. Refuel with Why Not Fries, sunrise coffee, Turkish delight, and fresh drinking water. Keep an eye out for roaming art and unexpected gifts. Magic appears when you least expect it.",
+        "code": "cwn",
+        "status": "Fam(ish) • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "22:00",
+                "label": "Why Not Stage – Night Party: Mon 27 Apr, 10 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "22:00",
+                "label": "Why Not Stage – Night Party: Wed 29 Apr, 10 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "22:00",
+                "label": "Why Not Stage – Night Party: Thu 30 Apr, 10 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "22:00",
+                "label": "Why Not Stage – Night Party: Fri 1 May, 10 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "22:00",
+                "label": "Why Not Stage – Night Party: Sat 2 May, 10 pm"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "08:00",
+                "label": "Sunrise Coffee & Fries: Mon 27 Apr, 8 am – 10 am",
+                "endTime": "10:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "08:00",
+                "label": "Sunrise Coffee & Fries: Wed 29 Apr, 8 am – 10 am",
+                "endTime": "10:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "08:00",
+                "label": "Sunrise Coffee & Fries: Thu 30 Apr, 8 am – 10 am",
+                "endTime": "10:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "08:00",
+                "label": "Sunrise Coffee & Fries: Fri 1 May, 8 am – 10 am",
+                "endTime": "10:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "08:00",
+                "label": "Sunrise Coffee & Fries: Sat 2 May, 8 am – 10 am",
+                "endTime": "10:00"
+            }
+        ],
+        "latitude": -32.513062,
+        "longitude": 19.958682
+    },
+    {
+        "Name": "Camp DelicioZA",
+        "Description": "Camp DelicioZA is a community of big hearts that flip ‘pancrêpes’ daily during the Burn from 9 am to 12-ish (or until the batter runs out!). We also host DJ performances in the evenings and every night from sunset to sunrise; we keep our campfires burning, offering a welcoming safe space for wandering souls.",
+        "code": "del",
+        "status": "Fam • All Night",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "allNight"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:00",
+                "label": "Pancrêpes at Camp DelicioZA: Mon 27 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Pancrêpes at Camp DelicioZA: Wed 29 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Pancrêpes at Camp DelicioZA: Thu 30 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Pancrêpes at Camp DelicioZA: Fri 1 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Pancrêpes at Camp DelicioZA: Sat 2 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.512695,
+        "longitude": 19.956866
+    },
+    {
+        "Name": "Camp Sand Mandala",
+        "Description": "Step into our cosy camp for mystical tarot readings. The cards help uncover patterns, blocks, and hidden opportunities, offering clarity on your path. Readings run from Wednesday to Saturday, 2 pm to 4 pm. Come by to connect, reflect, and take a thoughtful pause in the desert!",
+        "code": "sam",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Tarot Readings: Wed 29 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Tarot Readings: Thu 30 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Tarot Readings: Fri 1 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Tarot Readings: Sat 2 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "latitude": -32.511867,
+        "longitude": 19.952524
+    },
+    {
+        "Name": "Chakana",
+        "Description": "Welcome to Chakana. At AfrikaBurn, we’re creating a 5-metre celestial dome – a glowing, carpeted sanctuary in the desert where dust turns to magic. Step inside and you’ll find cascading textiles overhead, radiant star lanterns lighting the night, and a lush bohemian lounge layered with rugs and cushions. Chakana is a shaded oasis for connection and rest.",
+        "code": "cha",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.511819,
+        "longitude": 19.952999
+    },
+    {
+        "Name": "Close Encounters (of the Thirst Kind)",
+        "Description": "An intergalactic pit stop for weary travellers with a hop-on-hop-off mutant transport service. Drinks (cosmic shooters) will be provided in camp and on our bus. Camp serves as a bus stop for our Mutant to collect explorers to join us for journeys out on the Binnekring. Set times will be posted daily for drinks and trips.",
+        "code": "cet",
+        "status": "Another Special Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "other"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "14:00",
+                "label": "Drinks & Trips: Mon 27 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Drinks & Trips: Wed 29 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Drinks & Trips: Thu 30 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Drinks & Trips: Fri 1 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Drinks & Trips: Sat 2 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "latitude": -32.510979,
+        "longitude": 19.95195
+    },
+    {
+        "Name": "Concept Ground Control",
+        "Description": "Calling all passengers departing on Concept! Come visit our check-in counters, collect your boarding pass (no boarding without it!), check our daily departure schedule and, if you’re lucky, you may get a pre-departure drink or snack! Check-in times are 11 am to 2 pm daily! Let’s all take off together!",
+        "code": "cgc",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "Check-in: Mon 27 Apr, 11 am – 2 pm",
+                "endTime": "14:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "Check-in: Wed 29 Apr, 11 am – 2 pm",
+                "endTime": "14:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "Check-in: Thu 30 Apr, 11 am – 2 pm",
+                "endTime": "14:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "Check-in: Fri 1 May, 11 am – 2 pm",
+                "endTime": "14:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "Check-in: Sat 2 May, 11 am – 2 pm",
+                "endTime": "14:00"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "15:00",
+                "label": "Departure with Drinks: Mon 27 Apr, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "15:00",
+                "label": "Departure with Drinks: Wed 29 Apr, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "15:00",
+                "label": "Departure with Drinks: Thu 30 Apr, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "15:00",
+                "label": "Departure with Drinks: Fri 1 May, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "15:00",
+                "label": "Departure with Drinks: Sat 2 May, 3 pm – 5 pm",
+                "endTime": "17:00"
+            }
+        ],
+        "latitude": -32.512034,
+        "longitude": 19.952579
+    },
+    {
+        "Name": "Copacabana",
+        "Description": "A Brazilian, Latin and South American-inspired Theme Camp celebrating the region’s rich cultures through food, dance, and music.",
+        "code": "cop",
+        "status": "Night Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "nighttime"
+        ],
+        "latitude": -32.513316,
+        "longitude": 19.953754
+    },
+    {
+        "Name": "Cosmic Canvas",
+        "Description": "Cosmic Canvas is a UV and metallic face-painting playground inviting you to express yourself Through the Prism. Join us for painting sessions by day and glow transformations by night. Open daily for two-hour shifts (day and evening). Come connect, and leave a little more luminous than you arrived.",
+        "code": "cos",
+        "status": "Fam • Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Art Shifts – Daytime: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Art Shifts – Daytime: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Art Shifts – Daytime: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Art Shifts – Daytime: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Art Shifts – Daytime: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "18:00",
+                "label": "Art Shifts – Evening: Mon 27 Apr, 6 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "18:00",
+                "label": "Art Shifts – Evening: Wed 29 Apr, 6 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "18:00",
+                "label": "Art Shifts – Evening: Thu 30 Apr, 6 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:00",
+                "label": "Art Shifts – Evening: Fri 1 May, 6 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "18:00",
+                "label": "Art Shifts – Evening: Sat 2 May, 6 pm – 8 pm",
+                "endTime": "20:00"
+            }
+        ],
+        "latitude": -32.511948,
+        "longitude": 19.95788
+    },
+    {
+        "Name": "Cosmic CommuniTea Camp",
+        "Description": "A cosy gathering of friends, drawn together to explore the true meaning of chosen family. In a warm, welcoming space, we serve a variety of teas and conduct daily workshops while embracing vulnerability, curiosity, and sincere compassion. Here, heartfelt conversations unfold naturally, fostering genuine connection and mutual care in a nurturing environment where everyone feels truly seen and supported.",
+        "code": "cct",
+        "status": "Fam(ish) • Morning, Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "14:00",
+                "label": "Tea & Workshops: Mon 27 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Tea & Workshops: Wed 29 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Tea & Workshops: Thu 30 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Tea & Workshops: Fri 1 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Tea & Workshops: Sat 2 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "latitude": -32.516289,
+        "longitude": 19.95124
+    },
+    {
+        "Name": "cRacKPoT",
+        "Description": "cRacKPoT is our giant wooden teapot. It has a fire inside where we gift tea to little burners who might be cold and want a space to make friends while playing on some instruments they found in the desert, and we all start singing and drink lots and lots and lots of tea.",
+        "code": "cra",
+        "status": "Morning, Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.515531,
+        "longitude": 19.951412
+    },
+    {
+        "Name": "Curiosity at Mad Hatter’s Village",
+        "Description": "Camp CurioCity is a mischievous global collective of curious minds, uniting members from around the world … some with over 20 years in entertainment and production. We blend absurdity, intellect, and playful debauchery into unforgettable experiences. We build bold ideas, spark unexpected connections, and challenge the ordinary with eccentric flair.",
+        "code": "cur",
+        "status": "Fam(ish) • Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "nighttime"
+        ],
+        "latitude": -32.518257,
+        "longitude": 19.951605
+    },
+    {
+        "Name": "Cymatica at Mad Hatter’s Village",
+        "Description": "CYMATICA is a sound camp from Miami, Florida. We join Mad Hatter’s village every year and bring music and cheer. We are activating the ‘Miniscule of Sound’ this year. The smallest nightclub on the Tankwa. Find it, feel it, be it! You create the space.",
+        "code": "cym",
+        "status": "Fam • Day Time, Night Time, All Night",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "latitude": -32.517784,
+        "longitude": 19.951425
+    },
+    {
+        "Name": "disko dolce",
+        "Description": "disko dolce, where the essence of the good life is celebrated through the joy of dancing and the sweetness of connection. Join us for our pasta parties, energising workouts, and unforgettable nights on the dance floor. Live the dolce vita with us!",
+        "code": "did",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.51272,
+        "longitude": 19.955567
+    },
+    {
+        "Name": "DisFUNKtion at Mad Hatter’s Village",
+        "Description": "Please join our DisFUNKtional family. Friendly vibes, BIG lasers, warm fire hoods in the evenings, chilled sounds, fun and games. It’s our second year as part of the Mad Hatter’s Village. In addition to the above afternoon activities, we offer French crêpes for a few mornings. Our main party is on Thursday evening at Mad Hatter’s lounge.",
+        "code": "dis",
+        "status": "Fam • Morning, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "nighttime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "20:00",
+                "label": "DisFUNKtion Party: Thu 30 Apr, 8 pm"
+            }
+        ],
+        "latitude": -32.517658,
+        "longitude": 19.951831
+    },
+    {
+        "Name": "DMT",
+        "Description": "DMT is a desert family brought together by music, love, and community. We share acoustic grooves and soulful electronic journeys, creating a warm space for locals and internationals alike. Built through endless collaborations and genuine camaraderie, our camp is all about connection and transcendent tunes. Come find us under our massive dome on the Binnekring.",
+        "code": "dmt",
+        "status": "Fam(ish) • Day Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "allNight"
+        ],
+        "latitude": -32.512003,
+        "longitude": 19.956652
+    },
+    {
+        "Name": "Dust Devil Saloon",
+        "Description": "When the sun hits its peak, the music gets deep. Escape the midday heat to where beer is frost-bitten and tequila flows. A place for connections, belly laughs, and Binnekring madness. Join our mischief-makers at the bar, get comfortable in the shaded lounge, or lose your step to deep desert beats. Come find us for the best kind of trouble.",
+        "code": "dds",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.51666,
+        "longitude": 19.951898
+    },
+    {
+        "Name": "Ekasi Theme Camp",
+        "Description": "Ekasi Theme Camp is a vibrant cocktail of creatives brought together in one communal space, each contributing unique skills and offerings. We are entertainment, culture, and lived experience. At the heart of Ekasi is the celebration of Ubuntu … expressed through the open sharing of African traditional ceremonies with burners from all walks of life. Our camp is about sharing and storytelling.",
+        "code": "eka",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.510316,
+        "longitude": 19.95327
+    },
+    {
+        "Name": "Enos Nookie",
+        "Description": "Spacemonkey Enos crashed his flaming rocket at the edge of Binnekring and created a wild but safe nookie for all cosmic wanderers. Follow landing lights to play with glowing sand, have a stomp at PSYJol-Wednesday, grab sweet treats at our crêpe stand, and let your inner monkey loose on groovy-eclectic jols driven by our lekker sound system into Sunday bliss.",
+        "code": "eno",
+        "status": "Fam(ish) • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "20:00",
+                "label": "PSYJol Party: Wed 29 Apr, 8 pm"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Crêpe Stand: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Crêpe Stand: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Crêpe Stand: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Crêpe Stand: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Crêpe Stand: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.512241,
+        "longitude": 19.95996
+    },
+    {
+        "Name": "Ere for You",
+        "Description": "Our intention is to create a small, quiet oasis for some mind space, for personal introspection, deep thought, feeling heard, philosophical musings, or whatever allows you to leave feeling mindfull or mindchilled. We are here to be silent with you, to listen to you, or to discuss deep burning questions with you.",
+        "code": "ere",
+        "status": "Fam(ish) • Another Special Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "other"
+        ],
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "Name": "Family Business at Mad Hatter’s Village",
+        "Description": "Family Business is a co-created camp run like a family: a warm, mischievous shelter from the storm where dark humour, open hearts, and playful connection collide. Join us for daily family therapy from 11 am in our lounge, and our takeover day, Mad Hatter’s Tea Party, at 3:30 pm(ish) at the Mad Hatter’s Lounge. Family rules apply.",
+        "code": "fam",
+        "status": "Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "Family Therapy: Mon 27 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "Family Therapy: Wed 29 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "Family Therapy: Thu 30 Apr, 11 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "Family Therapy: Fri 1 May, 11 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "Family Therapy: Sat 2 May, 11 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "15:30",
+                "label": "Mad Hatter's Tea Party: Thu 30 Apr, 3:30 pm"
+            }
+        ],
+        "latitude": -32.51843,
+        "longitude": 19.951311
+    },
+    {
+        "Name": "Fractal Chill Ethiopian Tea and Coffee House",
+        "Description": "Fractal Chill is an Ethiopian tea and coffee house that has been brewing since 2015. Open from midday to late afternoon, we serve freshly roasted Arabica coffee, chai, rooibos, and mint teas. A shaded oasis to meet, reconnect, and recharge, with soulful sounds and beautiful décor bringing the café alive.",
+        "code": "fcc",
+        "status": "Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.51857,
+        "longitude": 19.950944
+    },
+    {
+        "Name": "Funky Fiasco",
+        "Description": "Welcome to Funky Fiasco, a gloriously chaotic blend of young-at-heart legends, seasoned adventure seekers, questionable dance moves, and excellent taste in music. We are a mix of young and old and are planning to host a cocktail party with live entertainment. Check the notice board for the date and time (weather dependent).",
+        "code": "ffi",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.514851,
+        "longitude": 19.950089
+    },
+    {
+        "Name": "Garden of Weeden",
+        "Description": "We turn five at this Burn, offering a 24-hour lounge and a mutant dance floor. We will be running sound from 12 pm to 12 am every day. Our camp is made up of 60 members from around the world.",
+        "code": "gow",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "12:00",
+                "label": "Sound Stage: Mon 27 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "12:00",
+                "label": "Sound Stage: Wed 29 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "12:00",
+                "label": "Sound Stage: Thu 30 Apr, 12 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "12:00",
+                "label": "Sound Stage: Fri 1 May, 12 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "12:00",
+                "label": "Sound Stage: Sat 2 May, 12 pm"
+            }
+        ],
+        "latitude": -32.517906,
+        "longitude": 19.952181
+    },
+    {
+        "Name": "Grease Monkeys",
+        "Description": "Busted bike, grumpy generator, or a tyre having a wobbly? The Greasemonkeys teach sentient beings to fix their own mechanical mishaps. Self-service Monday to Saturday, closed Sunday. Monkeys may appear 10 am to 12 pm, and 1 pm to 3 pm, summoned by fate and caffeine. Fix flat car tyres early. Volunteers welcome. Take your MOOP and leave things tidy; we’re chaotic, but the workshop shouldn’t be.",
+        "code": "tgm",
+        "status": "Fam(ish) • Morning, Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Monkeys Workshop – Morning: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Monkeys Workshop – Morning: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Monkeys Workshop – Morning: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Monkeys Workshop – Morning: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Monkeys Workshop – Morning: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "13:00",
+                "label": "Monkeys Workshop – Afternoon: Mon 27 Apr, 1 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "13:00",
+                "label": "Monkeys Workshop – Afternoon: Wed 29 Apr, 1 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "13:00",
+                "label": "Monkeys Workshop – Afternoon: Thu 30 Apr, 1 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "13:00",
+                "label": "Monkeys Workshop – Afternoon: Fri 1 May, 1 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "13:00",
+                "label": "Monkeys Workshop – Afternoon: Sat 2 May, 1 pm – 3 pm",
+                "endTime": "15:00"
+            }
+        ],
+        "latitude": -32.515441,
+        "longitude": 19.95064
+    },
+    {
+        "Name": "HeartSpace",
+        "Description": "HeartSpace is offering something sacred, something cosy, something whimsical. HeartSpace will have two gifts this year. The first will be a space where we host workshops that encourage presence through movement, performance, meditation, and conscious interactions. These include meditation, yoga, conscious dance, performance art, and more. Our second offering will be taking willing participants on a mythic journey.",
+        "code": "hsp",
+        "status": "Fam • Morning, Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.513268,
+        "longitude": 19.954271
+    },
+    {
+        "Name": "Home of the Psychic Cat",
+        "Description": "We provide psychic readings and life coaching to all people. We also provide a kickass croquet court to play our peculiar form of Antarctic Croquet. Come by to find out a bit more about yourself. If you have issues, we can help. Besides, we always have extra wine. We also do art videos and movies at night.",
+        "code": "cat",
+        "status": "Fam(ish) • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "latitude": -32.510313,
+        "longitude": 19.951729
+    },
+    {
+        "Name": "Huggas and the Little Bookie Nook",
+        "Description": "Every day, our expert Huggas will top you up with oxytocin and make you happy! Choose from the hug menu or place an off-menu hug order. The little bookie nook is a space to reset and dive into a good book. Story time for kids is at 9:30 am. Our hug lounge, open till late, is a place to chill and do art.",
+        "code": "hug",
+        "status": "Fam • Morning, Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:30",
+                "label": "Story Time for Kids: Mon 27 Apr, 9:30 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:30",
+                "label": "Story Time for Kids: Wed 29 Apr, 9:30 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:30",
+                "label": "Story Time for Kids: Thu 30 Apr, 9:30 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:30",
+                "label": "Story Time for Kids: Fri 1 May, 9:30 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:30",
+                "label": "Story Time for Kids: Sat 2 May, 9:30 am"
+            }
+        ],
+        "latitude": -32.515694,
+        "longitude": 19.950159
+    },
+    {
+        "Name": "Hydration Station",
+        "Description": "We always have a glass of refreshing water for visitors to our camp. We hand out good, clean drinking water at the dance floors on the Binnekring late at night – when it’s most needed. You will find us dancing … tapping your water bottles to check your H2O supply. We top you up. We party with purpose.",
+        "code": "hyd",
+        "status": "Fam(ish) • Day Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "allNight"
+        ],
+        "latitude": -32.51357,
+        "longitude": 19.953441
+    },
+    {
+        "Name": "Imbizo Lounge",
+        "Description": "Imbizo Lounge is an African-rooted oasis bringing soulful Afro sounds, rhythm, and warmth to the desert. We create a space that reminds you that you are in Africa … grounded, welcoming, and full of feeling. Join us for deep grooves, cultural connection, and intentional gathering. Open daily for daytime lounging and sunset sessions, with special musical moments throughout the week.",
+        "code": "imb",
+        "status": "Fam(ish) • Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Sunset Sessions: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Sunset Sessions: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Sunset Sessions: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Sunset Sessions: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Sunset Sessions: Sat 2 May, 5:45 pm"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "19:00",
+                "label": "Musical Moments: Mon 27 Apr, 7 pm – 9 pm",
+                "endTime": "21:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "19:00",
+                "label": "Musical Moments: Wed 29 Apr, 7 pm – 9 pm",
+                "endTime": "21:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "19:00",
+                "label": "Musical Moments: Thu 30 Apr, 7 pm – 9 pm",
+                "endTime": "21:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "19:00",
+                "label": "Musical Moments: Fri 1 May, 7 pm – 9 pm",
+                "endTime": "21:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "19:00",
+                "label": "Musical Moments: Sat 2 May, 7 pm – 9 pm",
+                "endTime": "21:00"
+            }
+        ],
+        "latitude": -32.512673,
+        "longitude": 19.957151
+    },
+    {
+        "Name": "Jelly People",
+        "Description": "We are a camp of friends creating our first independent Theme Camp. We have participated in Burning Man projects in the USA, China, and Bali, and now we bring this experience into our own space. In Jelly People’s open space, everyone can relax at any time, socialise, and enjoy mulled wine on cold evenings.",
+        "code": "jel",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.511313,
+        "longitude": 19.95236
+    },
+    {
+        "Name": "Kooky Kutters",
+        "Description": "Kooky Kutters will offer a relaxed space for burners of all ages and abilities to sit and engage in the simple and tactile activity of biscuit decorating.",
+        "code": "koo",
+        "status": "Fam • Morning, Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.518916,
+        "longitude": 19.951151
+    },
+    {
+        "Name": "Kreme",
+        "Description": "Kreme is a look, a touch, a taste of something sweet that’s shared among souls that warm your own. Crème brûlée served daily at 9 pm is just the apéritif. Tea ceremonies, fitness sessions, toning, mulled wine, and more surprises in store throughout the week.",
+        "code": "kre",
+        "status": "Fam(ish) • Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "21:00",
+                "label": "Crème Brûlée at Kreme: Mon 27 Apr, 9 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "21:00",
+                "label": "Crème Brûlée at Kreme: Wed 29 Apr, 9 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "21:00",
+                "label": "Crème Brûlée at Kreme: Thu 30 Apr, 9 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "21:00",
+                "label": "Crème Brûlée at Kreme: Fri 1 May, 9 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "21:00",
+                "label": "Crème Brûlée at Kreme: Sat 2 May, 9 pm"
+            }
+        ],
+        "latitude": -32.513872,
+        "longitude": 19.953662
+    },
+    {
+        "Name": "La Casa Timeless",
+        "Description": "La Casa Timeless offers daily art labs, performances, and rituals. Nights pulse with live music, DJs, a bar, and hot gyoza until 2 am. Don’t miss ‘MANTIS’, our contemporary dance ritual after sunset (Wednesday, Thursday and Friday), and our night parties by the ‘INSIGHT’ Mutant Vehicle till late on the Binnekring.",
+        "code": "lct",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "18:30",
+                "label": "MANTIS Dance Ritual: Wed 29 Apr, 6:30 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "18:30",
+                "label": "MANTIS Dance Ritual: Thu 30 Apr, 6:30 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:30",
+                "label": "MANTIS Dance Ritual: Fri 1 May, 6:30 pm"
+            }
+        ],
+        "latitude": -32.511879,
+        "longitude": 19.953964
+    },
+    {
+        "Name": "Lands of Love",
+        "Description": "We are a distributed camp dedicated to loving the land in whatever form it takes. We are open to anyone if they drive or arrive in a vehicle that waves at each other. We also host Early Erections, giving burners access to power tools to erect their own structures.",
+        "code": "lol",
+        "status": "Fam(ish) • Morning, Day Time, Another Special Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "other"
+        ],
+        "latitude": -32.510672,
+        "longitude": 19.9513
+    },
+    {
+        "Name": "Le Petit Paris",
+        "Description": "Le Petit Paris brings a sunset bar experience at the foot of the Eiffel Tower, offering pastis and bubbles. As night falls, the tempo rises with deep house music, dazzling light displays, and champagne showers. Expect sophisticated fun, unexpected surprises, and a constant flow of good vibes in our collaborative oasis. It is a great way to start the night.",
+        "code": "lpp",
+        "status": "Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "",
+                "label": "Burnt Sugar and Salvation: Monday daytime"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:00",
+                "label": "Burnt Sugar and Salvation: Fri 1 May, 6 pm"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Sunset Bar: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Sunset Bar: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Sunset Bar: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Sunset Bar: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Sunset Bar: Sat 2 May, 5:45 pm"
+            }
+        ],
+        "latitude": -32.515577,
+        "longitude": 19.952104
+    },
+    {
+        "Name": "Letters We Never Sent",
+        "Description": "Letters We Never Sent is a quiet participatory Theme Camp offering a ritual space for reflection and release. Burners write words they never got to share and safely release them into fire. This is not therapy or performance, but an act of presence and letting go as a collective.",
+        "code": "lns",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.510802,
+        "longitude": 19.953297
+    },
+    {
+        "Name": "Love Stars",
+        "Description": "Love Stars is a small stargazing camp for kids and entry-level star dreamers sharing the wonder of the Tankwa night sky. We host pop-up gatherings with fun, easy star talks, planet-spotting through a telescope, and simple telescope-making. We gift hot chocolate with marshmallows. Sessions are announced when the skies are clear and the winds are calm.",
+        "code": "lst",
+        "status": "Fam • After Dark (check the chalkboard)",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "nighttime"
+        ],
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "Name": "Luminosity Lounge",
+        "Description": "Luminosity Lounge is both a day and a night camp from 11 am until sunrise. By day, we host a DJ (11 am to 5 pm) on the camo-shade dance floor, serve wine, and cook food in the Dodge Truck braai fire. At night, we light the five braziers and transform into a safe, illuminated space to relax and converse under the stars.",
+        "code": "lum",
+        "status": "Fam(ish) • Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "DJ on the Dance Floor: Mon 27 Apr, 11 am – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "DJ on the Dance Floor: Wed 29 Apr, 11 am – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "DJ on the Dance Floor: Thu 30 Apr, 11 am – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "DJ on the Dance Floor: Fri 1 May, 11 am – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "DJ on the Dance Floor: Sat 2 May, 11 am – 5 pm",
+                "endTime": "17:00"
+            }
+        ],
+        "latitude": -32.512702,
+        "longitude": 19.957594
+    },
+    {
+        "Name": "Mad Hatter’s Village",
+        "Description": "Mad Hatter’s Village is a creative hub where local and international AfrikaBurn participants unite to co-create whimsical, interactive experiences rooted in family, magic, and joyful madness. Five distinct camps, five identities, personalities, gifting styles, and schedules come together under one village banner, woven by a golden thread of connection, collaboration, and play.",
+        "code": "mhv",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.517566,
+        "longitude": 19.952138
+    },
+    {
+        "Name": "MadWay",
+        "Description": "We are bringing several mutant cars that are like mini art cars. We also plan to make our art in the same style as Mad Max. In the Theme Camp, we will cook pancakes for breakfast and treat neighbours and wanderers.",
+        "code": "mad",
+        "status": "Fam • Morning, Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.511885,
+        "longitude": 19.957488
+    },
+    {
+        "Name": "Mahala",
+        "Description": "Mahala is a co-creative Theme Camp where music, meditation, reverence, and play converge. Rooted in freedom and connection, we invite participants to explore, create, and celebrate together. Our space fosters joyful collaboration, mindful presence, and transformative experiences, honouring community, curiosity, and the magic of shared, open-hearted gatherings.",
+        "code": "mal",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.511143,
+        "longitude": 19.958747
+    },
+    {
+        "Name": "Marah",
+        "Description": "MARAH is a midday miracle! When the Tankwa sun blazes and burners feel spent, MARAH offers a refreshing liquid lounge with shade, sweet sounds, chilled vibes, and a playful vintage clothing swap. As the day softens, our raised sunset lounge opens toward the Binnekring … a space to gather, connect, and watch Tankwa Town glow. Sweet water for dusty souls.",
+        "code": "mar",
+        "status": "Fam(ish) • Morning, Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Sunset Lounge: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Sunset Lounge: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Sunset Lounge: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Sunset Lounge: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Sunset Lounge: Sat 2 May, 5:45 pm"
+            }
+        ],
+        "latitude": -32.510813,
+        "longitude": 19.952265
+    },
+    {
+        "Name": "Memento Mori Conversation Camp",
+        "Description": "We offer a welcoming space for meaningful conversation, connection, and reflection. Memento Mori is a stoic reminder that life is finite, so we should live with intention. Each day, we’ll host thought-provoking questions, activities, and workshops designed to spark insight and connection. And don’t miss our sister art piece, Lumen Mori!",
+        "code": "mem",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.510946,
+        "longitude": 19.953499
+    },
+    {
+        "Name": "Mimosa Avenue",
+        "Description": "Craving some daytime mischief? Well, Mimosa Avenue has got you covered! Join us daily from 12 pm for ice-cold mimosas and groovy beats with a rogue rhythm. Bubbles in your glass, bass in your bones, good vibes everywhere. Your daytime oasis awaits.",
+        "code": "mim",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "12:00",
+                "label": "Mimosas & Beats: Mon 27 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "12:00",
+                "label": "Mimosas & Beats: Wed 29 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "12:00",
+                "label": "Mimosas & Beats: Thu 30 Apr, 12 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "12:00",
+                "label": "Mimosas & Beats: Fri 1 May, 12 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "12:00",
+                "label": "Mimosas & Beats: Sat 2 May, 12 pm"
+            }
+        ],
+        "latitude": -32.511611,
+        "longitude": 19.953421
+    },
+    {
+        "Name": "Mudita",
+        "Description": "Camp Mudita is a space rooted in Mudita: ‘the joy found in celebrating others’ happiness’. We’re here to share warmth, music, and connection. You’re welcomed exactly as you are. Come rest, dance, drink, or simply be. Leave with new connections carried beyond the dust and a freshly filled vessel of our favourite cocktails from our mobile bar.",
+        "code": "mud",
+        "status": "Night Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "nighttime"
+        ],
+        "latitude": -32.511707,
+        "longitude": 19.952822
+    },
+    {
+        "Name": "No Drama Llamas",
+        "Description": "No Drama Llamas is a drop-in space offering shade, comfy seating, and gentle humour in the middle of the Burn. It’s a place to pause, slow down, and leave the drama at the gate. With playful llama moments and a low-key atmosphere, No Drama Llamas invites you to rest, hydrate, hang out, and head back out when you’re ready.",
+        "code": "ndl",
+        "status": "Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.515971,
+        "longitude": 19.951281
+    },
+    {
+        "Name": "Oasis “Quenching the Beat”",
+        "Description": "We are a group of artists and DJs passionate about creating an immersive experience at AfrikaBurn 2026. Our project combines music, art, and interactive elements to bring a unique experience to the Binnekring. Our performance set will feature a dynamic mix of music, lights, and water sprinkling, creating a ‘whimsical’ effect on the crowd. This is a spontaneous and refreshing experience.",
+        "code": "qtb",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.512435,
+        "longitude": 19.956926
+    },
+    {
+        "Name": "Pamoja Project",
+        "Description": "Emphasising the ‘Africa’ in ‘AfrikaBurn’, we bring African music (Afro house, Afrobeats and amapiano) to the desert through our (Afro) house parties hosted from 1 pm to 4 pm(ish) each afternoon. During the mornings, come by our camp for rooibos and rusks and new global connections. Our camp represents many nationalities, from South Africa to Brazil, from Namibia to France, from Tanzania to Lebanon, and more…",
+        "code": "pap",
+        "status": "Fam • Morning, Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "13:00",
+                "label": "Afro House Party: Mon 27 Apr, 1 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "13:00",
+                "label": "Afro House Party: Wed 29 Apr, 1 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "13:00",
+                "label": "Afro House Party: Thu 30 Apr, 1 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "13:00",
+                "label": "Afro House Party: Fri 1 May, 1 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "13:00",
+                "label": "Afro House Party: Sat 2 May, 1 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "latitude": -32.515756,
+        "longitude": 19.950531
+    },
+    {
+        "Name": "Pedals for Peace",
+        "Description": "We are an AfrikaBurn outreach initiative. We ‘pre-rent’ bikes to burners attending AB 2026. These bikes are gifted back to Pedals for Peace. With the ‘pre-rent’ revenue received, we purchase new bicycles and distribute these together with helmets and spares to pre-identified beneficiaries. This is our way of sharing the ethos of AfrikaBurn with the default world.",
+        "code": "pfp",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.514996,
+        "longitude": 19.949199
+    },
+    {
+        "Name": "Pickles & Prickles",
+        "Description": "Pickles & Prickles invites you to refresh, unite, and dance! Pickle up your day at our daily afternoon parties at 3 pm(ish) with refreshing pickled pleasures, bubbly beverages, and bouncy beats. Express yourself in our collaborative mural artwork and check out our chalkboard for daily workshops and offerings.",
+        "code": "pic",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "15:00",
+                "label": "Afternoon Party: Mon 27 Apr, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "15:00",
+                "label": "Afternoon Party: Wed 29 Apr, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "15:00",
+                "label": "Afternoon Party: Thu 30 Apr, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "15:00",
+                "label": "Afternoon Party: Fri 1 May, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "15:00",
+                "label": "Afternoon Party: Sat 2 May, 3 pm – 5 pm",
+                "endTime": "17:00"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Mural & Workshops: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Mural & Workshops: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Mural & Workshops: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Mural & Workshops: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Mural & Workshops: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.516301,
+        "longitude": 19.951769
+    },
+    {
+        "Name": "Playa Tours",
+        "Description": "Daily, guided, hop-on-hop-off walking tours of the Binnekring, with partially qualified tour guides and outlandish soundtracks. Join us at our camp for sundowners from 4 pm each evening, and help plan a route we may or may not follow. At 5 pm(ish), we’ll head out together to experience the sights and sounds of the Binnekring, and set about some revels.",
+        "code": "plt",
+        "status": "Fam(ish) • Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "16:00",
+                "label": "Sundowners: Mon 27 Apr, 4 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "16:00",
+                "label": "Sundowners: Wed 29 Apr, 4 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "16:00",
+                "label": "Sundowners: Thu 30 Apr, 4 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "16:00",
+                "label": "Sundowners: Fri 1 May, 4 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "16:00",
+                "label": "Sundowners: Sat 2 May, 4 pm"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "17:00",
+                "label": "Binnekring Walkabout: Mon 27 Apr, 5 pm – 7 pm",
+                "endTime": "19:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:00",
+                "label": "Binnekring Walkabout: Wed 29 Apr, 5 pm – 7 pm",
+                "endTime": "19:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:00",
+                "label": "Binnekring Walkabout: Thu 30 Apr, 5 pm – 7 pm",
+                "endTime": "19:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:00",
+                "label": "Binnekring Walkabout: Fri 1 May, 5 pm – 7 pm",
+                "endTime": "19:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:00",
+                "label": "Binnekring Walkabout: Sat 2 May, 5 pm – 7 pm",
+                "endTime": "19:00"
+            }
+        ],
+        "latitude": -32.509787,
+        "longitude": 19.954779
+    },
+    {
+        "Name": "Professor Cuchulain’s Magic Elixirs and Apothecary",
+        "Description": "A theatrical gifting experience. A flamboyant snake-oil salesman drifts through Tankwa Town like a beautifully dressed mistake, expecting profit and armed with absurd elixirs and bold marketing dreams. Instead, he finds a world without money, where everything is gifted. Through pop-up performances and poetic potions, the Professor reluctantly discovers generosity, satire, and wonder in the dust.",
+        "code": "pcm",
+        "status": "Morning, Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.511464,
+        "longitude": 19.95374
+    },
+    {
+        "Name": "Ra Ra",
+        "Description": "Welcome to the Ra Ra Hive. We dance with the sun, welcome the moon, and celebrate life’s sweetness. Inspired by Ra, the Egyptian sun god, we flow with golden energy in a perfect spot for the sunset. Come watch the sun go down. We’ve got a beautiful space, delicious sundowners, cosy lounges, and a d-floor filled with silky tunes from 4 pm to 8 pm, Wednesday to Saturday.",
+        "code": "rrh",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "16:00",
+                "label": "Sundowners & Tunes: Wed 29 Apr, 4 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "16:00",
+                "label": "Sundowners & Tunes: Thu 30 Apr, 4 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "16:00",
+                "label": "Sundowners & Tunes: Fri 1 May, 4 pm – 8 pm",
+                "endTime": "20:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "16:00",
+                "label": "Sundowners & Tunes: Sat 2 May, 4 pm – 8 pm",
+                "endTime": "20:00"
+            }
+        ],
+        "latitude": -32.511066,
+        "longitude": 19.950713
+    },
+    {
+        "Name": "Sacred Garden",
+        "Description": "Sacred Garden Camp is an immersive, Eden-like sanctuary at AfrikaBurn. We offer a Beauty Bar for transformation in our dreamy chill space with fantasy decor every day from 3.30 pm to 5.30 pm, a Costume Swap corner, and an evening tea ceremony from 9 pm to 10 pm. Our signature Fashion Freak Show celebrates radical self-expression with gifts for each participant. Watch out for our Dragon Bar art car.",
+        "code": "sac",
+        "status": "Fam • Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "15:30",
+                "label": "Beauty Bar: Mon 27 Apr, 3:30 pm – 5:30 pm",
+                "endTime": "17:30"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "15:30",
+                "label": "Beauty Bar: Wed 29 Apr, 3:30 pm – 5:30 pm",
+                "endTime": "17:30"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "15:30",
+                "label": "Beauty Bar: Thu 30 Apr, 3:30 pm – 5:30 pm",
+                "endTime": "17:30"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "15:30",
+                "label": "Beauty Bar: Fri 1 May, 3:30 pm – 5:30 pm",
+                "endTime": "17:30"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "15:30",
+                "label": "Beauty Bar: Sat 2 May, 3:30 pm – 5:30 pm",
+                "endTime": "17:30"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "21:00",
+                "label": "Evening Tea Ceremony: Mon 27 Apr, 9 pm – 10 pm",
+                "endTime": "22:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "21:00",
+                "label": "Evening Tea Ceremony: Wed 29 Apr, 9 pm – 10 pm",
+                "endTime": "22:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "21:00",
+                "label": "Evening Tea Ceremony: Thu 30 Apr, 9 pm – 10 pm",
+                "endTime": "22:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "21:00",
+                "label": "Evening Tea Ceremony: Fri 1 May, 9 pm – 10 pm",
+                "endTime": "22:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "21:00",
+                "label": "Evening Tea Ceremony: Sat 2 May, 9 pm – 10 pm",
+                "endTime": "22:00"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "12:00",
+                "label": "Costume Swap: Mon 27 Apr, 12 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "12:00",
+                "label": "Costume Swap: Wed 29 Apr, 12 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "12:00",
+                "label": "Costume Swap: Thu 30 Apr, 12 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "12:00",
+                "label": "Costume Swap: Fri 1 May, 12 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "12:00",
+                "label": "Costume Swap: Sat 2 May, 12 pm – 3 pm",
+                "endTime": "15:00"
+            }
+        ],
+        "latitude": -32.509858,
+        "longitude": 19.952921
+    },
+    {
+        "Name": "Sexico City at Mad Hatter’s Village",
+        "Description": "Sexico City is your desert living room, cultural salon, and nourishment hub offering a comfortable break from the scorching sun. Part of the greater Mad Hatter’s Village and home to The Maneater art car. Find lost connections and make new ones. Experience Mexican street food and beverages gifted daily. Will you confess for a quesadilla?!",
+        "code": "sex",
+        "status": "Night Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "nighttime"
+        ],
+        "latitude": -32.517884,
+        "longitude": 19.951044
+    },
+    {
+        "Name": "Smokescreen",
+        "Description": "Tankwa’s original and best theatre and party venue. Lovingly homemade, stylishly curated, and just a little bit wabi-sabi, we bring movies, art, music, costume, and personality to the Binnekring. Just like Hollywood, but with a little extra dust. Our schedule is moderately planned and subject to whimsical change, but we will update our blackboard with events and times.",
+        "code": "sms",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.516929,
+        "longitude": 19.95182
+    },
+    {
+        "Name": "Soberland Camp",
+        "Description": "Soberland is the safest, most teetotalling, trip-free, fruit-juice-friendly spot at AfrikaBurn. It is a space for burners who are in recovery or just want to experience the Burn without any substances muddying their perceptions. It’s a place where you won’t find any alcohol or cannabis, but you’ll find new friends.",
+        "code": "sob",
+        "status": "Fam • Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.514608,
+        "longitude": 19.951448
+    },
+    {
+        "Name": "Space Cowboys",
+        "Description": "Space Cowboys is a creators’ camp (est. 2012) known for world-class sound, DJs, and a warm, inclusive vibe. We build hard, host generously, and value participation, respect, and diversity … creating a welcoming home where music, community, and contribution come together in the dust.",
+        "code": "scb",
+        "status": "Fam(ish) • Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "latitude": -32.512844,
+        "longitude": 19.958104
+    },
+    {
+        "Name": "Bureau of Karmic Redistribution",
+        "Description": "The universe’s accounting department is overwhelmed and your karma file is overdue for review. Our certified agents (qualifications pending) will stamp your complaints, assess your misdeeds, and assign scientifically dubious remedies. Spin the Wheel. Visit the Booth. Receive your fortune on official forms in triplicate. We roam the Binnekring, too. Bureaucracy has never felt this good.",
+        "code": "bkr",
+        "status": "Morning, Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning",
+            "daytime"
+        ],
+        "latitude": -32.512116,
+        "longitude": 19.958319
+    },
+    {
+        "Name": "Sunset Oasis",
+        "Description": "Sunset Oasis is a playful sanctuary of co-creation, where soulfully curious humans gather to celebrate creativity, presence, and connection under the desert sun. Guided by warmth, whimsy, and purpose, we build a space where beauty meets intention and every sunset is an invitation to come home to each other. We gift spa experiences and showers.",
+        "code": "sso",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Sunset Gathering: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Sunset Gathering: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Sunset Gathering: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Sunset Gathering: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Sunset Gathering: Sat 2 May, 5:45 pm"
+            }
+        ],
+        "latitude": -32.518791,
+        "longitude": 19.951802
+    },
+    {
+        "Name": "Sunrisers",
+        "Description": "Sunrisers will return with 40 to 45 like-minded sunnies to present coffee to burners on three selected mornings. We are introducing our very own Coffee Rave. Pretty much like the Friday and Saturday mornings last year. Warm brewed coffee, from 9 am (yes, we need sleep) till 12 midday.",
+        "code": "sun",
+        "status": "Morning",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Morning Coffee: Fri 1 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Morning Coffee: Sat 2 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.515539,
+        "longitude": 19.948858
+    },
+    {
+        "Name": "Super Tramps",
+        "Description": "A glowing, high-energy playground of trampolines and lights. By day, it is a joyful space for movement and connection; by night, it transforms into a shimmering interactive experience, where we invite you to bounce, gather, and become part of the art.",
+        "code": "str",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.51081,
+        "longitude": 19.951118
+    },
+    {
+        "Name": "Sweet Reflections",
+        "Description": "Once upon a time, it was said, ‘Let there be light’. The light expanded the vastness of the Universe until it hit the Burning Prism and reflected a World of Sweetness. Come join us in contemplation of the ethereal Sweetness.",
+        "code": "swr",
+        "status": "Fam • Morning",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning"
+        ],
+        "latitude": -32.511511,
+        "longitude": 19.952475
+    },
+    {
+        "Name": "SWEET LOVE CINEMA",
+        "Description": "We are a family camp that’s been burning from the early days. We play movies from sunset till late, starting off with family-friendly musicals. Late evenings always get interesting with arthouse, world cinema, and some of our favourite classics.",
+        "code": "slc",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Movie Screenings: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Movie Screenings: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Movie Screenings: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Movie Screenings: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Movie Screenings: Sat 2 May, 5:45 pm"
+            }
+        ],
+        "latitude": -32.516751,
+        "longitude": 19.95115
+    },
+    {
+        "Name": "Tangawizi Collective",
+        "Description": "Tangawizi Collective is a daytime Dawa (Kenyan tea) bar serving a ginger-based drink, offered hot or cold. Open daily in the afternoons, the camp invites participants to stop, hydrate, and share a simple ritual around preparation and serving. Dawa and conversation.",
+        "code": "tan",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "14:00",
+                "label": "Afternoon Ritual: Mon 27 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Afternoon Ritual: Wed 29 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Afternoon Ritual: Thu 30 Apr, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Afternoon Ritual: Fri 1 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Afternoon Ritual: Sat 2 May, 2 pm – 4 pm",
+                "endTime": "16:00"
+            }
+        ],
+        "latitude": -32.512136,
+        "longitude": 19.9531
+    },
+    {
+        "Name": "Tankquility Base",
+        "Description": "Touch down at our cosmic moon base in the Tankwa dust! Swing by for fresh pancakes in the morning, chilled vibes, and relaxed lunar lounging. Let your creativity take over in our tranquil oasis – all are welcome!",
+        "code": "taq",
+        "status": "Fam(ish) • Morning",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning"
+        ],
+        "latitude": -32.511062,
+        "longitude": 19.951704
+    },
+    {
+        "Name": "Temple NU",
+        "Description": "Temple NU is a sacred refuge. Join us for gentle wakings from 9 am to 12 pm, with yoga, meditation, sound journeys, and soft movement. A clean, no-shoes temple with cushions and calm, honouring the elements. Come rest, realign, and return to yourself.",
+        "code": "tnu",
+        "status": "Fam(ish) • Morning",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:00",
+                "label": "Yoga & Meditation: Mon 27 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Yoga & Meditation: Wed 29 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Yoga & Meditation: Thu 30 Apr, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Yoga & Meditation: Fri 1 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Yoga & Meditation: Sat 2 May, 9 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": null,
+        "longitude": null
+    },
+    {
+        "Name": "The ArtSluts",
+        "Description": "We offer our skills, our hands, our saws, and our axes to the beautiful artists of AfrikaBurn who may need additional assistance with their artworks. Come join us for a builders’ breakfast from Monday to Thursday in the morning. We’ll be sure to wake you up properly!",
+        "code": "tas",
+        "status": "Morning, Another Special Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning",
+            "other"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:00",
+                "label": "Builders' Breakfast: Mon 27 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Builders' Breakfast: Wed 29 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Builders' Breakfast: Thu 30 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            }
+        ],
+        "latitude": -32.51025,
+        "longitude": 19.952062
+    },
+    {
+        "Name": "The Burning Arms",
+        "Description": "Somewhere between salt and sky, a rogue English pub has slipped its moorings and rolled defiantly into the dust. Each day, this tavern on wheels roams unapologetically across the Binnekring in pursuit of sunset, mild impropriety, and the perfect pint. A pub where cold beer meets warm mischief, and only the brave dare the karaoke! We are The Burning Arms.",
+        "code": "tba",
+        "status": "Morning, Another Special Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning",
+            "other"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Roaming Tavern: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Roaming Tavern: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Roaming Tavern: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Roaming Tavern: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Roaming Tavern: Sat 2 May, 5:45 pm"
+            }
+        ],
+        "latitude": -32.511375,
+        "longitude": 19.952705
+    },
+    {
+        "Name": "The Department of Homely Affairs",
+        "Description": "The DHA is your most and least favourite department. Roll up and join the queue to collect all your most absurd and unnecessary documentation. Tankwa Town ID cards, marriage certificates, licences to vibe. You name it, we might be able to find it somewhere. Stay for a massage in the meantime? The system is down. Tea is served. Please come back tomorrow.",
+        "code": "dha",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.510535,
+        "longitude": 19.952894
+    },
+    {
+        "Name": "The Dusty Dungeon",
+        "Description": "The Dusty Dungeon is a bold, consent-led, kink-positive Theme Camp offering immersive workshops, curated play spaces, and intentional community connection. By day it builds skills, language, and confidence around embodied consent. By night, it transforms into a carefully held, electric dungeon experience supported by trained monitors and strong threshold practices that prioritise safety, agency, and empowered participation.",
+        "code": "tdd",
+        "status": "Day Time, Night Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.511557,
+        "longitude": 19.957903
+    },
+    {
+        "Name": "The Holy Mountain",
+        "Description": "Leave your dust-covered shoes with your ego at the door and step into the magick of the Alchemist’s Lounge. Surrender into the couches and cushions and the gentle music – we might serve you charmed chai, stories, or asana if your timing is right. Become an artist or a muse-cian, consecrated or enchanted…",
+        "code": "thm",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.510954,
+        "longitude": 19.953041
+    },
+    {
+        "Name": "The House of Boho",
+        "Description": "We are a collective of art gods dedicated to creating and sustaining fun amongst humanity. Our mission is to craft vibrant spaces and pockets of engagement, where entertainment meets art and flourishes in all its forms.",
+        "code": "hob",
+        "status": "Fam • Morning",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning"
+        ],
+        "latitude": -32.512198,
+        "longitude": 19.957759
+    },
+    {
+        "Name": "The inside scoop",
+        "Description": "We are gifting ice-cold ice creams and hot banging beats at 12 pm(ish) daily. Come join us for some scoops, beats, and Binnekring treats.",
+        "code": "ins",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "12:00",
+                "label": "Ice Cream Gifting: Mon 27 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "12:00",
+                "label": "Ice Cream Gifting: Wed 29 Apr, 12 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "12:00",
+                "label": "Ice Cream Gifting: Thu 30 Apr, 12 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "12:00",
+                "label": "Ice Cream Gifting: Fri 1 May, 12 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "12:00",
+                "label": "Ice Cream Gifting: Sat 2 May, 12 pm"
+            }
+        ],
+        "latitude": -32.51285,
+        "longitude": 19.953575
+    },
+    {
+        "Name": "The Keepers",
+        "Description": "The Keepers guard an immersive threshold of fire, sound, and secret ritual. Daily (Monday to Saturday, 2 pm to 3 pm), we offer Nourishment of the Flame … braai-bread broken in ritual gathering. Our sonic offerings rise at unexpected hours; consult The Living Ledger for each day’s revelations. Seek the unannounced ceremony … if the moment calls you, you’re meant to enter.",
+        "code": "kee",
+        "status": "Fam • Day Time, All Night",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "allNight"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "14:00",
+                "label": "Nourishment of the Flame: Mon 27 Apr, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "14:00",
+                "label": "Nourishment of the Flame: Wed 29 Apr, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "14:00",
+                "label": "Nourishment of the Flame: Thu 30 Apr, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "14:00",
+                "label": "Nourishment of the Flame: Fri 1 May, 2 pm – 3 pm",
+                "endTime": "15:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Nourishment of the Flame: Sat 2 May, 2 pm – 3 pm",
+                "endTime": "15:00"
+            }
+        ],
+        "latitude": -32.511131,
+        "longitude": 19.953143
+    },
+    {
+        "Name": "The Last Resort",
+        "Description": "Hotel grand opening – welcome drinks with freaky beats as Tuesday’s sun sets. After that, it’s open when it’s open and quiet until it’s not. Check-in: Lobbyboy hands you a key. Fish for inner peace at the Spa, sip cocktails at the Bar. Book a tour in our suite-on-wheels. You will get what you deserve. We are your last resort.",
+        "code": "tlr",
+        "status": "Fam(ish) • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Grand Opening – Welcome Drinks: Wed 29 Apr, 5:45 pm"
+            }
+        ],
+        "latitude": -32.5126,
+        "longitude": 19.95941
+    },
+    {
+        "Name": "The Lion’s Den",
+        "Description": "A South African-run Theme Camp by a community that has become a family. We host everything from yoga and stretches in the morning, juice bar with fresh local produce during the heat, 420-friendly chill lounge in the afternoon, DJs and performances, mutants, and well-attended parties on our sound art car, OwLion. We are known for gluhwein and fire at night.",
+        "code": "tld",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.512795,
+        "longitude": 19.955009
+    },
+    {
+        "Name": "The MemberBerries",
+        "Description": "The MemberBerries is a collection of dispersed berries that found one another in the immediacy of the default and experimental worlds. If it is relaxation or reflection, radical self-expression or radical inclusion, or even just a space to chill out … come find the MemberBerries. We will gift the creation of lasting memories with a side of silly props and spacey beats.",
+        "code": "tmb",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.512325,
+        "longitude": 19.953278
+    },
+    {
+        "Name": "The Motherfucking Queens",
+        "Description": "We honour divine feminine power and embrace in energy to awaken your inner royalty. A sensual consent-led oasis in the heart of the Tankwa, offering embodied practices, meditation, and yoga by day, and downtempo live music and intimate gatherings by night. A soft refuge to reconnect, recharge, and awaken inner royalty.",
+        "code": "mfq",
+        "status": "Fam • Morning, Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.512632,
+        "longitude": 19.956063
+    },
+    {
+        "Name": "The Pancake People",
+        "Description": "Your favourite Theme Camp – The Pancake People – is your home in the mornings, spreading joy onto the Binnekring! Follow the laughter and music and find us between 9 am and 11 am as we serve the most delicious pancakes filled with love. We host many events throughout the day, from hug sessions to kids’ parties and workshops. Pull in!",
+        "code": "pan",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "09:00",
+                "label": "Pancakes with Love: Mon 27 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "09:00",
+                "label": "Pancakes with Love: Wed 29 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "09:00",
+                "label": "Pancakes with Love: Thu 30 Apr, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "09:00",
+                "label": "Pancakes with Love: Fri 1 May, 9 am – 11 am",
+                "endTime": "11:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "09:00",
+                "label": "Pancakes with Love: Sat 2 May, 9 am – 11 am",
+                "endTime": "11:00"
+            }
+        ],
+        "latitude": -32.517203,
+        "longitude": 19.951891
+    },
+    {
+        "Name": "The Steampunk Saloon",
+        "Description": "Welcome to the Steampunk Saloon, where dusty wanderers discover glitz, glamour, and a little delicious trouble. Join us Thursday to Saturday for early-evening burlesque shows, then kick off your boots and boogie to lyric-filled tunes. By day, enjoy workshops and classes; by night, whisky, cheeky spankings, and a whole lot of feminine reverence. Come play.",
+        "code": "sps",
+        "status": "Fam • Morning, Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "schedule": [
+            {
+                "date": "2026-04-30",
+                "time": "18:00",
+                "label": "Steampunk Burlesque Shows: Thu 30 Apr, 6 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "18:00",
+                "label": "Steampunk Burlesque Shows: Fri 1 May, 6 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "18:00",
+                "label": "Steampunk Burlesque Shows: Sat 2 May, 6 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "14:00",
+                "label": "Critical Tits Parade: Sat 2 May, 2 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "16:30",
+                "label": "Critical Tits Parade: Sat 2 May, 4:30 pm"
+            }
+        ],
+        "latitude": -32.516032,
+        "longitude": 19.951835
+    },
+    {
+        "Name": "The Teahouse at the End of the Universe",
+        "Description": "Have you come to the end of your tether? Escape the hubbub and come chill in our quiet and comfy Teahouse on the edge of the Burn. We have delicious tea and free desert views to reset your burner mojo. We serve caffeinated and herbal teas from 11 am until late!",
+        "code": "tea",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "11:00",
+                "label": "Tea Service: Mon 27 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "11:00",
+                "label": "Tea Service: Wed 29 Apr, 11 am"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "11:00",
+                "label": "Tea Service: Thu 30 Apr, 11 am"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "11:00",
+                "label": "Tea Service: Fri 1 May, 11 am"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "11:00",
+                "label": "Tea Service: Sat 2 May, 11 am"
+            }
+        ],
+        "latitude": -32.510502,
+        "longitude": 19.9515
+    },
+    {
+        "Name": "The Wet Spot",
+        "Description": "Welcome to The Wet Spot at AfrikaBurn: your desert oasis of steamy, soul-reviving showers. Bring your own 5L of water … we supply the bliss. Open 8 am to 12 pm, Monday to Saturday. Step in dusty, step out divine. Clean vibes, warm water, big smiles.",
+        "code": "tws",
+        "status": "Fam(ish) • Morning, Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "08:00",
+                "label": "Open Hours: Mon 27 Apr, 8 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "08:00",
+                "label": "Open Hours: Wed 29 Apr, 8 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "08:00",
+                "label": "Open Hours: Thu 30 Apr, 8 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "08:00",
+                "label": "Open Hours: Fri 1 May, 8 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "08:00",
+                "label": "Open Hours: Sat 2 May, 8 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.515742,
+        "longitude": 19.949651
+    },
+    {
+        "Name": "THIRSTY",
+        "Description": "Fresh fruit and berry shots, daytime parties and a sunset chill zone with music in the desert. Come cool down, dance, and recharge with us. We’re open daily from 10 am to 6 pm, serving refreshing flavours, good music, and easy vibes. Stop by for a juicy break, meet beautiful humans, and bring your thirsty energy to our oasis.",
+        "code": "thi",
+        "status": "Fam • Day Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Fruit & Berry Shots: Mon 27 Apr, 10 am – 6 pm",
+                "endTime": "18:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Fruit & Berry Shots: Wed 29 Apr, 10 am – 6 pm",
+                "endTime": "18:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Fruit & Berry Shots: Thu 30 Apr, 10 am – 6 pm",
+                "endTime": "18:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Fruit & Berry Shots: Fri 1 May, 10 am – 6 pm",
+                "endTime": "18:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Fruit & Berry Shots: Sat 2 May, 10 am – 6 pm",
+                "endTime": "18:00"
+            },
+            {
+                "date": "2026-04-27",
+                "time": "17:45",
+                "label": "Sunset Chill Zone: Mon 27 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "17:45",
+                "label": "Sunset Chill Zone: Wed 29 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "17:45",
+                "label": "Sunset Chill Zone: Thu 30 Apr, 5:45 pm"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "17:45",
+                "label": "Sunset Chill Zone: Fri 1 May, 5:45 pm"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "17:45",
+                "label": "Sunset Chill Zone: Sat 2 May, 5:45 pm"
+            }
+        ],
+        "latitude": -32.511534,
+        "longitude": 19.950977
+    },
+    {
+        "Name": "‘This is Fine’ Lab",
+        "Description": "We are ‘This is Fine’ Lab camp where curiosity is the only entry requirement. By day, we host workshops, talks, and experiments – and anyone can run their own session. Our open schedule board and open mic invite any burner to share their story. Explore strange installations, then stay for drinks and DJ sets after sunset. Open daily from 3 pm.",
+        "code": "tif",
+        "status": "Fam(ish) • Day Time, Night Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.511361,
+        "longitude": 19.951422
+    },
+    {
+        "Name": "Time to Shine",
+        "Description": "This is our second year setting up Time to Shine, a unique performance venue where the performer or performers do not know whether they have an audience or not, as they are behind one-way screens. The audience does not know what they will see performed. We learnt a lot and are bringing in enhancements to make magic happen.",
+        "code": "tts",
+        "status": "Fam • Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "latitude": -32.512366,
+        "longitude": 19.953818
+    },
+    {
+        "Name": "Tulpa",
+        "Description": "Tulpa Theme Camp is a space for art, connection, and transformation. Join us daily for morning workshops around 10ish exploring creativity, presence, and collective expression. The camp comes alive with two signature parties on Tuesday and Thursday, blending music, art, and moments of connection.",
+        "code": "tul",
+        "status": "Fam(ish) • Day Time",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Morning Workshops: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Morning Workshops: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Morning Workshops: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Morning Workshops: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Morning Workshops: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "20:00",
+                "label": "Signature Party – Midweek: Wed 29 Apr, 8 pm"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "20:00",
+                "label": "Signature Party – Thursday: Thu 30 Apr, 8 pm"
+            }
+        ],
+        "latitude": -32.510001,
+        "longitude": 19.952583
+    },
+    {
+        "Name": "Two Couches & a Rug",
+        "Description": "Delivering on our promise to bring two couches and one rug to the Kiwiburn paddock since 2015, but now in Tankwa Town! Stop by for the best (and probably only) sports bar in town!",
+        "code": "tcr",
+        "status": "Fam(ish) • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "maybe",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "latitude": -32.512992,
+        "longitude": 19.954025
+    },
+    {
+        "Name": "Vagabonds",
+        "Description": "Vagabonds is a wellness camp where everyone can feel at home. Escape the dust in our Scandinavian forest-inspired lounge, cosy up around our cabin campfire, stargaze over the Binnekring from our Sky Lounge, and free your inner child in our rainbow-tastic Unicorn Room. Plus, daily massages and workshops to enrich your body, mind, and soul.",
+        "code": "vag",
+        "status": "Fam • Morning, Day Time, Night Time, All Night",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "daytime",
+            "nighttime",
+            "allNight"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Massages & Workshops: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Massages & Workshops: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Massages & Workshops: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Massages & Workshops: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Massages & Workshops: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.513072,
+        "longitude": 19.954583
+    },
+    {
+        "Name": "Wild & Juicy",
+        "Description": "Did you take your vitamins today? No worries, we’ve got you covered! We gift freshly squeezed fruit and veggie juice daily somewhere on the Binnekring. Make your Mom so proud – let us serve you with all the good stuff, straight from Mother Nature. Your daily juice will give you an extra hour on the dance floor, guaranteed.",
+        "code": "waj",
+        "status": "Fam • Day Time, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "daytime",
+            "nighttime"
+        ],
+        "events": [],
+        "schedule": [
+            {
+                "date": "2026-04-27",
+                "time": "10:00",
+                "label": "Fresh Juice Gifting: Mon 27 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-29",
+                "time": "10:00",
+                "label": "Fresh Juice Gifting: Wed 29 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-04-30",
+                "time": "10:00",
+                "label": "Fresh Juice Gifting: Thu 30 Apr, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-01",
+                "time": "10:00",
+                "label": "Fresh Juice Gifting: Fri 1 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            },
+            {
+                "date": "2026-05-02",
+                "time": "10:00",
+                "label": "Fresh Juice Gifting: Sat 2 May, 10 am – 12 pm",
+                "endTime": "12:00"
+            }
+        ],
+        "latitude": -32.515685,
+        "longitude": 19.949387
+    },
+    {
+        "Name": "Wildrock Workshop",
+        "Description": "We create and allow you to create small jewellery accessories with elements of AfrikaBurn in your own unique and creative style.",
+        "code": "wrw",
+        "status": "Morning",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "morning"
+        ],
+        "latitude": -32.511784,
+        "longitude": 19.958303
+    },
+    {
+        "Name": "You’re Probably Fine",
+        "Description": "Out here, identity becomes negotiable. Names loosen. Certainty fades. New versions of you begin to circulate. Who are you? Who would you prefer to be? Our staff will assist in confirming or gently questioning your current configuration. Eye contact will be maintained. Notes may or may not be taken. They are confidently unqualified. Their condition remains unverified. You’re Probably Fine.",
+        "code": "ypf",
+        "status": "Day Time",
+        "familyFriendly": "no",
+        "operatingTimes": [
+            "daytime"
+        ],
+        "latitude": -32.511178,
+        "longitude": 19.952581
+    },
+    {
+        "Name": "SiFUNKtion at Mad Hatter’s Village",
+        "Description": "SiFUNKtion is a dessert family brought together by music. We share acoustic grooves and have sound electronics, creating a warm space for locals and internationals alike. Built through endless collaborations and genuine camaraderie, our camp is all about connection and transcendent tunes.",
+        "code": "sif",
+        "status": "Fam • Morning, Night Time",
+        "familyFriendly": "yes",
+        "operatingTimes": [
+            "morning",
+            "nighttime"
+        ],
+        "latitude": -32.517566,
+        "longitude": 19.952138
+    }
+]

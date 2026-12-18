@@ -1,0 +1,122 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>Quagga Portal &amp; Contributors Integration Kit — AfrikaBurn Companion</title>
+<meta name="description" content="Ready-to-drop dashboard card, open Tankwa GeoJSON/PMTiles map layers, offline .ics shift import spec, and /pin deep links for AfrikaBurn Open Source Contributors." />
+<style>
+  :root {
+    --bg: #16100c;
+    --surface: #231914;
+    --border: #3a2a21;
+    --accent: #f37021;
+    --text: #f5ebe4;
+    --muted: #b7a397;
+    --code: #120d0a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    padding: 32px 20px 64px;
+  }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 10px; color: var(--accent); }
+  p, li { color: var(--muted); font-size: 15px; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 16px 0;
+  }
+  .tile { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  .tile img { width: 64px; height: 64px; border-radius: 14px; }
+  pre, code {
+    background: var(--code);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px;
+    color: var(--text);
+  }
+  code { padding: 2px 6px; }
+  pre { padding: 14px; overflow-x: auto; }
+  ul { padding-left: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .stat { background: var(--code); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+  .stat strong { display: block; font-size: 22px; color: var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <h1>AfrikaBurn Companion &times; Quagga Portal Integration Kit</h1>
+  <p>Zero-coupling, one-way offline handoff between the online <strong>Quagga Portal</strong> (pre-burn camp management) and <strong>AfrikaBurn Companion</strong> (free, independent, fully offline iOS &amp; Android app for Tankwa Town). No shared login, no live API keys, and zero personal data crossing over.</p>
+
+  <h2>1. Dashboard Tile (Ready to Drop In)</h2>
+  <div class="card">
+    <div class="tile">
+      <img src="https://asterixorobelix.github.io/afrikaburn/assets/app-icon.png" alt="AfrikaBurn Companion app icon" />
+      <div>
+        <strong>AfrikaBurn Companion (iOS &amp; Android)</strong>
+        <p style="margin:4px 0;">Free, offline Tankwa Town map, guide, camp compass &amp; shift reminders. Works with zero signal. Independent of AfrikaBurn.</p>
+        <p style="margin:0;">
+          <a href="https://asterixorobelix.github.io/afrikaburn/">Landing Page</a> &middot;
+          <a href="https://apps.apple.com/app/apple-store/id6744274489?pt=119029210&ct=quagga_dashboard&mt=8">App Store</a> &middot;
+          <a href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn&utm_source=quagga_portal&utm_medium=dashboard&utm_campaign=ab27_partner">Google Play</a> &middot;
+          <a href="https://asterixorobelix.github.io/afrikaburn/partner/companion-card.json">JSON metadata</a>
+        </p>
+      </div>
+    </div>
+  </div>
+  <p>Best placement: Quagga participant dashboard ("Before you go") and Container App's <code>Before you go (online)</code> checklist (<code>06-on-site.md</code> &sect;6.2).</p>
+
+  <h2>2. Open Tankwa Map Data (Answers Container App Q11)</h2>
+  <p>OpenStreetMap-derived Tankwa Town vector layers (ODbL — please keep OpenStreetMap attribution). Ready for plotting ERFs, the Wi-Fi box, container yards, and roads without building a map from scratch:</p>
+  <div class="card">
+    <ul>
+      <li><a href="https://asterixorobelix.github.io/afrikaburn/data/maps/locations.geojson">locations.geojson</a> — 172 mapped 2026 theme camps &amp; artworks (84 KB)</li>
+      <li><a href="https://asterixorobelix.github.io/afrikaburn/data/maps/afrikaburn-roads.geojson">afrikaburn-roads.geojson</a> — Tankwa Town ring, radial &amp; access roads (107 KB)</li>
+      <li><a href="https://asterixorobelix.github.io/afrikaburn/data/maps/afrikaburn-amenities.geojson">afrikaburn-amenities.geojson</a> — toilets &amp; site services (14 KB)</li>
+      <li><a href="https://asterixorobelix.github.io/afrikaburn/data/maps/tankwa-karoo.pmtiles">tankwa-karoo.pmtiles</a> — offline MapLibre vector tiles for the Tankwa area (574 KB)</li>
+      <li><a href="https://asterixorobelix.github.io/afrikaburn/data/manifest.json">manifest.json</a> — static versioned index used by Companion's over-Wi-Fi refresh</li>
+    </ul>
+    <div class="grid">
+      <div class="stat"><strong>102 / 105</strong>Theme camps mapped in 2026 (missing: Ere for You, Love Stars, Temple NU)</div>
+      <div class="stat"><strong>70 / 83</strong>Artworks mapped in 2026 (13 unmapped in OSM)</div>
+    </div>
+    <p style="margin-top:12px;">If Roger/GIS can publish a public-only centroid GeoJSON (<code>code</code>, <code>name</code>, <code>category</code>, <code>erf</code>, <code>lat</code>, <code>lon</code> — zero personal fields) plus official coordinates for Gate, Wi-Fi Box, Fuel Compound, and Container Yards, one file feeds Container, Gas, and Companion weeks earlier than OSM.</p>
+  </div>
+
+  <h2>3. Offline Camp Shifts via <code>.ics</code> (Already Live in Companion 3.3.0)</h2>
+  <p>Companion now imports standard RFC 5545 <code>.ics</code> calendars into an independent offline schedule (accessible before gates open &amp; during build/strike week), checks clashes against WTF events, and fires local offline reminders. All UTC / TZID timestamps normalize to <code>Africa/Johannesburg</code> and re-importing updates existing shifts cleanly by <code>UID</code>.</p>
+  <pre>GET /camps/[slug]/shifts/mine.ics  (proposed button reusing PR #113's ICS route)
+- Include UID (stable per assignment), SUMMARY, DTSTART, DTEND, LOCATION, DESCRIPTION
+- Works immediately with PR #113 meeting .ics downloads too</pre>
+
+  <h2>4. "Open ERF / Wi-Fi Box in Companion" Deep Link</h2>
+  <p>Drop this URL (or encode it in a QR on camp pages, printed container manifests, or gas tags) to open any Tankwa coordinate straight on Companion's offline map:</p>
+  <pre>https://asterixorobelix.github.io/afrikaburn/pin?lat=-32.51459&amp;lon=19.95495&amp;name=Wi-Fi%20Box</pre>
+  <p>Fallback page live at <a href="https://asterixorobelix.github.io/afrikaburn/pin?lat=-32.51459&lon=19.95495&name=Tankwa%20Gate">asterixorobelix.github.io/afrikaburn/pin</a> (offers one-tap <code>afrikaburn://pin</code> launch, Copy GPS, and Store links).</p>
+
+  <h2>5. Tankwa Offline Field Notes (Container App Q4, Q12, Q13)</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Q4 (PWA vs Native):</strong> iOS Safari evicts PWA cache/IndexedDB after 7 days of inactivity and struggles with background sync — fine for pre-burn portal, risky for multi-day offline driver devices unless installed to Home Screen and tested on airplane mode for a full week.</li>
+      <li><strong>Q12 (Offline GPS at delivery):</strong> Avoid continuous GPS listeners (drains batteries fast in Tankwa heat). Use a bounded one-shot fix with a 10s timeout + balanced accuracy, recording horizontal accuracy alongside coordinates so a noisy fix is visible.</li>
+      <li><strong>Q13 (Condition photos at gate Wi-Fi):</strong> Downscale &amp; compress delivery photos client-side (~1280px JPEG @ 75%, ~150–250 KB each) before queuing; raw 5–12 MB phone camera shots stall queues on congested gate/central Wi-Fi.</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,138 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>Open Tankwa Town Pin — AfrikaBurn Companion</title>
+<meta name="description" content="Open a shared Tankwa Town pin offline in AfrikaBurn Companion (independent iOS and Android app)." />
+<style>
+  :root {
+    --bg: #16100c;
+    --surface: #231914;
+    --border: #3a2a21;
+    --accent: #f37021;
+    --text: #f5ebe4;
+    --muted: #b7a397;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 24px;
+    text-align: center;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: rgba(243, 112, 33, 0.14);
+    padding: 6px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  h1 { margin: 0 0 8px; font-size: 24px; }
+  .coords {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--accent);
+    font-size: 16px;
+    margin: 0 0 14px;
+  }
+  p { color: var(--muted); font-size: 14px; line-height: 1.5; margin: 0 0 20px; }
+  .btn {
+    display: block;
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    margin-bottom: 10px;
+    color: var(--text);
+    background: transparent;
+  }
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #16100c;
+  }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+  .foot { margin-top: 16px; font-size: 12px; color: var(--muted); }
+  .foot a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">Offline Tankwa Town Pin</span>
+    <h1 id="pin-name">Shared Location</h1>
+    <div class="coords" id="pin-coords">Tankwa Town, Karoo</div>
+    <p id="pin-desc">Open this spot directly on the offline Tankwa Town map inside AfrikaBurn Companion.</p>
+    <a id="open-app" class="btn btn-primary" href="afrikaburn://pin">Open in AfrikaBurn Companion</a>
+    <button id="copy-btn" class="btn" type="button">Copy GPS Coordinates</button>
+    <div class="row">
+      <a class="btn" href="https://apps.apple.com/app/apple-store/id6744274489?pt=119029210&ct=ab27_pin&mt=8">App Store</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=io.asterixorobelix.afrikaburn&utm_source=afrikaburn_pin&utm_campaign=ab27_pin">Google Play</a>
+    </div>
+    <div class="foot">
+      Free, offline, and independent of AfrikaBurn. <a href="https://asterixorobelix.github.io/afrikaburn/">Learn more</a>
+    </div>
+  </main>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var lat = parseFloat(params.get("lat"));
+  var lon = parseFloat(params.get("lon") || params.get("lng"));
+  var name = (params.get("name") || params.get("label") || "").trim().slice(0, 80);
+  var hasCoords = !isNaN(lat) && !isNaN(lon) && lat >= -90 && lat <= 90 && lon >= -180 && lon <= 180;
+
+  var nameEl = document.getElementById("pin-name");
+  var coordsEl = document.getElementById("pin-coords");
+  var openBtn = document.getElementById("open-app");
+  var copyBtn = document.getElementById("copy-btn");
+
+  if (name) {
+    nameEl.textContent = name;
+    document.title = name + " — AfrikaBurn Companion";
+  }
+  if (hasCoords) {
+    var coordsStr = lat.toFixed(5) + ", " + lon.toFixed(5);
+    coordsEl.textContent = coordsStr;
+    var schemeUrl = "afrikaburn://pin?lat=" + encodeURIComponent(lat.toFixed(5)) + "&lon=" + encodeURIComponent(lon.toFixed(5));
+    if (name) schemeUrl += "&name=" + encodeURIComponent(name);
+    openBtn.href = schemeUrl;
+    copyBtn.addEventListener("click", function () {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(coordsStr).then(function () {
+          copyBtn.textContent = "Coordinates copied";
+        });
+      }
+    });
+  } else {
+    coordsEl.textContent = "No valid coordinates in link";
+    copyBtn.style.display = "none";
+  }
+})();
+</script>
+</body>
+</html>
